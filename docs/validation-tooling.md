@@ -84,6 +84,8 @@ refuse. Both actual native linters inspect the real workflow files.
 
 ::: bridge_validation.cli
 
+::: bridge_validation.conversion_schema
+
 ::: bridge_validation.dependencies
 
 ::: bridge_validation.dependency_lock
@@ -121,3 +123,42 @@ refuse. Both actual native linters inspect the real workflow files.
 ::: bridge_validation.inputs.read_json
 
 ::: bridge_validation.inputs.parse_json
+
+## Conversion wire schema
+
+The repository hosts the `spike_format_bridge.conversion.v1` wire schema under
+`schemas/`, together with a SHA-256-pinned vendored copy of the Evidence
+Manifest Toolkit manifest schema (`schemas/vendor/`, commit `079b476`) that the
+conversion schema's `claims` member refers to. Both files are verified against
+their exact SHA-256 digests before use, and every reference resolves offline
+from those two pinned resources only. Check a conversion document with:
+
+```sh
+.venv/bin/python tools/bridge_validation/conversion_schema.py spike_format_bridge.conversion.v1 conversion.json
+```
+
+The command prints exactly one canonical JSON object (sorted members, compact
+separators, ASCII) and exits `0` when structurally admissible, `1` with the
+located issues when invalid, `2` on a usage error (including `-h`, unknown
+schema identifier or unreadable file) and `3` when either pinned schema is
+missing, linked, nonregular or altered. There is no help option, so nothing
+other than canonical JSON is printed.
+
+Each issue carries an RFC 6901 pointer, a keyword and an authored message; no
+parser, library or caller input text reaches a message. Input that fails strict
+bounded JSON admission yields one root issue with keyword `json` (not UTF-8,
+not one JSON value, repeated member name, `NaN` or `Infinity`, lone surrogate
+in a key or value) or `limit` (more than 4 MiB, nesting deeper than 64,
+integer outside the IEEE 754 safe range, number outside binary64). Schema
+failures name their keyword and schema location, with missing required member
+names taken exclusively from the schema. Callers of `validate_conversion` may
+tighten `max_bytes` and `max_depth` but never loosen them, and no input makes
+validation raise.
+
+The schemas and validator live under `schemas/` and `tools/` at the repository
+root because this repository has no installable package; a repository with a
+package stores its schemas inside the package instead.
+
+Structural admission is not acceptance: codec execution, event round-trip
+equality, loss-residual bounds, detached seals and scientific claim
+qualification remain outside structural validation and are not implemented yet.

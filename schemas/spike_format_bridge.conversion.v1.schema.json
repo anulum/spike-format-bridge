@@ -1,0 +1,689 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_id": {
+      "const": "spike_format_bridge.conversion.v1"
+    },
+    "claims": {
+      "$ref": "urn:gotm:design:evidence_manifest_toolkit.manifest.v1#/properties/claims"
+    },
+    "source_ref": {
+      "$ref": "#/$defs/audit_ref"
+    },
+    "environment_ref": {
+      "$ref": "#/$defs/audit_ref"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file_ref": {
+          "$ref": "#/$defs/audit_ref"
+        },
+        "codec": {
+          "$ref": "#/$defs/identity"
+        }
+      },
+      "required": [
+        "file_ref",
+        "codec"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file_ref": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/audit_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "codec": {
+          "$ref": "#/$defs/identity"
+        }
+      },
+      "required": [
+        "file_ref",
+        "codec"
+      ]
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/parameter"
+      },
+      "minItems": 0
+    },
+    "timebase": {
+      "$ref": "#/$defs/timebase"
+    },
+    "streams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "stream_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 256
+          },
+          "input_count": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 256
+          },
+          "output_count": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 256
+          },
+          "input_payload_ref": {
+            "$ref": "#/$defs/audit_ref"
+          },
+          "output_payload_ref": {
+            "$ref": "#/$defs/audit_ref"
+          },
+          "first_tick": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|-?[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "last_tick": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|-?[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "stream_id",
+          "input_count",
+          "output_count",
+          "input_payload_ref",
+          "output_payload_ref",
+          "first_tick",
+          "last_tick"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "output_count": {
+                  "const": "0"
+                }
+              },
+              "required": [
+                "output_count"
+              ]
+            },
+            "then": {
+              "properties": {
+                "first_tick": {
+                  "type": "null"
+                },
+                "last_tick": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "first_tick": {
+                  "type": "string",
+                  "pattern": "^(0|-?[1-9][0-9]*)$",
+                  "maxLength": 256
+                },
+                "last_tick": {
+                  "type": "string",
+                  "pattern": "^(0|-?[1-9][0-9]*)$",
+                  "maxLength": 256
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 0
+    },
+    "loss_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "stream_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 256
+          },
+          "class": {
+            "enum": [
+              "timestamp_quantisation",
+              "side_stream_omission",
+              "polarity_change",
+              "spatial_change",
+              "deduplication"
+            ]
+          },
+          "affected_count": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 256
+          },
+          "maximum_absolute_error": {
+            "$ref": "#/$defs/quantity"
+          },
+          "residual_distribution_ref": {
+            "$ref": "#/$defs/audit_ref"
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "stream_id",
+          "class",
+          "affected_count",
+          "maximum_absolute_error",
+          "residual_distribution_ref",
+          "explanation"
+        ]
+      },
+      "minItems": 0
+    },
+    "roundtrip_ref": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/audit_ref"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "lossless-verified",
+        "loss-quantified",
+        "infeasible"
+      ]
+    },
+    "refusal_location": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/location"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_id",
+    "claims",
+    "source_ref",
+    "environment_ref",
+    "source",
+    "target",
+    "parameters",
+    "timebase",
+    "streams",
+    "loss_ledger",
+    "roundtrip_ref",
+    "verdict",
+    "refusal_location"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gotm:design:spike_format_bridge.conversion.v1",
+  "$defs": {
+    "artifact_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "byte_length": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest_basis": {
+          "enum": [
+            "raw_bytes",
+            "jcs_content"
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "digest",
+        "byte_length",
+        "media_type",
+        "digest_basis",
+        "schema_id"
+      ]
+    },
+    "audit_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "byte_length": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest_basis": {
+          "enum": [
+            "raw_bytes",
+            "jcs_content"
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "digest",
+        "byte_length",
+        "media_type",
+        "digest_basis"
+      ]
+    },
+    "rational": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {
+          "type": "string",
+          "pattern": "^(0|-?[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "denominator": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*$",
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ]
+    },
+    "uncertainty": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "exact"
+            }
+          },
+          "required": [
+            "kind"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "unavailable"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "reason"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "interval"
+            },
+            "lower": {
+              "$ref": "#/$defs/rational"
+            },
+            "upper": {
+              "$ref": "#/$defs/rational"
+            },
+            "confidence": {
+              "$ref": "#/$defs/rational"
+            },
+            "method": {
+              "type": "string",
+              "minLength": 1
+            },
+            "protocol_ref": {
+              "$ref": "#/$defs/audit_ref"
+            }
+          },
+          "required": [
+            "kind",
+            "lower",
+            "upper",
+            "confidence",
+            "method",
+            "protocol_ref"
+          ]
+        }
+      ]
+    },
+    "quantity": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "state": {
+              "const": "available"
+            },
+            "value": {
+              "$ref": "#/$defs/rational"
+            },
+            "unit": {
+              "enum": [
+                "1",
+                "s",
+                "Hz",
+                "events",
+                "events/s",
+                "spikes",
+                "spikes/s",
+                "bits",
+                "bits/spike",
+                "bits/event",
+                "bytes",
+                "J",
+                "J/inference",
+                "W",
+                "V",
+                "K",
+                "device-hour",
+                "events/device-hour",
+                "ticks",
+                "cycles",
+                "weight",
+                "state-unit",
+                "input-unit"
+              ]
+            },
+            "uncertainty": {
+              "$ref": "#/$defs/uncertainty"
+            }
+          },
+          "required": [
+            "state",
+            "value",
+            "unit",
+            "uncertainty"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "state": {
+              "const": "unavailable"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "state",
+            "reason"
+          ]
+        }
+      ]
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "rational"
+                },
+                "value": {
+                  "$ref": "#/$defs/rational"
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "integer"
+                },
+                "value": {
+                  "type": "string",
+                  "pattern": "^(0|-?[1-9][0-9]*)$",
+                  "maxLength": 256
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "boolean"
+                },
+                "value": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "text"
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "artifact"
+                },
+                "reference": {
+                  "$ref": "#/$defs/artifact_ref"
+                }
+              },
+              "required": [
+                "type",
+                "reference"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "value"
+      ]
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_ref": {
+          "$ref": "#/$defs/audit_ref"
+        }
+      },
+      "required": [
+        "name",
+        "version",
+        "content_ref"
+      ]
+    },
+    "timebase": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ticks_per_second": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*$",
+          "maxLength": 256
+        },
+        "origin_ticks": {
+          "type": "string",
+          "pattern": "^(0|-?[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "source_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clock_identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clock_uncertainty": {
+          "$ref": "#/$defs/quantity"
+        }
+      },
+      "required": [
+        "ticks_per_second",
+        "origin_ticks",
+        "source_unit",
+        "clock_identity",
+        "clock_uncertainty"
+      ]
+    },
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "first_tick": {
+          "type": "string",
+          "pattern": "^(0|-?[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "last_tick_exclusive": {
+          "type": "string",
+          "pattern": "^(0|-?[1-9][0-9]*)$",
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "first_tick",
+        "last_tick_exclusive"
+      ]
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "stream": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "channel": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "window": {
+          "$ref": "#/$defs/window"
+        }
+      },
+      "required": [
+        "stream",
+        "channel",
+        "window"
+      ]
+    }
+  }
+}

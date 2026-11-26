@@ -1,0 +1,1168 @@
+{
+  "schema_id": "spike_format_bridge.conversion.v1",
+  "source": "spike_format_bridge.conversion.v1 structural shape cases",
+  "shape_cases": [
+    {
+      "case_id": "structure-available",
+      "kind": "structure_only",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "accept",
+      "expected_current": "refused_unqualified",
+      "assertion": "No runtime/typed closure/science qualification from this input."
+    },
+    {
+      "case_id": "missing-owned-id",
+      "kind": "structure_refusal",
+      "input": {
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "wrong-owned-id",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "unknown.family.v999",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "unknown-top-member",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        },
+        "received_override": true
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "bad-reference-digest",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:bad",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "unknown-origin",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "hardware_assumed",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "architecture-positive-claim",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "pass",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "independent-record-missing",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "independently_reproduced"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    },
+    {
+      "case_id": "noncanonical-byte-count",
+      "kind": "structure_refusal",
+      "input": {
+        "schema_id": "spike_format_bridge.conversion.v1",
+        "claims": [
+          {
+            "claim_id": "architecture-vector",
+            "statement": "Structural design example only; no runtime, science or physical qualification.",
+            "scope": {
+              "subject_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "input_class": "synthetic schema shape",
+              "observation_window": "not an observation",
+              "conditions_ref": {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              },
+              "exclusions": [
+                "Runtime/domain/current trust and typed references are unqualified."
+              ]
+            },
+            "source_refs": [
+              {
+                "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "byte_length": "0",
+                "media_type": "application/octet-stream",
+                "digest_basis": "raw_bytes"
+              }
+            ],
+            "origin": "architecture_only",
+            "evidence_maturity": "architecture_only",
+            "validation": {
+              "status": "not_claimed"
+            },
+            "verdict": "not_evaluated",
+            "limitations": [
+              "This fixture is not a positive domain/conformance result."
+            ]
+          }
+        ],
+        "source_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "00",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "environment_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "source": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "target": {
+          "file_ref": {
+            "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "byte_length": "0",
+            "media_type": "application/octet-stream",
+            "digest_basis": "raw_bytes"
+          },
+          "codec": {
+            "name": "shape-only",
+            "version": "shape-only",
+            "content_ref": {
+              "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "byte_length": "0",
+              "media_type": "application/octet-stream",
+              "digest_basis": "raw_bytes"
+            }
+          }
+        },
+        "parameters": [],
+        "timebase": {
+          "ticks_per_second": "1",
+          "origin_ticks": "0",
+          "source_unit": "shape-only",
+          "clock_identity": "shape-only",
+          "clock_uncertainty": {
+            "state": "available",
+            "value": {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            "unit": "1",
+            "uncertainty": {
+              "kind": "exact"
+            }
+          }
+        },
+        "streams": [],
+        "loss_ledger": [],
+        "roundtrip_ref": {
+          "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_length": "0",
+          "media_type": "application/octet-stream",
+          "digest_basis": "raw_bytes"
+        },
+        "verdict": "lossless-verified",
+        "refusal_location": {
+          "stream": "0",
+          "channel": "0",
+          "window": {
+            "first_tick": "0",
+            "last_tick_exclusive": "0"
+          }
+        }
+      },
+      "expected_schema": "refuse",
+      "expected_current": "refused"
+    }
+  ]
+}

@@ -19,3 +19,4 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - Complete workflow, installed-tool, documentation, inventory and preflight controls.
 - Align initial machine reports with the shared canonical repository protocol.
 - Pin the existing development graph and update the audited uv patch to 0.13.4.
+- Host the `spike_format_bridge.conversion.v1` wire schema under `schemas/` with a SHA-256-pinned vendored copy of the Evidence Manifest Toolkit manifest schema (commit `079b476`), the nine structural shape-case fixtures under `tests/fixtures/` and the offline structural validator and canonical JSON command line in `tools/bridge_validation/conversion_schema.py` (structural validation only; no codec, round-trip or claim qualification is implemented).

@@ -3257,7 +3257,7 @@
           "kind": "sdist"
         }
       ],
-      "role": "transitive development dependency",
+      "role": "direct development tool",
       "license_expression": "MIT",
       "license_basis": "Actual own installed licence text matches the exact reviewed source licence identity; own package metadata, RECORD, primary exact-version artifact hashes and lock observed independently."
     },
