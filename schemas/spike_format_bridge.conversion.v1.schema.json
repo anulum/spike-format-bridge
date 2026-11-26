@@ -6,7 +6,7 @@
       "const": "spike_format_bridge.conversion.v1"
     },
     "claims": {
-      "$ref": "urn:gotm:design:evidence_manifest_toolkit.manifest.v1#/properties/claims"
+      "$ref": "urn:gotm:schema:evidence_manifest_toolkit.manifest.v1#/properties/claims"
     },
     "source_ref": {
       "$ref": "#/$defs/audit_ref"
@@ -256,7 +256,7 @@
     "refusal_location"
   ],
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:gotm:design:spike_format_bridge.conversion.v1",
+  "$id": "urn:gotm:schema:spike_format_bridge.conversion.v1",
   "$defs": {
     "artifact_ref": {
       "type": "object",

@@ -127,7 +127,9 @@ refuse. Both actual native linters inspect the real workflow files.
 ## Conversion wire schema
 
 The repository hosts the `spike_format_bridge.conversion.v1` wire schema under
-`schemas/`, together with a SHA-256-pinned vendored copy of the Evidence
+`schemas/`, identified as `urn:gotm:schema:spike_format_bridge.conversion.v1`
+(its reviewed design differs only in the draft prefix `urn:gotm:design:` of
+that identifier and of its reference to the manifest), together with a SHA-256-pinned vendored copy of the Evidence
 Manifest Toolkit manifest schema (`schemas/vendor/`, commit `079b476`) that the
 conversion schema's `claims` member refers to. Both files are verified against
 their exact SHA-256 digests before use, and every reference resolves offline

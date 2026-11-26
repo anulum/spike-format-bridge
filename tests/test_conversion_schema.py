@@ -19,6 +19,7 @@ import runpy
 import shutil
 import subprocess
 import sys
+import threading
 from pathlib import Path
 from typing import Any
 
@@ -676,4 +677,100 @@ def test_tool_runs_directly_as_standalone_program(
         "issues": [],
         "schema_id": CONVERSION_SCHEMA_ID,
         "valid": True,
+    }
+
+
+def _iter_refs(node: object) -> list[str]:
+    """Collect every ``$ref`` string present anywhere in a JSON Schema tree."""
+    refs: list[str] = []
+    if isinstance(node, dict):
+        ref = node.get("$ref")
+        if isinstance(ref, str):
+            refs.append(ref)
+        for value in node.values():
+            refs.extend(_iter_refs(value))
+    elif isinstance(node, list):
+        for item in node:
+            refs.extend(_iter_refs(item))
+    return refs
+
+
+def test_restoring_design_prefix_reproduces_reviewed_draft_digest() -> None:
+    """Only the urn:gotm:design: -> urn:gotm:schema: prefix changed from the reviewed draft."""
+    raw = pinned_bytes(CONVERSION_SCHEMA_PATH, CONVERSION_SCHEMA_SHA256)
+    assert b"urn:gotm:design:" not in raw
+    restored = raw.replace(b"urn:gotm:schema:", b"urn:gotm:design:")
+    assert (
+        hashlib.sha256(restored).hexdigest()
+        == "731ce58694a4e12216f2e88a339d1955f4178d4d331851fbd572d1adc4c91683"
+    )
+
+
+def test_every_external_ref_target_equals_pinned_dependency_id() -> None:
+    """Every external $ref target URI matches the pinned manifest dependency's own $id."""
+    conversion_schema = json.loads(pinned_bytes(CONVERSION_SCHEMA_PATH, CONVERSION_SCHEMA_SHA256))
+    manifest_schema = json.loads(pinned_bytes(MANIFEST_SCHEMA_PATH, MANIFEST_SCHEMA_SHA256))
+    assert conversion_schema["$id"] == "urn:gotm:schema:spike_format_bridge.conversion.v1"
+    manifest_id = manifest_schema["$id"]
+    assert (
+        manifest_id
+        == MANIFEST_SCHEMA_URI
+        == "urn:gotm:schema:evidence_manifest_toolkit.manifest.v1"
+    )
+    external_targets = [
+        ref.split("#", 1)[0] for ref in _iter_refs(conversion_schema) if not ref.startswith("#")
+    ]
+    assert external_targets == [manifest_id]
+
+
+def test_cli_stops_reading_one_byte_beyond_the_bound(tmp_path: Path) -> None:
+    """The command line stops at MAX_CONVERSION_BYTES + 1 without waiting for EOF on a named pipe.
+
+    A writer sends one byte past the bound through a FIFO and keeps the write end open while
+    the command line runs in a reader thread joined before the writer is released; an unbounded
+    ``read()`` or ``read_bytes()`` implementation blocks past the join deadline and fails.
+    """
+    pipe = tmp_path / "stream.json"
+    os.mkfifo(pipe)
+    wrote = threading.Event()
+    release = threading.Event()
+    outcome: list[tuple[int, str]] = []
+
+    def write_and_hold() -> None:
+        with pipe.open("wb") as stream:
+            stream.write(b" " * (MAX_CONVERSION_BYTES + 1))
+            stream.flush()
+            wrote.set()
+            release.wait(60)
+
+    def read_cli() -> None:
+        outcome.append(_run([CONVERSION_SCHEMA_ID, str(pipe)]))
+
+    writer = threading.Thread(target=write_and_hold)
+    reader = threading.Thread(target=read_cli)
+    writer.start()
+    reader.start()
+    try:
+        reader.join(timeout=10)
+        finished_before_eof = not reader.is_alive()
+    finally:
+        release.set()
+        writer.join(timeout=10)
+        reader.join(timeout=10)
+
+    assert finished_before_eof
+    assert wrote.is_set()
+    assert not writer.is_alive()
+    status, output = outcome[0]
+    assert status == EXIT_INVALID
+    assert json.loads(output) == {
+        "issues": [
+            {
+                "keyword": "limit",
+                "message": f"more than {MAX_CONVERSION_BYTES} bytes",
+                "pointer": "",
+            }
+        ],
+        "schema_id": CONVERSION_SCHEMA_ID,
+        "valid": False,
     }

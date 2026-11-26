@@ -43,9 +43,9 @@ from referencing import Registry
 from referencing.jsonschema import DRAFT202012, Schema
 
 CONVERSION_SCHEMA_ID: Final = "spike_format_bridge.conversion.v1"
-CONVERSION_SCHEMA_URI: Final = "urn:gotm:design:spike_format_bridge.conversion.v1"
-CONVERSION_SCHEMA_SHA256: Final = "731ce58694a4e12216f2e88a339d1955f4178d4d331851fbd572d1adc4c91683"
-MANIFEST_SCHEMA_URI: Final = "urn:gotm:design:evidence_manifest_toolkit.manifest.v1"
+CONVERSION_SCHEMA_URI: Final = "urn:gotm:schema:spike_format_bridge.conversion.v1"
+CONVERSION_SCHEMA_SHA256: Final = "724699f6707d47734cc6ce9f305c96e642c066330365e7e9f594933296461ffb"
+MANIFEST_SCHEMA_URI: Final = "urn:gotm:schema:evidence_manifest_toolkit.manifest.v1"
 MANIFEST_SCHEMA_SHA256: Final = "06028ae6f76b8be9ef313827ed384bb9412e75b04fb33365d572c7e784282f9d"
 REPOSITORY_ROOT: Final = Path(__file__).resolve().parents[2]
 CONVERSION_SCHEMA_RELATIVE: Final = Path("schemas") / f"{CONVERSION_SCHEMA_ID}.schema.json"
