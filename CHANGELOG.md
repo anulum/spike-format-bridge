@@ -15,6 +15,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - Add local repository metadata validation and dedicated public-command tests.
 - Add maintained-source notice, JSON-sidecar and original-byte provenance checks.
 - Establish development tool locking and architecture-only repository metadata.
+- Move virtualenv to 21.14.13 in the development lock, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The dependency receipt records the new installation and release artifacts, its licence files are byte-identical to the reviewed ones, and every pinned digest follows the changed files. No other package moves.
 
 - Complete workflow, installed-tool, documentation, inventory and preflight controls.
 - Align initial machine reports with the shared canonical repository protocol.
