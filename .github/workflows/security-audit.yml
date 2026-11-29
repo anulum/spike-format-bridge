@@ -87,7 +87,7 @@ jobs:
         build-mode: none
         ram: '2048'
         threads: '1'
-    - uses: github/codeql-action/analyze@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee
+    - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934
       with:
         upload: never
         upload-database: 'false'
