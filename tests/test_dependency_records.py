@@ -23,7 +23,7 @@ REPOSITORY = Path(__file__).resolve().parents[1]
 def test_actual_record_shapes_and_custom_source_bindings() -> None:
     """Read actual observations, retaining explicit custom licence source identities."""
     source, records = read_provenance(REPOSITORY)
-    assert source["python_version"] == "3.13.16"
+    assert source["python_version"] == "3.13.18"
     assert {row["name"] for row in records} >= {"ruff", "uv", "mypy", "jsonschema"}
     custom = [row for row in records if row["license_expression"].startswith("LicenseRef-")]
     assert custom

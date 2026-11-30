@@ -124,6 +124,16 @@ refuse. Both actual native linters inspect the real workflow files.
 
 ::: bridge_validation.inputs.parse_json
 
+## Runtime package boundary
+
+The admitted runtime package namespace lives under `src/spike_format_bridge`
+with `requires-python >=3.13.18,<3.14` and a hash-pinned runtime dependency lock
+(`requirements-runtime.in` and `requirements-runtime.txt`) binding the canonical
+Evidence Manifest Toolkit (`da9e904`) and Spike Log (`508ee7a`) wheel digests.
+No recording readers, writers or converters are admitted yet.
+
+::: spike_format_bridge
+
 ## Conversion wire schema
 
 The repository hosts the `spike_format_bridge.conversion.v1` wire schema under
@@ -157,9 +167,10 @@ names taken exclusively from the schema. Callers of `validate_conversion` may
 tighten `max_bytes` and `max_depth` but never loosen them, and no input makes
 validation raise.
 
-The schemas and validator live under `schemas/` and `tools/` at the repository
-root because this repository has no installable package; a repository with a
-package stores its schemas inside the package instead.
+The conversion wire schema and its validator remain under `schemas/` and
+`tools/` while recording conversion modules are still planned; the admitted
+`src/spike_format_bridge` package establishes only the runtime namespace,
+install metadata and upstream wheel pins at `architecture_only` maturity.
 
 Structural admission is not acceptance: codec execution, event round-trip
 equality, loss-residual bounds, detached seals and scientific claim

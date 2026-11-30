@@ -40,8 +40,8 @@ development lock has a 1,048,576-byte bound. Inputs are read without rewriting.
 
 The dedicated tests exercise the public command, whole input preservation,
 identity and policy changes, unavailable inputs, exact byte limits and bootstrap
-without an inventory. Source checks cover tools and tests with strict mypy,
-Ruff, formatting and NumPy-style API documentation.
+without an inventory. Source checks cover `src`, `tools` and `tests` with strict
+mypy, Ruff, formatting and NumPy-style API documentation.
 
 ## Maintained source provenance
 
@@ -73,7 +73,7 @@ acceptance follows from these infrastructure results.
 | Command below tools/ | What the complete named result covers |
 | --- | --- |
 | check_workflow_policy.py --root . --json | Actual workflow taxonomy, immutable sources, source-equal native jobs, category results, bounded authority and triggers |
-| check_dependency_alignment.py --root . --json | Exact direct inputs, complete hashed graph, actual installed metadata/licences and native tool/hook/CI parity |
+| check_dependency_alignment.py --root . --json | Exact direct inputs, complete hashed development and runtime locks, actual installed metadata/licences, runtime package metadata and native tool/hook/CI parity |
 | check_documentation.py --root . --json | Actual local links/anchors, strict native render and private/public projection |
 | check_repository_inventory.py --root . --json | Complete required/forbidden paths and deterministic empty capability inventory bound to current metadata |
 | preflight.py --root . --profile local-scaffold --json | Every actual configured child outcome, preserving failed, unavailable and invalid results |
@@ -94,8 +94,9 @@ files; hosted execution and service settings remain unqualified. CodeQL prepares
 local analysis without uploading results. Documentation and SBOM jobs build local
 artefacts without publishing. No badge or public service result is inferred.
 
-All maintained Python under tools and tests belongs to the full statement/branch
-coverage denominator, with no exclusions. Dedicated cohorts exercise real CLI,
-file, Git, renderer, installed-package and bounded child-tool behaviour. Original
-recording reference failures, codec directions and numerical contracts require
-their own complete implementation and independent validation.
+All maintained Python under `src/spike_format_bridge`, `tools` and `tests`
+belongs to the full statement/branch coverage denominator, with no exclusions.
+Dedicated cohorts exercise real CLI, file, Git, renderer, installed-package,
+runtime-lock and bounded child-tool behaviour. Original recording reference
+failures, codec directions and numerical contracts require their own complete
+implementation and independent validation.

@@ -36,14 +36,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -52,11 +52,11 @@ jobs:
     - name: Install exact verified native validation tools
       run: make native-tools
     - name: Static policy and strict native types
-      run: '.venv/bin/ruff check tools tests
+      run: '.venv/bin/ruff check src tools tests
 
-        .venv/bin/ruff format --check tools tests
+        .venv/bin/ruff format --check src tools tests
 
-        .venv/bin/mypy --strict tools tests
+        .venv/bin/mypy --strict src tools tests
 
         .venv/bin/python tools/check_repository_metadata.py --root . --json
 
@@ -89,14 +89,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -126,14 +126,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -163,14 +163,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -198,14 +198,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -217,7 +217,7 @@ jobs:
       run: '.venv/bin/pip-audit -r requirements-dev.txt --disable-pip --no-deps --cache-dir .tool-cache/pip-audit
 
         .venv/bin/bandit --ini /dev/null --ignore-nosec --severity-level all --confidence-level all -r
-        tools
+        src tools
 
         .venv/bin/zizmor --offline --no-progress --persona pedantic --min-severity informational .github/workflows
 
@@ -275,14 +275,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt
@@ -310,14 +310,14 @@ jobs:
       run: mkdir -p .tool-cache/tmp .tool-cache/uv
     - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
       with:
-        python-version: 3.13.16
+        python-version: 3.13.18
     - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       with:
         version: 0.13.4
         checksum: 2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f
         enable-cache: 'false'
     - name: Install exact development graph
-      run: 'uv venv --python 3.13.16 .venv
+      run: 'uv venv --python 3.13.18 .venv
 
         uv pip install --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt
         --default-index https://pypi.org/simple -r requirements-dev.txt

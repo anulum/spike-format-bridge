@@ -23,7 +23,7 @@ repos:
         types: [python]
       - id: strict-types
         name: Strict native Python typing
-        entry: .venv/bin/python -m mypy --strict tools tests
+        entry: .venv/bin/python -m mypy --strict src tools tests
         language: system
         pass_filenames: false
         always_run: true

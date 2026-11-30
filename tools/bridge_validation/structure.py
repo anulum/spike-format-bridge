@@ -35,8 +35,8 @@ FORBIDDEN_ROOTS = (
     "agentic-shared",
     "04_ARCANE_SAPIENCE",
     "node_modules",
-    "src",
 )
+ADMITTED_SRC_CHILDREN = frozenset({"spike_format_bridge"})
 
 
 def maintained_paths(root: Path) -> list[str]:
@@ -128,6 +128,17 @@ def validate_structure(root: Path) -> Report:
             report.findings.append(
                 Finding("tree.forbidden", relative, "Forbidden initial source tree is present.")
             )
+    src_root = root / "src"
+    if not src_root.is_symlink() and src_root.is_dir():
+        for entry in sorted(src_root.iterdir()):
+            if entry.name not in ADMITTED_SRC_CHILDREN:
+                report.findings.append(
+                    Finding(
+                        "tree.forbidden",
+                        "src",
+                        "Unadmitted source subtree is present below src.",
+                    )
+                )
     try:
         paths = maintained_paths(root)
         for relative in paths:

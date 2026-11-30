@@ -15,7 +15,7 @@ from typing import Final, cast
 from .inputs import CheckFailure, Json, read_bytes, read_object
 from .report import Finding, Report
 
-SCHEMA_SHA256: Final = "8acb17d37de05974eb1961953de18ef649cc5ab69ee8299b7aaf147722c96972"
+SCHEMA_SHA256: Final = "218d2a760d801c172d63633b7a1c053f809ebe663021f31a9e1500b90155266b"
 PROFILE: Final[dict[str, Json]] = {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
     "revision": "2026-10-04",
@@ -64,11 +64,14 @@ def verify(root: Path) -> None:
         "validation_profile": PROFILE,
         "tooling_python": {
             "design_baseline": "3.13",
-            "actual_version": "3.13.16",
-            "supported_range": ">=3.13.16,<3.14",
+            "actual_version": "3.13.18",
+            "supported_range": ">=3.13.18,<3.14",
             "development_lock_sha256": hashlib.sha256(lock).hexdigest(),
         },
-        "domain_runtime_dependencies": [],
+        "domain_runtime_dependencies": [
+            "evidence-manifest-toolkit==0.0.0.dev0",
+            "spike-log==0.0.0.dev0",
+        ],
     }
     if metadata != expected:
         raise CheckFailure("metadata_mismatch", metadata_name)

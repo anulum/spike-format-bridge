@@ -50,6 +50,13 @@ REQUIRED_PATHS = (
     "docs/adr/0001-repository-boundary.md",
     "pyproject.toml",
     "requirements-dev.txt",
+    "requirements-runtime.in",
+    "requirements-runtime.txt",
+    "src",
+    "src/spike_format_bridge",
+    "src/spike_format_bridge/__init__.py",
+    "src/spike_format_bridge/py.typed",
+    "src/spike_format_bridge/py.typed.license",
     "tests",
     "tools/preflight.py",
     "repository-domain.json",
@@ -81,6 +88,7 @@ REQUIRED_PATHS = (
     "tests/test_documentation.py",
     "tests/test_repository_inventory.py",
     "tests/test_preflight.py",
+    "tests/test_runtime_package.py",
 )
 
-REQUIRED_DIRECTORIES = frozenset({"LICENSES", "tests"})
+REQUIRED_DIRECTORIES = frozenset({"LICENSES", "src", "src/spike_format_bridge", "tests"})

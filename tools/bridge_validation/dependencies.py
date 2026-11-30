@@ -28,7 +28,7 @@ from bridge_validation.yaml_input import read_yaml
 HOOK_ENTRIES = {
     "ruff": ".venv/bin/python -m ruff check",
     "ruff-format": ".venv/bin/python -m ruff format --check",
-    "strict-types": ".venv/bin/python -m mypy --strict tools tests",
+    "strict-types": ".venv/bin/python -m mypy --strict src tools tests",
     "metadata": ".venv/bin/python tools/check_repository_metadata.py --root . --json",
     "source-provenance": ".venv/bin/python tools/check_source_provenance.py --root . --json",
     "workflow-policy": ".venv/bin/python tools/check_workflow_policy.py --root . --json",
@@ -36,6 +36,50 @@ HOOK_ENTRIES = {
     "documentation": ".venv/bin/python tools/check_documentation.py --root . --json",
     "repository-inventory": ".venv/bin/python tools/check_repository_inventory.py --root . --json",
     "reuse": ".venv/bin/python -m reuse lint",
+}
+
+RUNTIME_DIRECT_DEPS: dict[str, str] = {
+    "evidence-manifest-toolkit": "0.0.0.dev0",
+    "spike-log": "0.0.0.dev0",
+}
+
+RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
+    "attrs": (
+        "26.1.0",
+        frozenset({"c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"}),
+    ),
+    "evidence-manifest-toolkit": (
+        "0.0.0.dev0",
+        frozenset({"4aaeeaaa866d71b0f8aa9bd5e6d4deba075eba4641906e78a5af9b1b50d0d27b"}),
+    ),
+    "jsonschema": (
+        "4.26.0",
+        frozenset({"d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce"}),
+    ),
+    "jsonschema-specifications": (
+        "2025.9.1",
+        frozenset({"98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"}),
+    ),
+    "pycryptodome": (
+        "3.24.0",
+        frozenset({"cf975cc3a0822a662ec2cdae85b38ad6f67654f9b48fbe02c5baae5999a6c18d"}),
+    ),
+    "referencing": (
+        "0.37.0",
+        frozenset({"381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"}),
+    ),
+    "rfc8785": (
+        "0.1.4+emt.1",
+        frozenset({"e04761706fcbbb5f0afd5fa74a7e6ea7484ce97f073adb5372ab8ee93230c48e"}),
+    ),
+    "rpds-py": (
+        "2026.6.3",
+        frozenset({"acac386b453c2516111b50985d60ce46e7fadb5ea71ae7b25f4c946935bf27cf"}),
+    ),
+    "spike-log": (
+        "0.0.0.dev0",
+        frozenset({"7676559e5672ddab03e36d3fe47e4647ad2f51784752a3b38d52b0db5c08d98b"}),
+    ),
 }
 
 
@@ -223,13 +267,23 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
             )
         ) from exc
     tool = _mapping(project.get("tool", {}))
+    build_system = _mapping(project.get("build-system", {}))
+    package = _mapping(project.get("project", {}))
+    poetry = _mapping(tool.get("poetry", {}))
     mypy = _mapping(tool.get("mypy", {}))
     ruff = _mapping(tool.get("ruff", {}))
     lint = _mapping(ruff.get("lint", {}))
     style = _mapping(lint.get("pydocstyle", {}))
     if (
-        "project" in project
-        or "build-system" in project
+        build_system.get("requires") != ["poetry-core==2.5.0"]
+        or build_system.get("build-backend") != "poetry.core.masonry.api"
+        or package.get("name") != "spike-format-bridge"
+        or package.get("version") != "0.0.0.dev0"
+        or package.get("requires-python") != ">=3.13.18,<3.14"
+        or package.get("dependencies")
+        != ["evidence-manifest-toolkit==0.0.0.dev0", "spike-log==0.0.0.dev0"]
+        or package.get("license") != "AGPL-3.0-or-later"
+        or poetry.get("packages") != [{"include": "spike_format_bridge", "from": "src"}]
         or mypy.get("strict") is not True
         or style.get("convention") != "numpy"
     ):
@@ -237,7 +291,7 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
             Finding(
                 "dependency.runtime",
                 "pyproject.toml",
-                "Initial tooling must retain strict native checks without an unavailable runtime distribution.",
+                "Runtime package metadata or strict native tooling differs from the admitted contract.",
             )
         )
     hooks = read_yaml(root, ".pre-commit-config.yaml")
@@ -325,6 +379,51 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
     return findings
 
 
+def verify_runtime_lock(root: Path) -> list[Finding]:
+    """Reconcile the runtime direct inputs and hash-pinned runtime lock.
+
+    Parameters
+    ----------
+    root : Path
+        Repository containing requirements-runtime.in and requirements-runtime.txt.
+
+    Returns
+    -------
+    list[Finding]
+        Located mismatches against the canonical Evidence Manifest Toolkit and
+        Spike Log wheel digests and their pinned transitive runtime closure.
+
+    Raises
+    ------
+    Refusal
+        Either runtime requirements file is missing, unreadable or malformed.
+    """
+    findings: list[Finding] = []
+    runtime_direct = parse_direct(
+        read_file(root, "requirements-runtime.in"), location="requirements-runtime.in"
+    )
+    runtime_lock = parse_lock(
+        read_file(root, "requirements-runtime.txt"), location="requirements-runtime.txt"
+    )
+    if runtime_direct != RUNTIME_DIRECT_DEPS:
+        findings.append(
+            Finding(
+                "runtime.direct",
+                "requirements-runtime.in",
+                "Direct runtime requirements differ from the admitted upstream pins.",
+            )
+        )
+    if runtime_lock != RUNTIME_LOCK_EXPECTED:
+        findings.append(
+            Finding(
+                "runtime.lock",
+                "requirements-runtime.txt",
+                "Runtime lock differs from the exact pinned wheel digests and closure.",
+            )
+        )
+    return findings
+
+
 def validate_dependencies(root: Path) -> Report:
     """Run the complete actual development dependency alignment operation.
 
@@ -372,6 +471,7 @@ def validate_dependencies(root: Path) -> Report:
         report.findings.extend(verify_records(records, lock, direct))
         report.findings.extend(verify_installed(records))
         report.findings.extend(verify_configuration(root, direct))
+        report.findings.extend(verify_runtime_lock(root))
         report.findings.extend(verify_native_tools(root))
         report.findings.extend(verify_ci_dependencies(root, direct))
     except Refusal as exc:

@@ -4,12 +4,37 @@
 # © Code 2020–2026 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
-# SPIKE-FORMAT-BRIDGE — development validation configuration
+# SPIKE-FORMAT-BRIDGE — package and development validation configuration
+
+[build-system]
+requires = ["poetry-core==2.5.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "spike-format-bridge"
+version = "0.0.0.dev0"
+description = "Explicit neuromorphic spike recording conversion bridge"
+readme = "README.md"
+requires-python = ">=3.13.18,<3.14"
+dependencies = [
+    "evidence-manifest-toolkit==0.0.0.dev0",
+    "spike-log==0.0.0.dev0",
+]
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSES/*.txt", "NOTICE.md"]
+authors = [{name = "Miroslav Šotek", email = "protoscience@anulum.li"}]
+
+[tool.poetry]
+packages = [{include = "spike_format_bridge", from = "src"}]
+include = [
+    {path = "src/spike_format_bridge/py.typed", format = ["sdist", "wheel"]},
+    {path = "src/spike_format_bridge/py.typed.license", format = ["sdist", "wheel"]},
+]
 
 [tool.ruff]
 target-version = "py313"
 line-length = 100
-src = ["tools", "tests"]
+src = ["src", "tools", "tests"]
 extend-exclude = [".tool-cache"]
 
 [tool.ruff.lint]
@@ -19,27 +44,27 @@ select = ["E4", "E7", "E9", "F", "I", "UP", "B", "D"]
 convention = "numpy"
 
 [tool.ruff.lint.isort]
-known-first-party = ["bridge_validation"]
+known-first-party = ["spike_format_bridge", "bridge_validation"]
 
 [tool.mypy]
 python_version = "3.13"
 strict = true
 warn_unreachable = true
-mypy_path = "tools"
+mypy_path = ["src", "tools"]
 explicit_package_bases = true
-files = ["tools", "tests"]
+files = ["src", "tools", "tests"]
 cache_dir = ".tool-cache/mypy"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["tools"]
+pythonpath = ["src", "tools"]
 addopts = "--strict-config --strict-markers"
 tmp_path_retention_count = 1
 cache_dir = ".tool-cache/pytest"
 
 [tool.coverage.run]
 branch = true
-source = ["tools", "tests"]
+source = ["src/spike_format_bridge", "tools", "tests"]
 patch = ["subprocess"]
 data_file = ".tool-cache/coverage/data"
 

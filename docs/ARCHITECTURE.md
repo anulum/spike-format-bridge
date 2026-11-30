@@ -29,8 +29,11 @@ comparison. Side streams, source clocks and typed metadata remain explicit.
 Required unrepresentable payloads make conversion infeasible.
 
 Evidence Manifest Toolkit remains the shared sealing owner. Spike Log remains
-the native-container owner. The conversion implementation will consume their
-qualified public interfaces instead of duplicating them.
+the native-container owner. The admitted runtime package under
+`src/spike_format_bridge` declares Python `>=3.13.18,<3.14` and pins their
+canonical wheel digests in `requirements-runtime.txt` so conversion modules can
+consume their qualified public interfaces instead of duplicating them. Recording
+readers, writers and conversion commands are not implemented yet.
 
 Workflow policy binds actual native job sources and complete category results;
 dependency alignment observes the own exact installed graph and executable

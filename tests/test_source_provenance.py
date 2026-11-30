@@ -290,7 +290,13 @@ def test_orphan_or_non_json_sidecars_refuse(root: Path, name: str) -> None:
 
 
 @pytest.mark.parametrize(
-    "name", ["LICENSE", "repository-domain.json", "repository-domain.json.license"]
+    "name",
+    [
+        "LICENSE",
+        "repository-domain.json",
+        "repository-domain.json.license",
+        "src/spike_format_bridge/py.typed.license",
+    ],
 )
 def test_source_links_are_refused_before_reading_targets(root: Path, name: str) -> None:
     """Symlink entries and JSON sidecar links cannot substitute foreign source bytes.
@@ -309,6 +315,30 @@ def test_source_links_are_refused_before_reading_targets(root: Path, name: str) 
     path.unlink()
     path.symlink_to(stash)
     check(invoke(root), 2, "source_symlink", name)
+
+
+@pytest.mark.parametrize("ignored", [False, True])
+def test_typed_marker_must_be_empty_with_same_cohort_sidecar(root: Path, ignored: bool) -> None:
+    """Require exact zero bytes and a maintained sidecar for PEP 561 py.typed.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    ignored : bool
+        Whether to exclude the sidecar via Git ignore rather than deleting it.
+    """
+    marker = root / "src/spike_format_bridge/py.typed"
+    marker.write_bytes(b"x")
+    check(invoke(root), 2, "input_too_large", "src/spike_format_bridge/py.typed")
+    marker.write_bytes(b"")
+    sidecar = "src/spike_format_bridge/py.typed.license"
+    if ignored:
+        ignore_file = root / ".gitignore"
+        ignore_file.write_text(ignore_file.read_text() + "\n" + sidecar + "\n")
+    else:
+        (root / sidecar).unlink()
+    check(invoke(root), 2, "typed_sidecar_missing", "src/spike_format_bridge/py.typed")
 
 
 def test_missing_required_and_deleted_tracked_sources_remain_visible(root: Path) -> None:

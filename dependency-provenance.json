@@ -1,7 +1,7 @@
 {
   "observed_utc": "2026-10-23T00:55:48.087102+00:00",
-  "scope": "development tooling only; no domain runtime dependency",
-  "python_version": "3.13.16",
+  "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
+  "python_version": "3.13.18",
   "lock_sha256": "62c898cc371d1007ad604825a51eb415b2d4cbc3659ce5a86f3809630acfea6f",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",

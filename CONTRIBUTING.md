@@ -14,15 +14,17 @@ Development currently concerns repository validation infrastructure. Changes to
 recording codecs will also require original format documentation, explicit
 recording rights and whole-population reference results.
 
-Use Python 3.13.16 and uv 0.13.4. Create a separate environment and install the
-complete hashed development lock (all tools are development-only):
+Use Python 3.13.18 (`>=3.13.18,<3.14`) and uv 0.13.4. Create a separate
+environment and install the complete hashed development lock (development
+validation tools remain separate from the pinned runtime lock in
+`requirements-runtime.txt`):
 
 ```sh
-UV_LINK_MODE=hardlink uv venv --python 3.13.16 .venv
+UV_LINK_MODE=hardlink uv venv --python 3.13.18 .venv
 UV_LINK_MODE=hardlink uv pip sync --python .venv/bin/python --require-hashes --build-constraints requirements-dev.txt requirements-dev.txt
-.venv/bin/python -m ruff check tools tests
-.venv/bin/python -m ruff format --check tools tests
-.venv/bin/python -m mypy --strict tools tests
+.venv/bin/python -m ruff check src tools tests
+.venv/bin/python -m ruff format --check src tools tests
+.venv/bin/python -m mypy --strict src tools tests
 ```
 
 uv should hard-link packages from a cache on the same filesystem. Keep temporary

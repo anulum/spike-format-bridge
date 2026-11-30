@@ -10,8 +10,9 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 # Spike Format Bridge
 
-This documentation covers the current repository foundation and planned
-recording-conversion boundary.
+This documentation covers the current repository foundation, admitted runtime
+package boundary (`src/spike_format_bridge`, Python `>=3.13.18,<3.14`) and
+planned recording-conversion boundary.
 
 Spike Format Bridge is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
 

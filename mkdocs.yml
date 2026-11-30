@@ -27,7 +27,7 @@ plugins:
   - mkdocstrings:
       handlers:
         python:
-          paths: [tools]
+          paths: [src, tools]
           options:
             allow_inspection: false
             docstring_style: numpy

@@ -16,7 +16,7 @@ from typing import cast
 from bridge_validation.inputs import read_file, read_json
 from bridge_validation.report import Finding, Refusal
 
-MAKEFILE_SHA256 = "8987327b1386e07c0203c765c81d6503938adb2705c97c2f5125483a3e371513"
+MAKEFILE_SHA256 = "1be78e05adbc80feabd6b927af9574536d60b6dd9a635afe716bc220f84be89b"
 PROVENANCE_SHA256 = "1ee10897f4d1b7cf2374d7503594af7cb0e63659532af087dedebe4d4046fdd0"
 
 

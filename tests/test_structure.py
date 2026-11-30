@@ -97,8 +97,30 @@ def test_required_regular_directory_and_valid_ignore(tmp_path: Path) -> None:
     """Accept actual required directories and preserve the private ignore invariant."""
     init_repository(tmp_path)
     (tmp_path / "LICENSES").mkdir()
+    (tmp_path / "src/spike_format_bridge").mkdir(parents=True)
     (tmp_path / "tests").mkdir()
     (tmp_path / ".gitignore").write_text("docs/internal/\ndocs/internal/**\n")
     report = validate_structure(tmp_path)
     assert "directory.required" not in {item.code for item in report.findings}
     assert "private.ignore" not in {item.code for item in report.findings}
+    assert "tree.forbidden" not in {item.code for item in report.findings}
+
+
+def test_unadmitted_src_subtree_and_symlink_are_refused(tmp_path: Path) -> None:
+    """Keep tree.forbidden active for any unadmitted entry below src."""
+    init_repository(tmp_path)
+    (tmp_path / "LICENSES").mkdir()
+    (tmp_path / "src/spike_format_bridge").mkdir(parents=True)
+    (tmp_path / "src/unadmitted_pkg").mkdir()
+    (tmp_path / "tests").mkdir()
+    (tmp_path / ".gitignore").write_text("docs/internal/\ndocs/internal/**\n")
+    report = validate_structure(tmp_path)
+    assert any(item.code == "tree.forbidden" and item.path == "src" for item in report.findings)
+    (tmp_path / "src/unadmitted_pkg").rmdir()
+    (tmp_path / "src/spike_format_bridge").rmdir()
+    (tmp_path / "src").rmdir()
+    stash = tmp_path / ".tool-cache/src-target"
+    stash.mkdir(parents=True)
+    (tmp_path / "src").symlink_to(stash, target_is_directory=True)
+    linked = validate_structure(tmp_path)
+    assert any(item.code == "directory.required" and item.path == "src" for item in linked.findings)

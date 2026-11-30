@@ -24,6 +24,8 @@ from .provenance_policy import (
 )
 from .report import Refusal
 
+TYPED_MARKER = "src/spike_format_bridge/py.typed"
+
 
 def _cohort(root: Path) -> list[str]:
     """Read tracked and nonignored untracked names through native Git."""
@@ -133,6 +135,7 @@ def verify(root: Path) -> None:
         "REUSE.toml",
         "repository-domain.json",
         "schemas/repository-domain.schema.json",
+        TYPED_MARKER,
         *ASSETS,
     }
     for name in sorted(required):
@@ -153,6 +156,13 @@ def verify(root: Path) -> None:
             raw = read_bytes(root, name, size)
             if len(raw) != size or hashlib.sha256(raw).hexdigest() != digest:
                 raise CheckFailure("original_asset_changed", name)
+        elif name == TYPED_MARKER:
+            read_bytes(root, name, 0)
+            if name + ".license" not in selected:
+                raise CheckFailure("typed_sidecar_missing", name)
+            if (root / (name + ".license")).is_symlink():
+                raise CheckFailure("source_symlink", name + ".license")
+            _sidecar(root, name + ".license")
         elif name.lower().endswith(".json"):
             _, _ = read_object(root, name, 1048576)
             if name + ".license" not in selected:
@@ -161,7 +171,10 @@ def verify(root: Path) -> None:
                 raise CheckFailure("source_symlink", name + ".license")
             _sidecar(root, name + ".license")
         elif name.endswith(".license"):
-            if not name[:-8].lower().endswith(".json") or name[:-8] not in selected:
+            target = name[:-8]
+            if (
+                not target.lower().endswith(".json") and target != TYPED_MARKER
+            ) or target not in selected:
                 raise CheckFailure("orphan_sidecar", name)
             _sidecar(root, name)
         else:

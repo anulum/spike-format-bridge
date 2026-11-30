@@ -12,9 +12,13 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 The current executable surfaces validate local metadata, source provenance,
 workflow policy, installed dependencies, rendered documentation and inventory;
-preflight aggregates their actual results. The metadata
-public command delegates to a bounded JSON reader and fixed declaration policy.
-It does not require generated capability inventory, preventing a bootstrap cycle.
+preflight aggregates their actual results. The admitted runtime package under
+`src/spike_format_bridge` defines the Python `>=3.13.18,<3.14` package boundary
+and pins its canonical Evidence Manifest Toolkit and Spike Log runtime wheel
+dependencies in `requirements-runtime.txt`, without admitting recording codecs
+yet. The metadata public command delegates to a bounded JSON reader and fixed
+declaration policy. It does not require generated capability inventory,
+preventing a bootstrap cycle.
 
 Source provenance reads the actual Git-maintained file cohort and verifies its
 notices, JSON sidecars and selected original legal and branding byte identities.

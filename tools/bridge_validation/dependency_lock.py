@@ -13,13 +13,17 @@ import re
 from bridge_validation.report import Finding, Refusal
 
 
-def parse_lock(content: bytes) -> dict[str, tuple[str, frozenset[str]]]:
+def parse_lock(
+    content: bytes, *, location: str = "requirements-dev.txt"
+) -> dict[str, tuple[str, frozenset[str]]]:
     """Parse a complete finite lock with exact versions and SHA-256 artifacts.
 
     Parameters
     ----------
     content : bytes
         UTF-8 lock contents already read within the finite file boundary.
+    location : str
+        Authored repository-relative lock path for refusal diagnostics.
 
     Returns
     -------
@@ -64,7 +68,7 @@ def parse_lock(content: bytes) -> dict[str, tuple[str, frozenset[str]]]:
         raise Refusal(
             Finding(
                 "dependency.lock",
-                "requirements-dev.txt",
+                location,
                 "Every unique lock entry needs an exact valid version and SHA-256 artifacts.",
                 4,
             )
@@ -72,18 +76,20 @@ def parse_lock(content: bytes) -> dict[str, tuple[str, frozenset[str]]]:
     return result
 
 
-def parse_direct(content: bytes) -> dict[str, str]:
-    """Parse justified exact direct development requirements without hidden sources.
+def parse_direct(content: bytes, *, location: str = "requirements-dev.in") -> dict[str, str]:
+    """Parse justified exact direct requirements without hidden sources.
 
     Parameters
     ----------
     content : bytes
         UTF-8 direct requirements with authored comment lines.
+    location : str
+        Authored repository-relative direct requirements path for diagnostics.
 
     Returns
     -------
     dict[str, str]
-        Unique canonical direct tool names and exact versions.
+        Unique canonical direct requirement names and exact versions.
 
     Raises
     ------
@@ -121,7 +127,7 @@ def parse_direct(content: bytes) -> dict[str, str]:
         raise Refusal(
             Finding(
                 "dependency.direct",
-                "requirements-dev.in",
+                location,
                 "Direct tools need unique exact versions without alternate sources or implicit lanes.",
                 4,
             )

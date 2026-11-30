@@ -75,6 +75,8 @@ def test_real_clean_environment_observation_and_refusal(tmp_path: Path) -> None:
         "schemas/repository-domain.schema.json",
         "requirements-dev.txt",
         "requirements-dev.in",
+        "requirements-runtime.txt",
+        "requirements-runtime.in",
         "dependency-provenance.json",
         "pyproject.toml",
         ".pre-commit-config.yaml",
@@ -208,9 +210,9 @@ def test_invalid_native_configuration(configuration: Path, content: str) -> None
 
 
 def test_strict_runtime_and_renderer_invariants(configuration: Path) -> None:
-    """Refuse a declared unavailable runtime and weakened strict renderer settings."""
+    """Refuse weakened runtime floor metadata and weakened strict renderer settings."""
     project = configuration / "pyproject.toml"
-    project.write_text(project.read_text() + '\n[project]\nname = "unavailable-runtime"\n')
+    project.write_text(project.read_text().replace(">=3.13.18,<3.14", ">=3.13.16,<3.14"))
     docs = read_yaml(configuration, "mkdocs.yml")
     docs["strict"] = "false"
     (configuration / "mkdocs.yml").write_text(json.dumps(docs))

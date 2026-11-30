@@ -18,9 +18,12 @@
   },
   "tooling_python": {
     "design_baseline": "3.13",
-    "actual_version": "3.13.16",
-    "supported_range": ">=3.13.16,<3.14",
+    "actual_version": "3.13.18",
+    "supported_range": ">=3.13.18,<3.14",
     "development_lock_sha256": "62c898cc371d1007ad604825a51eb415b2d4cbc3659ce5a86f3809630acfea6f"
   },
-  "domain_runtime_dependencies": []
+  "domain_runtime_dependencies": [
+    "evidence-manifest-toolkit==0.0.0.dev0",
+    "spike-log==0.0.0.dev0"
+  ]
 }

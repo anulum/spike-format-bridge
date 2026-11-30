@@ -22,10 +22,10 @@ dependencies:
 docs:
 	$(PYTHON) tools/check_documentation.py --root . --json
 lint:
-	$(PYTHON) -m ruff check tools tests
-	$(PYTHON) -m ruff format --check tools tests
+	$(PYTHON) -m ruff check src tools tests
+	$(PYTHON) -m ruff format --check src tools tests
 types:
-	$(PYTHON) -m mypy --strict tools tests
+	$(PYTHON) -m mypy --strict src tools tests
 preflight:
 	$(PYTHON) tools/preflight.py --root . --profile local-scaffold --json
 

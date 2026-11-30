@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# SPIKE-FORMAT-BRIDGE — direct runtime dependency inputs
+
+# Direct runtime dependencies pinned to the canonical Evidence Manifest Toolkit
+# (da9e904) and Spike Log (508ee7a) distributions.
+evidence-manifest-toolkit==0.0.0.dev0
+spike-log==0.0.0.dev0
