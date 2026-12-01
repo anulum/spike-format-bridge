@@ -25,7 +25,7 @@ def test_complete_actual_lock_and_direct_inputs() -> None:
     assert set(direct).issubset(lock)
     assert all(lock[name][0] == version for name, version in direct.items())
     assert all(hashes for _, hashes in lock.values())
-    assert direct["mypy"] == "1.20.2"
+    assert direct["mypy"] == "2.4.1"
 
 
 @pytest.mark.parametrize(

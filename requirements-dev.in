@@ -8,14 +8,14 @@
 
 # Exact existing direct tooling; no new development or domain dependency.
 bandit==1.9.4
-coverage==7.16.2
-cyclonedx-bom==7.5.0
+coverage==7.17.5
+cyclonedx-bom==9.0.0
 jsonschema==4.26.0
-markdown==3.11.2
+markdown==3.11.3
 mkdocs==1.6.1
 mkdocs-material==9.7.7
 mkdocstrings-python==2.0.10
-mypy==1.20.2
+mypy==2.4.1
 packaging==26.3
 pip-audit==2.10.1
 pre-commit==4.7.0
@@ -28,5 +28,5 @@ ruff==0.17.1
 types-jsonschema==4.26.0.20261006
 types-markdown==3.10.2.20261007
 types-pyyaml==6.0.12.20260906
-uv==0.13.4
+uv==0.13.10
 zizmor==1.31.1

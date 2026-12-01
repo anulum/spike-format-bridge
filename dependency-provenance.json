@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-10-23T00:55:48.087102+00:00",
+  "observed_utc": "2026-12-01T03:22:26.068158+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "62c898cc371d1007ad604825a51eb415b2d4cbc3659ce5a86f3809630acfea6f",
+  "lock_sha256": "718d02d2cffe448e4b1fea310f810412c4a0f9169c9cb474676c4936472bd03b",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -41,6 +41,374 @@
       "role": "transitive development dependency",
       "license_expression": "Apache-2.0",
       "license_basis": "Actual own installed licence text matches the exact reviewed source licence identity; own package metadata, RECORD, primary exact-version artifact hashes and lock observed independently."
+    },
+    {
+      "name": "ast-serialize",
+      "version": "0.13.1",
+      "metadata_sha256": "f6005532f49c7c552572bfab83625c00b7d6fb886067d416da0601c28111acf7",
+      "record_sha256": "8002ff06cf7c0ce83740e07b3b719c08ba5f3223221adf1ae2793c688a12da1c",
+      "declared_license_expression": "MIT",
+      "declared_license": null,
+      "license_classifiers": [],
+      "license_evidence": [
+        {
+          "path": "ast_serialize-0.13.1.dist-info/licenses/LICENSE",
+          "sha256": "db90b8fd0ae1748117ab467680a5193bfd057a3119846cb53ee3b64f16577b3b"
+        },
+        {
+          "path": "ast_serialize-0.13.1.dist-info/licenses/crates/LICENSE",
+          "sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18"
+        }
+      ],
+      "installer": "uv",
+      "metadata_source": "https://pypi.org/pypi/ast-serialize/0.13.1/json",
+      "allowed_artifacts": [
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "url": "https://files.pythonhosted.org/packages/f3/a8/fbd136b9f70c59e75f59a8e974c84102976f1201828b4f886480ba956936/ast_serialize-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "sha256": "3e129d44b0cffbea24a7f40117ce49e30993c3d119e584d4817ebd6f87246456",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-macosx_10_12_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/50/3f/2ad51e9823a790e7a70fd781e9595ab3abeace27f3aefcaa1939457efd72/ast_serialize-0.13.1-cp314-cp314t-macosx_10_12_x86_64.whl",
+          "sha256": "523d45bab16ddaf1399c04c4fe81bbf180f81e33c2f7bcbe76be56b0f7311ab4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/c0/5c/8e959db5cc2237f9d4c560a8e2253c98f9746883fb4774651e4cda458901/ast_serialize-0.13.1-cp314-cp314t-macosx_11_0_arm64.whl",
+          "sha256": "638333fb8ae72c62753f9e794fda20290883ddc65b0d85e26e08f8bb227567ad",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/d6/05/ab1c56c3b7adcac88764bba609502d6b4989e449b2dd60eb478e1d20e369/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "sha256": "cc34c670747d85d4232834665e247009413eaebe47c69eaf60a5c439aaecaed9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/0d/f4/41981fcd2ddffe0760e5326be9dcbd2eda9478a8430a637e5123bd8fcb26/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "sha256": "8c8ebd419811c435812d242fb2a173e57dfede198c9ac9a0a584666ebc9b9331",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/6a/43/b783addc5681153707121991b7b47892f7e9c8ba58a0d03b71a3b023ba47/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "sha256": "8899c038b1c15ae8b98e379057fb3ef398ceb0b21d1737a8156dd5a0923b7e51",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "url": "https://files.pythonhosted.org/packages/47/10/969db095038ee15270f65ad20d1129c5e4da605bf7e93b70ae640f1c8a9f/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "sha256": "e14c4de98f965647a74e6eaf37e20207124e45451ccd36e84a6f6ebab45e0372",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/06/dd/7c623d2fb0b868948952d1787e629a43b866f7d4caefd5445e20aefacec4/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "7f3e8a3eff69af640db985360fef35073fb46956dfc3e5c614cf00920d2746dd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_31_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/d4/c2/4d49469110a19a44fc6269f4fd59679bcf84df068f185f89b73bee4da19b/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_31_riscv64.whl",
+          "sha256": "75d7750fe98f6f35a96c43aba8d98a2e623e22c778a0c17ab9ede92eb10f5d82",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-manylinux_2_5_i686.manylinux1_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/9d/9a/2d381f1f262dda15affc8ad643fba1619eb07e7d9f8bd904deffef183006/ast_serialize-0.13.1-cp314-cp314t-manylinux_2_5_i686.manylinux1_i686.whl",
+          "sha256": "43e8ddd63e80fc280c2f790157386f27f9b9f6ccb9c4f8e803b863cbfb085769",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/9d/9c/2266794e6c25fa9ce51ce04a9bf4b7e330e3ac9351ba3fa14e487678acdb/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_aarch64.whl",
+          "sha256": "9221e09496fb942901993c1812ee87950cc0ecbb514c7c0f1f5fa6d78f701ed8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/d6/14deb28e5d8f328f626a0778ea2cf98fe908f2bbcccd804cb6f449ee1782/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_armv7l.whl",
+          "sha256": "7a5c38bdb93669c596f94fb7204dd6ebe4fadb19058ac9a2faf2948c2a175f96",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/f5/19/7a28c0e5ba54f0d3e054f847a2a549b748cb179ab433321a8dc1b39e398d/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_i686.whl",
+          "sha256": "acf4e9f055d75058ab01536da330648746f2f82b7697a85230547f2d5ebe895c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/18/9a/f9e2690eab58217f1d395a964a78efa7eaf813a1e38be8dfd9a8d45d0840/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_ppc64le.whl",
+          "sha256": "87427913c325adc811e81e7c9a757b061f47ef1e29114ac479aa0953a2687a98",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/8e/f3/ef5b159a0d7161b404f05e7ec21cf7735ee7edc10c000cd2cbbc7bb6b69a/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_riscv64.whl",
+          "sha256": "ad88921f95b92bc144d9ad059a0e16f8c1ae69f5239f2d3c6536fd2774f73dfe",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/1d/87/6e8ac4a865124a12cc4f915bf1bcfac3bba426cd5f58d3712a873ee61012/ast_serialize-0.13.1-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "sha256": "f8b17e2921e56621bcb46792bd3e0b82ca3b85de78d5936e7b8174ba1758b0aa",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/f5/1e/29155f1621433008013ad5c940a03d41a676be0680c41527040472d37583/ast_serialize-0.13.1-cp314-cp314t-win32.whl",
+          "sha256": "2f9a9ce8b0994f757b941f7f7fe384a6666b4162b941ebc5c248081baea18e47",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/bb/64/2506da65143ea138de5822e9173e0b72320a2f70e23bd723f044033175f1/ast_serialize-0.13.1-cp314-cp314t-win_amd64.whl",
+          "sha256": "5d99910e6b9a9b9360bcca2ae99aee36cc912ce058df2a57d1c33099b6cb2593",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp314-cp314t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/6d/8f/c7cb22638899b0cf15908809c270560e46395e65604bc59e4b623ab9f405/ast_serialize-0.13.1-cp314-cp314t-win_arm64.whl",
+          "sha256": "a789cbe14d0a0e9ec9b32a456e5abc81ad8799479c3cfd88a29e3442262aebe6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-macosx_10_12_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/e2/b0c140fe50fa39dd249e382f7733af6f816c90021fe7959a0b026f86237f/ast_serialize-0.13.1-cp315-abi3.abi3t-macosx_10_12_x86_64.whl",
+          "sha256": "23d768369b89d551077dc173da6892fad00443338417523b6732f4e8ba4a7ed5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/23/c4/a8a2ca21e3943555b48221f8fba546877a7ad39efaf6505506524967d7c4/ast_serialize-0.13.1-cp315-abi3.abi3t-macosx_11_0_arm64.whl",
+          "sha256": "68f8829d114dab6c9db4a8bbb8d0e342958faee1b5e15a29022678df639960f8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/15/19/2f58f2ba64e4799b39de85c140aef09a03aa6ea53be75dd292a9d9b9d8ae/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "sha256": "4e385b17d5bde892a6184003a9aff3518387908b73f8f5ea539313c07c8c0ede",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/b1/af/ca6087fe84210c1ccd43e3182917bb70649fa1e69745a90c1d59ba08fea8/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "sha256": "02686b281ec9b8e9614f6f0db27e12e4cac515f336c5d05b678bc9eb73ff2af5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/b0/2c/4ef964c763329a0347125e745ec0451ba4fbaceec9efe2ac729b7cd55f17/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "sha256": "a8ab2c2585b2e22e48cd4aff2136fce4eab4ced569b85f150ef9a5a5d6f34d49",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "url": "https://files.pythonhosted.org/packages/bb/85/aa961dbb75813cfa94de0ce9a16a9510c226b95f604c405421e727f44bb0/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "sha256": "c652d9f5d52d8b81eff3ff2c95c9dd0f281de45f6ad5d3fa95527550c396454a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b4/e6/f2b67c327d9f9533e41791804403ccc2dc457821195a2e51f0b587a90b90/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "121e1d08d58b75c15491cc3003609cbad71ac2b0016043c36d30a6b2032b6605",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_31_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/73/1d/33f18b81d1bb1f5d682943ea92fda8130a6593627f12f6201668d40824fd/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_31_riscv64.whl",
+          "sha256": "30cf89b6a6844542d116c758725d13de5b97b9410a51ee577715f761270d0c1c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_5_i686.manylinux1_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/25/cb/64914144925f1a4abdd9217e717b122255c38fc5ebe4342f92052f3bacbc/ast_serialize-0.13.1-cp315-abi3.abi3t-manylinux_2_5_i686.manylinux1_i686.whl",
+          "sha256": "732aaae9e498c973fc63fd7f308009b57c4afa6ff59d0b674d894e57d0bca01a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/ee/80/bd29379fab2bce19adc0bf9177002b11b23dfe8d8fecf409998b458b4624/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl",
+          "sha256": "d9c1a920b2aa0c1e016bed7721689717034ca0dba64ac3a3ff243b003d4e8dd8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/83/89/012dbe733de05ffdf8e40ca0f9fa5d417cb16ec93a74463c57c001914198/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_armv7l.whl",
+          "sha256": "847cad4c22953823f5e76d0b126c6f9da670cfa45b1df41b9324e22189d77611",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/69/37/ee4bcb0358bee38744eb0f18560446572d095fe3bf6b63d6f739d08a839c/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_i686.whl",
+          "sha256": "aca07de3ca8e3d9f2b716c3c31f4f384fe4bd2d03e09912417cff7a3e08036f7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/54/1c/ff44c5355251d61ef22934c4430bb31a61de4781d25a992154aac9b8c82a/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_ppc64le.whl",
+          "sha256": "5db12d843d931b9d1f1519ce66b9cbfe72d8563b75c1204d255322254d1964dd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/c8/bb/6da4bfc8aa3403e6447607131bf3463acaf954d990c6c8b6787c1902ddfe/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_riscv64.whl",
+          "sha256": "fb8021f4dc3296de18737e3b8b34994411da725374d74a0b9eb32a738f2a23d0",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/21/97/897e33bef2eefd880e6350e375cc66bc5bcd00a139be480fd655f5b3f095/ast_serialize-0.13.1-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl",
+          "sha256": "0d764913374ba21df8cd618045b371ed104ce55c6276de7c59e554a4f5ba26fd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/8d/4c/821211ac83870c27e4412381b7c7838336456b40575bf840e4680b2018d9/ast_serialize-0.13.1-cp315-abi3.abi3t-win32.whl",
+          "sha256": "2bad302ae2427454ef9dab71bd5c3ad67188860c39d36daee38f72031edb39c4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/1f/86/2b2d5e6c4fa352874a80618e742ffd32d249dee6c119f4233b51afc6b8f4/ast_serialize-0.13.1-cp315-abi3.abi3t-win_amd64.whl",
+          "sha256": "032b09d86c785c3984e975378b7861f2a68ac44e22ba7b07b93a536b2524eeb8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-abi3.abi3t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/77/a3/d610cfcdabaa44fd62a54ca1fc57a7dba120643798b089a14914973562de/ast_serialize-0.13.1-cp315-abi3.abi3t-win_arm64.whl",
+          "sha256": "929eda0c419e622ab49df3a4c45f81c57dcc10874bbad55d0470a4a03324dac3",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp315-cp315-pyemscripten_2026_5_wasm32.whl",
+          "url": "https://files.pythonhosted.org/packages/f0/89/0e30f9eddf7d44ccf9d25979030754fd0457af61fa4279acb8c293a04f97/ast_serialize-0.13.1-cp315-cp315-pyemscripten_2026_5_wasm32.whl",
+          "sha256": "bf53a3ba1cbe45399fc1e4ccd684b8f2a11cca450f89706b79122f478534c6f5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-macosx_10_12_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/81/92/d705be88ff452b9ba0088b554a0cbd308fd01879da092b33fd2ad7d1aa60/ast_serialize-0.13.1-cp39-abi3-macosx_10_12_x86_64.whl",
+          "sha256": "4bcf1d5f4eefecaa325a34ecf079b2741189e7d0821523f92cb343a389a67489",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/60/c2/98370845a7f35cb8a25782e78284b48e01bf3128339881d48d613f304f8f/ast_serialize-0.13.1-cp39-abi3-macosx_11_0_arm64.whl",
+          "sha256": "1b158f1c9e3a0d386913924c57995d6df78224868a4d0f215bdd41587c97b34a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/d8/8b/2d7ffed76addd9d3fcf37fb171400942735c8912264c763561a85407f6a8/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "sha256": "77a6201b69ce42e919f2fd9a559138d5410b5d8afff7c3a6b1f500b0481ff7d8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/6b/2a/bb9e0e719d89cc950fadfcfcc9cb4bc7640419c4228c852f031ab8abf440/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "sha256": "6eb0be64c9b8f1ed26637eef345abe75ea90351c92c85a8aec7838b3af971011",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/7a/32/13ce07dce48226f5bd9cfd8f708ec101a8be05aa430cda4918ce31ce8c82/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "sha256": "7f2427bddfca208e84de700044fadf9aef2769a70bae740a1bdabb89ee9e1117",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "url": "https://files.pythonhosted.org/packages/e2/fb/9b51d186db0c20ca28cbaaefd50f03b573c89327b9a2627820cbce22196b/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "sha256": "88df960e67184a71874e5b2ee014f87d1254a0dbc1f903c7bd7b1ab7733ecaef",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c5/fa/da311559dd3dae9af5825cf21660775a929b970f72e3786af3f2cd667944/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "9f99786e0d62082a5b121b3437f3167562133711df22128de1e9886f57f0b226",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_31_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/11/97a4b9e5b4776d72f47fcd9a09a497bbf68ec8c1ae074307a2c51e410d85/ast_serialize-0.13.1-cp39-abi3-manylinux_2_31_riscv64.whl",
+          "sha256": "a01b515b25a03184eff4acef25b981ae007916379682e908fc8785b342a0bf3e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_5_i686.manylinux1_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/2e/c4/62f85121a80cd451ef04f550cf0f7ea0ad9ff46cc4e9a5b9ae439b6527b1/ast_serialize-0.13.1-cp39-abi3-manylinux_2_5_i686.manylinux1_i686.whl",
+          "sha256": "29422d7bcd9e7f39411571c36cec45ce8a7a9b3ad4b2e7aa64497c15a9e397f6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/c1/fa/c5f4a545f72a7681e3295bab6e3600ee0862ec4391bed961fe9f735b67e0/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_aarch64.whl",
+          "sha256": "6ffb0f548a7dc126067fdfb7b2325ab5dfcdeecc29faf5e0f0461c96d6ebfa3d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/38/a9/65aed4f8fa7a001a7cfdc03e68e844517ab041ba6fb614b7d78a1d6ac056/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_armv7l.whl",
+          "sha256": "2876444a5f87a7c76f371af3c07c2fda563a08bc8af52568df812e8aba4bf568",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/fb/8c/44b2da991cede79bfbf52089f33a5f0168945466b3d9cd38b5dcf08e7130/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_i686.whl",
+          "sha256": "885a62ec6481ce58ab24c6357360d7a82023b62dd7e5e7ceccf59e9662a3272b",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/46/e4/109b2a5beca700237767d5add920c2f8e1ba9bd5799b0faf143d0e9cf4ef/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_ppc64le.whl",
+          "sha256": "2015fd0165e463aac3b1aadc6a1fa1e5820c14ca950821f4fe02f8a3f6a388d6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/73/e0/7df70f6dbb11b5762da5416318f08316a1c51348e0d69ec79ca5f98f836a/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_riscv64.whl",
+          "sha256": "eb41e1906502ac80d24ff343f45008552a3f5b5158607959fe6a07dbfc6eb037",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/1f/bc/523aa1c08bd69b5654621beb3dc1a9035715a4a63762fb8d219d6fb3eb81/ast_serialize-0.13.1-cp39-abi3-musllinux_1_2_x86_64.whl",
+          "sha256": "ca9acc67f796aa2554fa3037dccc022a4b08b38b2ad153edfac9c9bb7cb1f3c6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/66/83/6607060659998f00afdea0d8375c1e6e2b7d515ab905090d9a5a02f48851/ast_serialize-0.13.1-cp39-abi3-win32.whl",
+          "sha256": "4f98da562e5901d69c7dd30885594c5438f859edf354e9ac7517d188fb026c3a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/9f/6f/bafd6490fe7b355627fabe95f4417e3d02da93102c8552550eb9a0774e1e/ast_serialize-0.13.1-cp39-abi3-win_amd64.whl",
+          "sha256": "ddf7cbc9c8abf70102c4a088efe154bb86bfb825b0a10e556d2b15972cf99bd7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1-cp39-abi3-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/11/25/4235f4b375a67a37ac595bf478a5407a744eaf7b64113c1c3a5432b8d954/ast_serialize-0.13.1-cp39-abi3-win_arm64.whl",
+          "sha256": "48f11d96c9ec71119612f8e79a8c55c12f2b136716d68347433c561d27a25f43",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "ast_serialize-0.13.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/21/d5/5dc1ee8a80c3b20a0b63c61b43ba6bc53517faecd1def47bcd752d22268e/ast_serialize-0.13.1.tar.gz",
+          "sha256": "401cc84e8888d4d76f2c8d296fa006ed1a5ff993b6aff90dd777c03973efd025",
+          "kind": "sdist"
+        }
+      ],
+      "role": "transitive development dependency",
+      "license_expression": "MIT",
+      "license_basis": "Installed METADATA declares License-Expression MIT. Both installed licence texts were read in this adoption: LICENSE is the MIT licence of ast_serialize, and crates/LICENSE is the MIT licence of the Ruff crates with the MIT and Expat notices of the libraries they derive from; own metadata, RECORD, actual installer, exact-version primary PyPI artifacts and full own hash lock observed independently."
     },
     {
       "name": "attrs",
@@ -600,35 +968,737 @@
     },
     {
       "name": "coverage",
-      "version": "7.16.2",
-      "metadata_sha256": "a5447449aa5b0b5a8b7c6a800434623a70c316750fcdde7ebd5b0b41fe756f99",
-      "record_sha256": "5f8a6f003b4e545c5323b30ed839b0ee98bd9a87ed5b229178fc215899fd342f",
+      "version": "7.17.5",
+      "metadata_sha256": "227b34084b3bd50094e18157ba6d9b26a83170ca1ede084f0151c7d2e7d20119",
+      "record_sha256": "03d7bb9f1a7a6add855e3b084abf1b98c0aee6b4853205c949456bc084ee29d4",
       "declared_license_expression": null,
       "declared_license": "Apache-2.0",
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "coverage-7.16.2.dist-info/licenses/LICENSE.txt",
+          "path": "coverage-7.17.5.dist-info/licenses/LICENSE.txt",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         },
         {
-          "path": "coverage-7.16.2.dist-info/licenses/NOTICE.txt",
+          "path": "coverage-7.17.5.dist-info/licenses/NOTICE.txt",
           "sha256": "80e177ab397d5f332954693a52abc1b34b06c5792dd57297608b6d68a2f6af11"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/coverage/7.16.2/json",
+      "metadata_source": "https://pypi.org/pypi/coverage/7.17.5/json",
       "allowed_artifacts": [
         {
-          "filename": "coverage-7.16.2-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/3f/0c/7a64e1ac90541a8edf50daef0914848011fb057a5bf55284a4811e21939a/coverage-7.16.2-py3-none-any.whl",
-          "sha256": "11d28e9123a9156cb405d8d27b44256c9a58fb5decc2073a8f17862057e3aa0f",
+          "filename": "coverage-7.17.5-cp311-cp311-macosx_10_9_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b4/56/9cdcc9e32110ac5eeff45c4145554a857442461e490c69a127730a449caf/coverage-7.17.5-cp311-cp311-macosx_10_9_x86_64.whl",
+          "sha256": "d1509908115683c92428ab9da815f3f096a6fac847725acf16844c2ac3a5e8b3",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.16.2.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/2f/55/d1eaf3e73781174340a00dc1ba2aee8a65f82fadb18e2797b192b6b3925b/coverage-7.16.2.tar.gz",
-          "sha256": "ca64d9f1f384f151b9511bec01126072acd2f313439f8ed015a22d8790aab6fa",
+          "filename": "coverage-7.17.5-cp311-cp311-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/cc/0a/774f11464a2ff09ed78cd59b8e32d6e0fca2a050f3838998472253b6215a/coverage-7.17.5-cp311-cp311-macosx_11_0_arm64.whl",
+          "sha256": "876e9baf231e2ee8094472cba165f91ea8702e1a5fbc1258369b995f6778730d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/a7/6a/74e8594ebb5af6dfddd524910eeb59fb33bd5ef669dc3b8abd6e8814b2a2/coverage-7.17.5-cp311-cp311-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "99dfc48db472e0885aa5e68ff51378a7bb92dcb6fd3bdd2451974f2b3c6d1de4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c3/f8/d6a9bda022ed2c7195a15055529d0cbadfc01aed20c9f44509474c3624da/coverage-7.17.5-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "4b47222f9727cd1476518ce6daaec7cf7c13f72eaeef8b1f8bb68f98b2372094",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/dd/b3/e0cec80c9f1b556cd52c7188d2e975c3bb9a727719aebcb530993d308710/coverage-7.17.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "f5fb98e77259c8ae4c30dfbc954011544237badbf8392453cb7ad7a511db4272",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/1b/06/a2a1244d91617342b714747f2477904bc605d4ec953f071748f6590d09f0/coverage-7.17.5-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "dbc3ccad8cb181e5c09fe26d7d81374bf044392940f3cfee31b22042f5f94e9e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/b3/ec/805cdaba24991add751e2933988f6287c1dbb7b934447f22f290340acfc3/coverage-7.17.5-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "768a2708a99f2914cb0c55aca585266cc8e34816479b80f4c6dc0097c776dfa9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/1b/4e/fdf5410f0aa77485bcea704872a6a62d8795b5b2b08861f467173e3d7341/coverage-7.17.5-cp311-cp311-musllinux_1_2_aarch64.whl",
+          "sha256": "4fec87aace4b883a6f2602057126e7ca2ebb882a99687ffba48f101d167a24da",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/42/42/490aaa279a33186f302693606e94d5439fce4c28796df42d92552deb1f2a/coverage-7.17.5-cp311-cp311-musllinux_1_2_i686.whl",
+          "sha256": "6b7b859da1eed3e6a97b471696f10224e35dbea988daa3fbb351cacc49fb4839",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/1a/f7/905f19eed400dfc4e2dbc4b6e3bbc0c9fe3723337935e22a757b367c7d3d/coverage-7.17.5-cp311-cp311-musllinux_1_2_ppc64le.whl",
+          "sha256": "762e05954e70010aec3943ef76f57153d23fc6fc45c19cfce2575b43c94333b7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/6c/f9/588b54ec310240b76d8da631ba744027a06ab750f0264aee0b8a2e636bd5/coverage-7.17.5-cp311-cp311-musllinux_1_2_riscv64.whl",
+          "sha256": "5673c1ad0ac38437deaf6770276e3905f694514df655791db69f2ad8278ce5c0",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/84/ed/f1477ac41e5c597384aa0c5d976f4577c6b105e2ce86ed6ba431017ac276/coverage-7.17.5-cp311-cp311-musllinux_1_2_x86_64.whl",
+          "sha256": "562e949ec34246edb13109cfd041ed0c13bab00ce51395eb71774618c5a45983",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/97/c6/1c2300a3c217b186d2aee0abdfd55ecdcc39a38019690fd2c08c38dbfc27/coverage-7.17.5-cp311-cp311-win32.whl",
+          "sha256": "60748019cd4ac9cb4d0cff25c9fc598d592bce92a43c674408779c63ff3b1838",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/92/e7/5a57d5ad64bc8c54b6dfa80afcc92dcb54101f93b96d4cf3fcc49d793c7c/coverage-7.17.5-cp311-cp311-win_amd64.whl",
+          "sha256": "d21495570f2f8a909eea9b399bf1b110f45303282bb85d70d1c1eb7ad112c581",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp311-cp311-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/8c/02/fabf1c303ba3846aa29826cfa80019c0776e915f56977d9561dfa9059fd9/coverage-7.17.5-cp311-cp311-win_arm64.whl",
+          "sha256": "f10693c98af789de9e0e167695a5542fcaf75a831c8af22e91fe20fe31547c12",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-macosx_10_13_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c4/ee/1467145334e11bd29bafd5f9c5c3d92913d734d3667d76f6b26ec3bba31c/coverage-7.17.5-cp312-cp312-macosx_10_13_x86_64.whl",
+          "sha256": "86bd1104afcd9e2662db9e1ceee43244c3e3326b5cc35e639e27eb3279291516",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/c1/47/9aba7731cc1adb528091237fd0fbaf9b25fd158615af33148b9bfe9c8cb4/coverage-7.17.5-cp312-cp312-macosx_11_0_arm64.whl",
+          "sha256": "a8d155703b4bd33ddeddb5508fee89b1b95bd36a22b39e521869b19da8db2416",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/56/fb/5edd6fc2f41225210b5b13570d16644f98a85e04811d07136bf434a85063/coverage-7.17.5-cp312-cp312-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "9df0a56a23d69866eb988f552f6744c3e217c6cfda26123dec5baed84bbc95ca",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/3c/a6/cb2e35022af7f3ffc37c0cdaae660e6468bf1e598f9e0c7810e15afe6dc9/coverage-7.17.5-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "f3c892bf8861acd9e8fe18060672ad736d0ec983ad1f64c12eb0abd6cf17b02e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/64/5c/65b13b1b0c44b3c686540a36aef9c7508343d70a5b07ca3ea7dd47b5252a/coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "d3caf635361353eeb945681648e0dd705067b070d1fcc4eb32473002471f947b",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/f6/95/aa2667a389c3753438645aa042ee631b65bc31ccc883d70b024d3de49836/coverage-7.17.5-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "eedecb7de6b34e98408ef29a3552a4cc4211802165989eede7779e183bc1092a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/f4/8b/de2b7e3be20340a9e17ac94914ae78a88f7486153815e888d20d1331ad9a/coverage-7.17.5-cp312-cp312-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "6eba03b3d76a84f22643db5b3c0c5673fb997d7cf026def24160ada5f986c285",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/80/67/82f87fcadca4141e13973b4bfc082d4c49a6569e5da3f96fdee3e77b9428/coverage-7.17.5-cp312-cp312-musllinux_1_2_aarch64.whl",
+          "sha256": "d78dda8748a0402277888deb81dd7070944234f32092c73fc19972e8281dae0b",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/a1/92/bbec28920dfb3d7e42963a5b0b8a60cbf600c0dad8c0050e73924b7934ec/coverage-7.17.5-cp312-cp312-musllinux_1_2_i686.whl",
+          "sha256": "bc6542dc7a25ffd0380174aaba42cdc31346c76ea5c67b6bffc585400378d815",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/01/d2/d1ed88ceb1f2bd651fdc3d4f9ebef804fa1cf9438c79a9236b8a5852a7fc/coverage-7.17.5-cp312-cp312-musllinux_1_2_ppc64le.whl",
+          "sha256": "d6b65dc9fb9f596740e6ded1b6ef4e1d4dfaef55259f045e5a9bc0ae5c1bc574",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/d6/f4/d82541f4c3a2fde4bca3f0bd872a592dc2235ad30aa9e7c106f905a42a9f/coverage-7.17.5-cp312-cp312-musllinux_1_2_riscv64.whl",
+          "sha256": "44486fe799d58b8bc73414bc0550461e47c2fd376e5bc875955d9ccd614950b2",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/97/2d/0225651af0f91c3754b336add651e6e61f49811c23a680f1db99e141764a/coverage-7.17.5-cp312-cp312-musllinux_1_2_x86_64.whl",
+          "sha256": "302aca43a47692b2348c18c0300f9ce86915564955f3a60532c436d96cf5f09f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/f0/86/6163a5c3983e315e4ad633810ae63463ce10f529d2b28f386d0cae7bb268/coverage-7.17.5-cp312-cp312-win32.whl",
+          "sha256": "479acdfcbde3f7d3f5548fc9c6ffdef57a2c9a8aa2b39c26381bc288036e869f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d6/0a/c8fab2136eeee05c693e6f2954ae383fc7b212ffbf97aad43f6d84ebb2b7/coverage-7.17.5-cp312-cp312-win_amd64.whl",
+          "sha256": "a0dadbcd473b9e2a2572827620066da0dc80f0b6f629d87b538154d4c23beacb",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp312-cp312-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/b6/c4/d2da4738ac1fcabdb53319e60db59d786a7b31fccc4832791e7aba977559/coverage-7.17.5-cp312-cp312-win_arm64.whl",
+          "sha256": "6fcca534f5b4f92fc8bfcd6d32b3ed92eac972df05d5a52e4ee30f48bd5cd5a7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-android_24_arm64_v8a.whl",
+          "url": "https://files.pythonhosted.org/packages/99/ce/34001ec55507d93db0d2eb19785c9d4db77a180de944791a4d971452d880/coverage-7.17.5-cp313-cp313-android_24_arm64_v8a.whl",
+          "sha256": "12d072a6b2f9894931025e0f03005b647396168ec42f27184e44959a111928cd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-android_24_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c0/46/cdb5dbc38a306ab73a0daafe30f9a88b85cba8650f8f4a4c5aa412224df4/coverage-7.17.5-cp313-cp313-android_24_x86_64.whl",
+          "sha256": "bfd8c631698c3b7fd2e9c03f89ef5c08601dad7271dfd8bf27a48b65baca2f61",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-ios_13_0_arm64_iphoneos.whl",
+          "url": "https://files.pythonhosted.org/packages/43/a6/36751a5e123b066acd26c8800be5362452fabc427975f4be51824a8ed302/coverage-7.17.5-cp313-cp313-ios_13_0_arm64_iphoneos.whl",
+          "sha256": "d9440a5094b3848e86671adf65b0369dc709f5d8c9ad6cef69ade6c87ba566e7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-ios_13_0_arm64_iphonesimulator.whl",
+          "url": "https://files.pythonhosted.org/packages/0c/c9/062cf3eadbde77540b0026595e2f42930675ae3eec851e5fdb6e4c30260c/coverage-7.17.5-cp313-cp313-ios_13_0_arm64_iphonesimulator.whl",
+          "sha256": "1079ee97fa14df13d2b11ffc0a7e80a802bcfce8a4d866e5b3eca9865b4fe76f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-macosx_10_13_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/64/21/efec53d480090442e12e4f052e4be73da2c1b2d55291bcb6e2fc2b70f09c/coverage-7.17.5-cp313-cp313-macosx_10_13_x86_64.whl",
+          "sha256": "af026eec5cea4a5d63666232c22740df7bb8e996f715fb2f6bcbbb58befb8cd0",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/24/47/2c9a44b8e74233227a52442163886539cf1c390c5dacc711e7de3c2abe8b/coverage-7.17.5-cp313-cp313-macosx_11_0_arm64.whl",
+          "sha256": "28224f47e98cddc7e0f94c3a584385e06108c9d98c440057fc6dcab07fef451e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/28/15/b84d6c70a4ebb8d4cf20e5717f8e9d001a167db393b74cbe5aa3eaac3286/coverage-7.17.5-cp313-cp313-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "0f605c954327319522b50b61408fba593d6583f70cb30965cdddc9bb7d3d6c16",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/d9/65/a0f40c82a3b714c05fc7d70266911a55255368e728625935cce7e6aeaffd/coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "94d743e8431478a96291cdf2de4ff38458a4d3ffb008fb056d6d70493a9c82f8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/9b/32/ddb8d35438aab0dae274276efec9bd4bb212727cbdf0430d681b7a4f1d78/coverage-7.17.5-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "c0e2a3e4e729c74333a68d8fc47b0eacddcc017429614808a90d08f25b091ac2",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/f6/28/9861446c6b1295971a62ddb11f342725d38b099917527b4a1049ee6e586a/coverage-7.17.5-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "74b1037a6fd6531644b5753498528fd8b0d73d5fb12b73dcabb0680b03e15a79",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/89/be/f8ec493ddfa2a93bf6ccb295ed784f5de284ec0a3bc4d8578d23a62a7598/coverage-7.17.5-cp313-cp313-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "b9b1f8cc6d68a5f169bb5af16a83f7c965cd76016a1ab674f3ab85e7a288fd71",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/bb/82/b8d2ab2018ccb8056c2b7d3a25ff6cfd078b836e56d20795dcb9ed42cfdc/coverage-7.17.5-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "sha256": "775fba38029a831766df513d2fe1b152b8da55424e06a93731ccbf30a49a4302",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/c5/49/dfeb8f777d730a51daa47f853d84c16cd767324e818baa5aea6ac17271af/coverage-7.17.5-cp313-cp313-musllinux_1_2_i686.whl",
+          "sha256": "ee6685ab93e0d8997aeb27bd52611fb13f85c631761ad8a3439a85eddcc23ad0",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/06/7c/2fc05fe5ebd0df22b0dd6f70c1cd64dc91a9220173aad549aae4ff546fe5/coverage-7.17.5-cp313-cp313-musllinux_1_2_ppc64le.whl",
+          "sha256": "655873262abc58dfb0524e12e32fb329d9de0cbf55128b49c14397ace9516e79",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/35/32/e16c4976a42074af721f2b78f2e937c089ad4fa1d01e885adf47e3f5a155/coverage-7.17.5-cp313-cp313-musllinux_1_2_riscv64.whl",
+          "sha256": "f614dec8b19edd02b8cd909b6f06ff98fab95236393be168e662b73dc86f092f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/36/6a/0c843e63a9ae0609b4df5282c9f122edce1a4a987dbb150d310737180213/coverage-7.17.5-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "sha256": "8db5fc4cc2c2da481baf0f3af6be98dcb5f19780f257234b9250d0031231ba44",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/e5/a6/7702c2f04081e9435d9770147d96ef48e60c0549e6aa06f1aafc39007da5/coverage-7.17.5-cp313-cp313-win32.whl",
+          "sha256": "8d7300c015ea3feb71e68047d6fbe9b0f370f1c70aeae4ef425c8b5d7db196c5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/18/32/6f446abeeb15cc2a39cf622e7ef4712d28dfa33006a87abe105b057615c6/coverage-7.17.5-cp313-cp313-win_amd64.whl",
+          "sha256": "7f3dbd41a1e3bb34c9124538b529f8eb2c58d41db75e9dec02a2a552475183af",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp313-cp313-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/22/0c/7a715b1cb1b589ed572112e65a9066614578dd7eca850bee372e3cf0752d/coverage-7.17.5-cp313-cp313-win_arm64.whl",
+          "sha256": "2159895411611102d12dedc933f8040b037478c23aa5425f969b364989ac0a33",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-android_24_arm64_v8a.whl",
+          "url": "https://files.pythonhosted.org/packages/7f/37/2976e6696e6db91bfbf05d92cdb58724c31f94f084bcb4cf7e0ac0c22b3c/coverage-7.17.5-cp314-cp314-android_24_arm64_v8a.whl",
+          "sha256": "2bce160fa8f257b6b9e9d3f0d87c47d30b3e349b547d0356104d076d73bbadcd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-android_24_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/f1/81/fd25e3a0c397b046d08a1d14accf151496d6f2865ad02bd4561e1fd88763/coverage-7.17.5-cp314-cp314-android_24_x86_64.whl",
+          "sha256": "014e08347c3a1f09f57a0ad74924b3a10aa9d0d2760058931eb2702a8fc560d6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-ios_13_0_arm64_iphoneos.whl",
+          "url": "https://files.pythonhosted.org/packages/f2/be/dbc104f9aa73ff2bb4cfe3863a3a07721e6d08329d7de0e10096ced0f855/coverage-7.17.5-cp314-cp314-ios_13_0_arm64_iphoneos.whl",
+          "sha256": "63a8196970e27f78fd92fa585e9d5945bdfea6c9c1131b2fda46f15b93556b3c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-ios_13_0_arm64_iphonesimulator.whl",
+          "url": "https://files.pythonhosted.org/packages/f1/07/e4bc6e896628b9ded084063b3f3304d74623ec0ef904d1a0b083cbb267d6/coverage-7.17.5-cp314-cp314-ios_13_0_arm64_iphonesimulator.whl",
+          "sha256": "8b8e8e62c0961611f8ffdd7d50b15667c3fcd4b72a3f902d3d39b471540dba25",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-macosx_10_15_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/82/45/c0fd32e9073ea1261fd4cb2309d0946fede258eda923531eba95065db321/coverage-7.17.5-cp314-cp314-macosx_10_15_x86_64.whl",
+          "sha256": "219f209e43837621966bb871fb39bfe5afcd55cad59d3b3a87150e9783a23239",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/9a/70/02f53d6fd43173d1624cfee36b2e18443259c57d693e48b6fdc3f0bc5701/coverage-7.17.5-cp314-cp314-macosx_11_0_arm64.whl",
+          "sha256": "b51642f3eb888a6c0b9403c5b5b7d0040bb739321ff9eecb42f5c92bd5c1c5d8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/16/83/b43850af3a3a6723f0b27710e70bd622a7a67606e52cf5e9ad6b0fb0b2cb/coverage-7.17.5-cp314-cp314-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "3c9f9b79a46f348bc004e4cfa6aabba5d6775e65e7ed881ad559809b282bbbe4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/df/6f/8343e92c0c3c51270f7ed15bb0875e04037caaa2bc415a1ab02a1662da63/coverage-7.17.5-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "bf704353a9da00a67bc5965ba46dee91ee472a54369ebc267eeaacfe85ebc0db",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/80/74/b456d007a4ae03915ae657b39dc3b9e7c27a40f85fbfed18f5b454ea1e9e/coverage-7.17.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "f4500a44d9dd25f6f702a447c631fdf0c6a6897e578358e0dc70f40e1e0839d9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/db/8e/4ba56c42492a4ab045b3f6a076f6a12099ee15d1ec1e45472300fbc4301b/coverage-7.17.5-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "a6e38e0c7c3e8ebf0b05ecfaff20adaee5a40d22c7db5a2db934609af162f920",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/b3/ce/eb7853064deca7eb2a012050d34acce554934e34f0f7b35709f47ba98a25/coverage-7.17.5-cp314-cp314-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "dccefbf7fbadc70b22f2f983797b7b50e46a093c60fa500853c1370c691aa725",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/d4/35/e27668152f799cca3aa180aeaa5ad3629a8f3e9a9e16ac250dcc0d3402f2/coverage-7.17.5-cp314-cp314-musllinux_1_2_aarch64.whl",
+          "sha256": "2a7c84a272caf2995a9ed2afd1bbf025157ef423a2d12634915cf58cdab519ee",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/f8/e2/bac905fbba47ad2a5402fafe9cdec79ad740f5785e02234cc5c962e5f38d/coverage-7.17.5-cp314-cp314-musllinux_1_2_i686.whl",
+          "sha256": "45ecc567c5d1467d3f37d40d63c4057bc6e1f5d0b800403ed9752cbce948be89",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/9a/65/60d56f1d9e81ad12af937d5e1a3e1a2866009bf8348fe971a1d5ca17785d/coverage-7.17.5-cp314-cp314-musllinux_1_2_ppc64le.whl",
+          "sha256": "d0f8017c68922bff9e079c636e2289b7ac03cd5e0c87387add53aafc54560ea8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/b5/2a/8f19c62157ce3232c90d13f8e1a4b617d64195c2f62a71c33da3c61b6e87/coverage-7.17.5-cp314-cp314-musllinux_1_2_riscv64.whl",
+          "sha256": "b505712c60167c8b13111ca33b70956e2de2dbcb728044c8312cb42b11c575fa",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/e3/f7/358ed145c99aecd02b00643174499c407a61c3a51fd76fd889a14110c7d1/coverage-7.17.5-cp314-cp314-musllinux_1_2_x86_64.whl",
+          "sha256": "401137e7e800d02ae69bb9658ac30d93b7be913962e9d4ec4540dba7a9388d5a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-macosx_10_15_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/30/f3/8f28f1b94c7bb9bd9f3b2861c4dfb2d493e0bf1f72c40dff83080ae28778/coverage-7.17.5-cp314-cp314t-macosx_10_15_x86_64.whl",
+          "sha256": "bf6919429058f6a7ebc150f89c147a705af7af205bd1803a9ec402967d17d939",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/b8/e9/2732730b5e512a1f462215a1add7ea3bf1eb9c3a3aaa294791215406f6fd/coverage-7.17.5-cp314-cp314t-macosx_11_0_arm64.whl",
+          "sha256": "5de638cf08bb9686c7f2e4838ade3d23476d541b4bc61ad0e6eb8d7a3d2e1365",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/04/6d/23084f43a0f9215c6e7ac5cfade03e0170fca521fa71296d287667c680bf/coverage-7.17.5-cp314-cp314t-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "d7c5ace6c1bbb76b3731d03eed8909cb452bd234e67e5613775f790b39a8f335",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/67/d5/69ac3a4de04700ab496efb7b4136607a222942a78301e708efa4159d841a/coverage-7.17.5-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "59c3f3fa4cfd26582ad4fb95550ad91a6b5e9ae9344924131ae23e11d1db8c01",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/d9/30/8958b426cb2faf69f92d33cf3d0294f56fcc4df7ad2b38b64e4972928c69/coverage-7.17.5-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "a0d6bb2076e78915d73b4e7dd494bb5c539c07bf62f51d765f12ef7d8d124940",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/7e/26/10cb3951719cd5eb34d2373946c19389ed01f140c15f73f7e4a8dacd0b12/coverage-7.17.5-cp314-cp314t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "0a05d25d059ae015e3b8d2a85110891511622614bf531de8d08729ee27ba6e8d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/c8/5d/eb41696619d315b42a1b70d7355f05d7e549b97d313dc83c2657e613471d/coverage-7.17.5-cp314-cp314t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "68ec3bd2816a899291a0c6e352d588cb280653c499cb7cfaf730f4e146713c02",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/ed/04/d23936bb47cfd2ca65b6e15a3947fd5c1f1aa55a370a5fa893b76e127455/coverage-7.17.5-cp314-cp314t-musllinux_1_2_aarch64.whl",
+          "sha256": "277bdc01a01445f864b61be72e0fc96cf080911dfe89559431f3db633e56ccec",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/4b/88/26a3b220ab022c9cc6042e9d71010205941d891d5146abbc92e38d6887f1/coverage-7.17.5-cp314-cp314t-musllinux_1_2_i686.whl",
+          "sha256": "941145d4a6841b17dd0f05b6a87d919fc9748442889f197dd7a7ba0c4378a852",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/4e/80/93b35fa147a4c4cb734b80f7983bd5164a3d2cd64cc4a29dcd37140d231d/coverage-7.17.5-cp314-cp314t-musllinux_1_2_ppc64le.whl",
+          "sha256": "89394efb4327c667733f65ab48482f1d27615864e89d4a19c232d275b8fe522a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/4d/80/8d09570047626d44adfe293eefdfe574b28a75eebc20ed23e9d7391785be/coverage-7.17.5-cp314-cp314t-musllinux_1_2_riscv64.whl",
+          "sha256": "8fcaa4bb75eea24a48ebfd5ef902e38ffd37f87cdf687214d38790a18b11dc0d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/ee/69/1f18616e7c9e2435b6a0e2707de93157d8a7784f96639ffd4f0137225796/coverage-7.17.5-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "sha256": "6c0d5ad70799eab377517ec2c0643254b9f2051c34a05a2c238ca80730c5243e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/98/f9/22db58a5e59fdd5afe2b78f89e2c19e42495a9fc48407d3131fd40a60f48/coverage-7.17.5-cp314-cp314t-win32.whl",
+          "sha256": "bbf955e8e412ee8d04bbf1e63f531a2861754dfa6929e725edb00bc1a87776b5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/40/30/ee217631682046f2d67c98e489f6344e875b50ea95e6929526936d199a47/coverage-7.17.5-cp314-cp314t-win_amd64.whl",
+          "sha256": "0a64c637ad6db4eac3294640f93f41ec33b2f7f9a49db7f8edf9fc6d77e0b14e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/10/ef/007796a5295b10d77dbb0350066b061ee94e31c56a1e45e7c7825d6845af/coverage-7.17.5-cp314-cp314t-win_arm64.whl",
+          "sha256": "d30fe4c37231567cb52eac75580aa8e219d201cd027f8db0d17de538e62a8b3e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/b2/3c/0b8dec7985a1bdf41179011a16166fd6cfb4e7dd5c05c4066f419223f892/coverage-7.17.5-cp314-cp314-win32.whl",
+          "sha256": "551a380787f691b65f2db738cbdcfb1c37dca498344bb745d7a4a90620ce695a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6f/28/79bd01f20e45413dc4f87d8df6e72f7fc7d58f42afbb007ba41473fb2701/coverage-7.17.5-cp314-cp314-win_amd64.whl",
+          "sha256": "4bc0cf5a6c95af7b9ea4e8f0401d5f156e74d2c8daa055f46eb16685af208c48",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp314-cp314-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/9e/89/8908a7395cfecfaca8fac96504a8ab7a4c3652274cbb45cdd84270b2b328/coverage-7.17.5-cp314-cp314-win_arm64.whl",
+          "sha256": "01d78da09cda8740bb17977fc219f3abd8f7960ea55318bdb74e5779b01c15e2",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-android_24_arm64_v8a.whl",
+          "url": "https://files.pythonhosted.org/packages/62/76/ad0805b3f7a00e5a195e264607f269aa16be17e29b69cb292471d071b324/coverage-7.17.5-cp315-cp315-android_24_arm64_v8a.whl",
+          "sha256": "45f260e732d0d3242569e59603a52420d597f4a428e6dc7ed032356e4ebb72cd",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-android_24_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/20/77ee5cb6607324ced20c58b96f620b762edb68407120d5b461ded91ca086/coverage-7.17.5-cp315-cp315-android_24_x86_64.whl",
+          "sha256": "67856f41645c1a671f63372cf136c0d5faed4d207dcd5a64cce56310445d8432",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-ios_13_0_arm64_iphoneos.whl",
+          "url": "https://files.pythonhosted.org/packages/02/c5/15817c2c80c068861413ca71592b9d6ddbb6c9851b3c5f0ae9ffc74f89c7/coverage-7.17.5-cp315-cp315-ios_13_0_arm64_iphoneos.whl",
+          "sha256": "96ab6477bdde34353b4be2b1496a28c0658a10f940289fbc99423d6764aa9f5d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-ios_13_0_arm64_iphonesimulator.whl",
+          "url": "https://files.pythonhosted.org/packages/7b/01/e5725fdde946b8ea5f12c2b6dcb00695ff0850f3f8c586014224ca0107fa/coverage-7.17.5-cp315-cp315-ios_13_0_arm64_iphonesimulator.whl",
+          "sha256": "e0c7ac769aa95e169386786e7b7f40857f5a66cbebc0ff7070418d857c4a19d4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-macosx_10_15_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/71/65/3c8a9b829633b4a779a4828d07dfbf793f8105e726b2364a2c20a6ac75fe/coverage-7.17.5-cp315-cp315-macosx_10_15_x86_64.whl",
+          "sha256": "63b3245ed59a692de79462101671212e412b0b983a242051b0d7ad64805f621f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/fc/e1/d82a0e2ff8cd147feea24d18ab3d6303b88b77b8ad70c394dace05705b3d/coverage-7.17.5-cp315-cp315-macosx_11_0_arm64.whl",
+          "sha256": "b384354a86ff4ca35c9979a9eb8d4acaa1c5e227bafa8c9b73a4b7ed6702b2ca",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/c4/9f/f831bf5d505dbcf8cfb1ae729d11d3070543f457f7856d669f76d61fa9fd/coverage-7.17.5-cp315-cp315-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "a15d56e90773263335fd38cfec0079ee0373d5de1ee6c59af7c96b7a87304743",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/84/76/272b848cbf38a638828db362cd21f42cb9bdd96966a3fd8a4bbfaf7ad9ac/coverage-7.17.5-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "647de3a0c079fd2c104dd49ecb2cb903af4c3733a9ef774a4b782f65e8f7471e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/12/f7/b837edf25fad42ba3ac469606586c67d144416254953000600b9ffd567a0/coverage-7.17.5-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "0df3a304f7f6dc7f1b85a7fc84e61fc7d904e10694ead41bbf8eae79d4e53a81",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/6c/a6/87d72ee0837510bfe7cfb1549c3fa2c51315d8ba6d58dc2c775ac52e1b05/coverage-7.17.5-cp315-cp315-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "dd7213a8aaeb071a95bfe8457dfbe4cfaa2ef41dacb8f0df5fba926381f2d44e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/3a/44/109e6762abb830562d8e0183b1a56911cacd4ac0201d64434a2a291676c7/coverage-7.17.5-cp315-cp315-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "c5d34ab7fe49b121e258ebdc2696d2455e76a79f0f637960ea7cc9ad56621fd1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/f5/29/16f87addf5c5711ee21556124a9c3b01e200600c3b84493bfd1fc03a4545/coverage-7.17.5-cp315-cp315-musllinux_1_2_aarch64.whl",
+          "sha256": "db1a9b95feb7a9fbe9a05e32ba5af8ffc558ee0f97fbc133597f734f55c5cd96",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/a8/6d/9fb59e3d2e18da161642a8b7fb44c77024704e50a808cdcb6356c5026de1/coverage-7.17.5-cp315-cp315-musllinux_1_2_i686.whl",
+          "sha256": "7ec64d07e59c514e1cd630a2ff6ab2a7f9f4d5bf67a2a68a892da28f6be823d3",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/32/69/aaca01dca471afc94cbeb27a2f654208ce7a16687ffdf8889da75050f3f4/coverage-7.17.5-cp315-cp315-musllinux_1_2_ppc64le.whl",
+          "sha256": "ac784c23ba11bce498fef814490e3af201294888db7c072acb1a3e52c7da3b57",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/ce/46/ac1bd6dbea37f3f9438448f6e135224e1efeebd0dde96d0109a6402cf428/coverage-7.17.5-cp315-cp315-musllinux_1_2_riscv64.whl",
+          "sha256": "93aac8e16e5beb17c2598483d2b250a00913121080a0e34b8ccea4909c4c63c8",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/36/4c/d047052c9f0c49c3af19b6a41684576c09e3844095f10a600898feaf24ec/coverage-7.17.5-cp315-cp315-musllinux_1_2_x86_64.whl",
+          "sha256": "d5ed84b9099d944cd3f0e5a3c2bb1e1d800de516f0b93c5f47fa6ad994751e9e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-macosx_10_15_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b8/63/3e282258bf324971ed083ee318e09e91a17989add4bf66cbb6d342cde2a6/coverage-7.17.5-cp315-cp315t-macosx_10_15_x86_64.whl",
+          "sha256": "e0057a44d88c407f4a75bdb6f0a3caf08274337183ca02a41d03ade284ffc224",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/a2/54/7edf0016b03f318216dec252bb8d9c5890e1e569083876133b7ef5a73a3f/coverage-7.17.5-cp315-cp315t-macosx_11_0_arm64.whl",
+          "sha256": "b05d66ad09cec4ccd02aa4cbb829993868066669e0eb5f075b357eaf79f0688f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/c2/c3/84f17293188edd5468b63b8d5570892e0bc4a9b592b65bf90eea839347a5/coverage-7.17.5-cp315-cp315t-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl",
+          "sha256": "dbfaa788877be4e15a7baaf5ac8cb1c2ddd8dbfca08c2f9ece099bc30c1ae986",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/aa/5e/eb664f51d513e3b8e76a143f3ad842c3d02e84eab6548817c0614e2b6885/coverage-7.17.5-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "948278203cbf4852b210e2ddd1e37de54a2c9140b1dde46d77333f357943560c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/49/08/319df59ff670afc71559d8770e32b0ec0f477f010030baf9433d0fe8ebd8/coverage-7.17.5-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "f106e1b972f274ac6c3c94da3d2542a7215daf3109e24f5c745adef5bff4e18a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/c8/a2/ab0cbae08c23ef699a4fe607ad768e72ff7f3f0e8337e76b183ba5509099/coverage-7.17.5-cp315-cp315t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl",
+          "sha256": "4a43b2060a35fd30efd0585359d499a10cc595b1ae75560502fe875985bcfab1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/90/4a/c5c73172d4c3ee406915dbf6b0d5003b84407020f71414b7eadc38b5404c/coverage-7.17.5-cp315-cp315t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl",
+          "sha256": "0814542b125a3c9b41ea02d11546a674489be24b407e91b35b3c1e42db6b7e95",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/69/53/f4c7588453c31c0fdde9f0fa0f7ee6287fc30f05135cd018a9e9d4bd969f/coverage-7.17.5-cp315-cp315t-musllinux_1_2_aarch64.whl",
+          "sha256": "2c20575c47361245fca2ed82583f7a926a83b25ea330fb2f2ea08e7b5202ddbc",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-musllinux_1_2_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/13/b2/8a53df64ce45fe16757f19d45c36a51a72a61c2975bd286e26a25c5a46ec/coverage-7.17.5-cp315-cp315t-musllinux_1_2_i686.whl",
+          "sha256": "5cabd42e2fd215cf8b4dae255eb7e73f51a72bcc83e305dc36b962b3e5d70705",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-musllinux_1_2_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/80/0a/77ce82c7cab0abcee05c3be19241bb799bc94782ab6b29b18f94a0a9cf70/coverage-7.17.5-cp315-cp315t-musllinux_1_2_ppc64le.whl",
+          "sha256": "78ce2e17be3aa4106bde5302f51a9cd306321bc76c31158ed4297fa0ee3c4203",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-musllinux_1_2_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/bb/82/494b8cbcc4147ecb9de49b69c57403f0bdc887a99ea96cc282597de5970d/coverage-7.17.5-cp315-cp315t-musllinux_1_2_riscv64.whl",
+          "sha256": "eb9821f67564105ac4e0b67eda3ced8acf80a905748d1484e11292b623a08d03",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/83/eb/c9c6eae88b285d6d4f9aec2f63b8a2835f39eba5d5396a008bf099369e2e/coverage-7.17.5-cp315-cp315t-musllinux_1_2_x86_64.whl",
+          "sha256": "c76d974162f46d6c2d17cba2b7057bc01c39febbe2ab044cd83e165eefc47d0b",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/02/70/c68a773ec142fb70b66da4cadc7496ad6f0a10e0b2f483761031f5c1a118/coverage-7.17.5-cp315-cp315t-win32.whl",
+          "sha256": "b02abbcbf204919bdcb856c185596f0e17d5c917d2aff9782c2ec5981a12d804",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6d/ec/231a0dd5b3b2325fc18cf738c4d7e9cb2f52fef0d9c50b60d468bf47d9d4/coverage-7.17.5-cp315-cp315t-win_amd64.whl",
+          "sha256": "74b0023f43bb9e5e567d74d1e5214e7f1bc5bfaa3f82401ccbb0e61df3248a1e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/09/87/557da42d3a924aed77d8578274938e3f4174504fa433c16fbe3ea73b0715/coverage-7.17.5-cp315-cp315t-win_arm64.whl",
+          "sha256": "f6a8e268767e8bd3fbe5cc91f727fd347ca96b5e4b46016f112786b9048aa91d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/2f/84/b13c86005e0d5b28f9f5db93aaea42993cf46800b90f45f5c89b8ead6eec/coverage-7.17.5-cp315-cp315-win32.whl",
+          "sha256": "2299da8f6a468fd8abdc5a182c64fb7d8c33f53261a1f058beea3a5eb4a3a023",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/16/17/bfb7273db4543172f8f513852e8f9ef50b2567fdb19f6ca10170ddf7d058/coverage-7.17.5-cp315-cp315-win_amd64.whl",
+          "sha256": "ae6506a87165a9fcd9d901ed76e655b509fa8300b36b2d235d7b57e09f6e79e9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-cp315-cp315-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/6d/29/145393cafd3176aa9e70d12e2d9fc381157f0eb8d9b1b948d79d6de7fe38/coverage-7.17.5-cp315-cp315-win_arm64.whl",
+          "sha256": "036fa857625e01d8f9a7ce2bdfa694c19ec13ef9756a77fa9f6f56223d644935",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/6e/df/233499b340a1ddbd177ef662e3f98d20989b4ebe76e0ab676afc4541a400/coverage-7.17.5-py3-none-any.whl",
+          "sha256": "6365cc9f34508faeaaf59ff82b45f6bbda0c823c731039edabc2bd8e774879a7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "coverage-7.17.5.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/b1/a8/6c44415a740290c66451e664bc42f835d65a17888be2bb17e87d6d7a27b8/coverage-7.17.5.tar.gz",
+          "sha256": "4f41d35b798714a2e79ec2097d6b03c92cd3b7de58e422fce7a1ca2c0c25b276",
           "kind": "sdist"
         }
       ],
@@ -638,9 +1708,9 @@
     },
     {
       "name": "cyclonedx-bom",
-      "version": "7.5.0",
-      "metadata_sha256": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
-      "record_sha256": "a871ac96688f25751b29e42fe00fc0ef12aa0ede0975a71c004d957c2b383865",
+      "version": "9.0.0",
+      "metadata_sha256": "65f20c754bd5a8269c85a0e87f5fd378baf1e5bd8b5459ada89deab8fcdaa83b",
+      "record_sha256": "c7865d59c4eecc32d1e46cb622ba905e642a51dca18e8e4c8b8899fb59d1f193",
       "declared_license_expression": null,
       "declared_license": "Apache-2.0",
       "license_classifiers": [
@@ -648,27 +1718,27 @@
       ],
       "license_evidence": [
         {
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/LICENSE",
+          "path": "cyclonedx_bom-9.0.0.dist-info/licenses/LICENSE",
           "sha256": "8d774b8e55770e19ccdbebe68a10c7505efaa6988257e87bfc58bf0c6675817b"
         },
         {
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/NOTICE",
+          "path": "cyclonedx_bom-9.0.0.dist-info/licenses/NOTICE",
           "sha256": "22cfe3d5461b54aafdbcd4138f0f2d9dd16bbf70251901e22a0e5766f8c63599"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/cyclonedx-bom/7.5.0/json",
+      "metadata_source": "https://pypi.org/pypi/cyclonedx-bom/9.0.0/json",
       "allowed_artifacts": [
         {
-          "filename": "cyclonedx_bom-7.5.0-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/39/f6/4da2674038e1558b93872dc6a3d10172be60db05c5ca9a5e5de73b3edd7e/cyclonedx_bom-7.5.0-py3-none-any.whl",
-          "sha256": "a3020e225107214a66cb9c79ae83e3a71640a06d4ff3a0e2f9cb0d238f7061fd",
+          "filename": "cyclonedx_bom-9.0.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/37/bb/d6867a1222f4db2b7c775b98caf8ac9344ec79be67c7594529f6a62bf9a2/cyclonedx_bom-9.0.0-py3-none-any.whl",
+          "sha256": "15ccb78616831688cab1d1ddd5e0ba2e7886cd83462f63d11d1b922f43a294c0",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "cyclonedx_bom-7.5.0.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/02/87/65a331687130bcd70152b345e05b6ec6b81b8d5fb7709e8aab48babcdd32/cyclonedx_bom-7.5.0.tar.gz",
-          "sha256": "396cc8c9cb7533d25a21f930b45d2699a1839e3ba2be9ba88f8bd61c566b51dc",
+          "filename": "cyclonedx_bom-9.0.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/13/91/f1a2a75a5dbbada2404de3117f0a0c544727382bc1352013ee1ba15ec015/cyclonedx_bom-9.0.0.tar.gz",
+          "sha256": "23394e24ff47bbf4c614e8a7d5ca5e18c64869a091f7e35f3baa2faea2390972",
           "kind": "sdist"
         }
       ],
@@ -1584,31 +2654,31 @@
     },
     {
       "name": "markdown",
-      "version": "3.11.2",
-      "metadata_sha256": "f19a0b0423c1fc32903a7916b3837d985bdda67764fe6b2818ede7ed0eee9749",
-      "record_sha256": "aeb87e81bea3484872be7aa435b187cabb7afbc9406ebdfb53692dd5dd654d28",
+      "version": "3.11.3",
+      "metadata_sha256": "906385e1715d9d55b69b1e0987c6a6a01249526f3961981cf431951ca3ed10a3",
+      "record_sha256": "035891f7c20d4caa44424dc0e40c6457a995857b104b02dea55a37788ef38ed5",
       "declared_license_expression": "BSD-3-Clause",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "markdown-3.11.2.dist-info/licenses/LICENSE.md",
+          "path": "markdown-3.11.3.dist-info/licenses/LICENSE.md",
           "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/markdown/3.11.2/json",
+      "metadata_source": "https://pypi.org/pypi/markdown/3.11.3/json",
       "allowed_artifacts": [
         {
-          "filename": "markdown-3.11.2-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/fe/66/bcab3b677b71ad286b4e607e3427499537c76e13ad2e22584ba7a7d9882c/markdown-3.11.2-py3-none-any.whl",
-          "sha256": "f80390747a2a0ff2ba54da074ce4f862f72a6685f608cd2637b646a6d83993f5",
+          "filename": "markdown-3.11.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/81/6f/1fa8970e960e5c832874399e6efa564870ade8206d57fef5d5e296b834f5/markdown-3.11.3-py3-none-any.whl",
+          "sha256": "e1a31a112232504d753e5c01bb8c2de90d3f0ba986b063e10770cf7695b09e73",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "markdown-3.11.2.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/f4/32/0b4d0297064244f04af4331b65de16237cc3cce07474171ee14222a28981/markdown-3.11.2.tar.gz",
-          "sha256": "87bf5d90f2d2882e2c02fcda182c2800456b985bff38913867c49706481514b0",
+          "filename": "markdown-3.11.3.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/ca/eb/dc0fd6eff604bfb870b7fb68b90985a32caaf3c76f67736bbf7f438acd59/markdown-3.11.3.tar.gz",
+          "sha256": "81eb91631dc97ad1efbc76019ef0f80fe90ca49ddf81546752d79989c3bfff3e",
           "kind": "sdist"
         }
       ],
@@ -2134,71 +3204,335 @@
     },
     {
       "name": "mypy",
-      "version": "1.20.2",
-      "metadata_sha256": "ed6c2c85bc919e083f58fdd42031ec98ce43ffe4bc7310457d969eaee7036112",
-      "record_sha256": "9b352310d0a8ea7cbd52f6615224dbedde9de650684f6c78d664c6b3c10d8a16",
+      "version": "2.4.1",
+      "metadata_sha256": "31b8ffc60b1280a909871b810697a3dd069f1dac7d93e0faf87948aec167e6cf",
+      "record_sha256": "f98f5b6a85604d810f8f206fed712c4992cc1fad9634408da067f79da830ef25",
       "declared_license_expression": "MIT",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "mypy-1.20.2.dist-info/licenses/LICENSE",
+          "path": "mypy-2.4.1.dist-info/licenses/LICENSE",
           "sha256": "fdf1cd17f50e1305ed8cfd37467312d27a984648dba622cef70573b5512e4e1b"
         },
         {
-          "path": "mypy-1.20.2.dist-info/licenses/mypy/typeshed/LICENSE",
+          "path": "mypy-2.4.1.dist-info/licenses/mypy/typeshed/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/mypy/1.20.2/json",
+      "metadata_source": "https://pypi.org/pypi/mypy/2.4.1/json",
       "allowed_artifacts": [
         {
-          "filename": "mypy-1.20.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/63/a5/5441a13259ec516c56fd5de0fd96a69a9590ae6c5e5d3e5174aa84b97973/mypy-1.20.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "1e1c12f6d2db3d78b909b5f77513c11eb7f2dd2782b96a3ab6dffc7d44575c99",
+          "filename": "mypy-2.4.1-cp310-cp310-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/43/73/a216580781d8de91bf4ee5865d29da862301e72badc03cb5b7781431fa04/mypy-2.4.1-cp310-cp310-macosx_11_0_arm64.whl",
+          "sha256": "2b4e0aa029ad0c1d42cc494daf86d1e0efd15dab4db7bd096ece29e8a9689c6a",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/07/05/c61a140aba4c729ac7bc99ae26fc627c78a6e08f5b9dd319244ea71a3d7e/mypy-1.20.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "0deb80d062b2479f2c87ae568f89845afc71d11bc41b04179e58165fd9f31e98",
+          "filename": "mypy-2.4.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/6e/aa/1c0599d5b0e0d09d6a7b8207cffab5c921a939f019ae44e17f2298b0fb37/mypy-2.4.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "c535efcb91f7e66f41b9bd2b5dbd78900a7609ce88f4c020d668e4c82d082b0b",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/b9/94/7e4634a32b641aa1c112422eed1bbece61ee16205f674190e8b536f884de/mypy-1.20.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "a5da6976f20cae27059ea8d0c86e7cef3de720e04c4bb9ee18e3690fdb792066",
+          "filename": "mypy-2.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/81/b0/678facc6c830ea6533362a08746009d2f93f38c556963d4e57817a30275f/mypy-2.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "0724cf95fabc87ca4a2d5b7f276b43f51afce8a3804bde704490b008e377e50b",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/a1/32/4c49da27a606167391ff0c39aa955707a00edc500572e562f7c36c08a71f/mypy-1.20.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "bb9c2fa06887e21d6a3a868762acb82aec34e2c6fd0174064f27c93ede68ad15",
+          "filename": "mypy-2.4.1-cp310-cp310-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/e6/bd/d1a660f556441009b3daec4a1066e62436599e3cb3dd0c4ddbbb84f4500c/mypy-2.4.1-cp310-cp310-musllinux_1_2_x86_64.whl",
+          "sha256": "0f0a8b8f5dee799195a3f2670a5b2617ac7193d3563f52dbef42ad6770c6a9db",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/19/65/0cd9285ab010ee8214c83d67c6b49417c40d86ce46f1aa109457b5a9b8d7/mypy-1.20.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "5a65aa591af023864fd08a97da9974e919452cfe19cb146c8a5dc692626445dc",
+          "filename": "mypy-2.4.1-cp310-cp310-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/3e/05/63fc2233abe01021f57b101b8213fbf5ec2faca057d40a349413800a9ac4/mypy-2.4.1-cp310-cp310-win_amd64.whl",
+          "sha256": "d4c343b2a720741a016d720b255e75581a50e2bede61d53250484e18562a1d64",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/97/77/f75a65c278e6e8eba2071f7f5a90481891053ecc39878cc444634d892abe/mypy-1.20.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "29752dbbf8cc53f89f6ac096d363314333045c257c9c75cbd189ca2de0455744",
+          "filename": "mypy-2.4.1-cp310-cp310-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/08/24/09fe0d2c1046508cb7cb669859fbba2ef74e4fcd13f2ddf1e9babfcfaafd/mypy-2.4.1-cp310-cp310-win_arm64.whl",
+          "sha256": "8e437811ebd26d3e6258efb562a711b385c139be597dffed5e735c801d15c77f",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/28/9a/f23c163e25b11074188251b0b5a0342625fc1cdb6af604757174fa9acc9b/mypy-1.20.2-py3-none-any.whl",
-          "sha256": "a94c5a76ab46c5e6257c7972b6c8cff0574201ca7dc05647e33e795d78680563",
+          "filename": "mypy-2.4.1-cp311-cp311-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/4b/8b/2bc7f489528db504221ad7eff6b3f83979ee57d066103c72a85d09046a30/mypy-2.4.1-cp311-cp311-macosx_11_0_arm64.whl",
+          "sha256": "79a1e79199e980fb41f219cb3d4746d25c64b0b623840d3ed57df1cdc13a6502",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mypy-1.20.2.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/04/af/e3d4b3e9ec91a0ff9aabfdb38692952acf49bbb899c2e4c29acb3a6da3ae/mypy-1.20.2.tar.gz",
-          "sha256": "e8222c26daaafd9e8626dec58ae36029f82585890589576f769a650dd20fd665",
+          "filename": "mypy-2.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/18/9a/b2f037b4982dce33645296e4394b031ade60f697f468761fa3ea8e2f8ece/mypy-2.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "4e18d0da3898b3bcd16192f15a206e7b8b8dd0f4a0b3e51aa5bd5c2afe749e2c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c4/5a/379f9bfa18bf3f8d43668fbd9ae4f2922dd027a559c461ca9d41cde1d32e/mypy-2.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "b69a15fc2e75858d6b15e91ed3a0dcff1a533265183b64734138791fe0f49aa5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp311-cp311-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/83/50/3bde18a2824ec296432cebe01752ccd0ab8a2ad784abe4390040d019b3bf/mypy-2.4.1-cp311-cp311-musllinux_1_2_x86_64.whl",
+          "sha256": "70971cc0bcb1d3f03d2eb68fa430a6481ccc03558dc001d9534d7e5fa274c392",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6a/36/8b722b88c325d317354de7d10d8fb9d4dc0f958433e873a91fc4ed21a06e/mypy-2.4.1-cp311-cp311-win_amd64.whl",
+          "sha256": "6f7225951a277dd0d6add900731d487174b7d24ac133c09d670ed63b4d8cb90d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp311-cp311-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/c2/d6/fb2bab1245658d68af8abfe776362a780c621fe0f364f2c7b53039a945ee/mypy-2.4.1-cp311-cp311-win_arm64.whl",
+          "sha256": "be4c03f33c55500191df2ed4a9b5e7edbdd1fff067fe361a5a9b1b5d3262da6e",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/c0/1a/0be9dc6af5e0e04128f18a5e36b4ca44bfb0085857d37aa6a7de1ac2b0cb/mypy-2.4.1-cp312-cp312-macosx_11_0_arm64.whl",
+          "sha256": "d63737426a048a27705a4eedb828669f4bc0873612a1b46b0b9fe892b2ebaaaf",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/0d/a6/7907e36711a8a8c703f961f076fab61793383694140bd1fd87589f3f68d4/mypy-2.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "7344869cad05f073b8cae2826774fa0161e3eb2f5c685b76813574008d77d750",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/5d/b8/7313212b29de570c25c9859d7c8e4ef2251a6d34338a1e20031d94297721/mypy-2.4.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "a20ff6cd2af7a670c64f089bfa5fbcebe8ff3bf896c5e6ac7c9862c7960e4494",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/23/8f/92966b6082ff49da9142e1e527eb9af4359a9a61632a1cfc313da96b37fe/mypy-2.4.1-cp312-cp312-musllinux_1_2_x86_64.whl",
+          "sha256": "9ed1195502cca32be5ef756b1693477f4991db2f2e34eaa90cc4ad6bea4f9531",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/b6/b4/874f6fd54b005020ad63e2cf7a59b178d16a771d478849b29b842cb0cf14/mypy-2.4.1-cp312-cp312-win_amd64.whl",
+          "sha256": "4c194c5d878130fca1ae662dfb1feb6274afbab0b40032c80147377e0ea803d5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp312-cp312-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/b0/41/5ae8e6528c2faa96e4a921a999d2c7ac7c565bee184b4282bf62ffa76b5d/mypy-2.4.1-cp312-cp312-win_arm64.whl",
+          "sha256": "71eda06e5bae51976ce869fda429159c9cec678bd02f25bb197f0265c8f991be",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/6a/65/cd19bc06b67d2df4828220245fd98569ba40fac00c60ba48bef1817d8ac3/mypy-2.4.1-cp313-cp313-macosx_11_0_arm64.whl",
+          "sha256": "3f1613bfe6726169a5680ec3dad5fe1f6d96285c12aded51ad432eadedd39d45",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/c9/db/4d54ca4f49a0113d0c956980272aefdc6eec5458f7a72b350785b9ef2249/mypy-2.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "680ba5d9f0e3fe0c746b3d14df15f2a718e4bc308a1145616a1ea691ce7c354b",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a2/45/089b4724b85f0f408941be5298f817ee89181c1ce031a73d60ebb150c2c7/mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "1fb70621535c22fd4b1a0450d37ed1d6c5eb39656a1cebfb189084c12de54ba7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/27/4c/15edbc64b0b1412bfe94c74192b3b56554ab642b85a31bb06cef6313101f/mypy-2.4.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "sha256": "4af5ad558033bf71a44a1be149ed61633522824f84c1b6bc2445d3fe2d2a5296",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/76/5b/7d160fb685994b65b0ca86d352f3afb5424f96a9e6914719f7b861fb6701/mypy-2.4.1-cp313-cp313-win_amd64.whl",
+          "sha256": "acdd82cb3a2eb10720e87706a128d75785d005a8c47e36a4973221524f41fc56",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp313-cp313-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/9a/ea/453d27f8d531f57c5f14aa73094eaa48e3fb77f680bdede2045cb64fa58b/mypy-2.4.1-cp313-cp313-win_arm64.whl",
+          "sha256": "133886ef1a7a8cf673df55d865e41580c6c46aa9b8e31e1325dfe315c038f745",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/7d/75/282d43d6fea7be984ac63e75ffd8eee146ba2f3b077bb1ca5bf3f973e0c4/mypy-2.4.1-cp314-cp314-macosx_11_0_arm64.whl",
+          "sha256": "c45485061ba08f700acc12cfc8b177e6997e6bc353605babfc0abb081e079456",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/ac/a8/9021263cc7e761451c7d8131bdfab3c0a5c2d67aa2d694670019e1ab86a7/mypy-2.4.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "727890a32f1858c09549eb55a8b234fe990d460450b28f03e8213ef925f1247c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/16/10/4192a5cea09ebbc41c534f57bd0d8f0fb42a8e810632cda6e37f072c59fd/mypy-2.4.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "beb254fec368c4e7f7f82a5f310c6470b893ec88a90b66426da971c6826b0453",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/99/e6/d3b0a7474aa4f696594a47a218b6796d9c4346fc81ed288904278cddd9bd/mypy-2.4.1-cp314-cp314-musllinux_1_2_x86_64.whl",
+          "sha256": "ec416d5d2ae689e681f5727e328723f18d8b5dc8c903a146b7851dc5727aad8a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "url": "https://files.pythonhosted.org/packages/48/6a/2ec530dacd4f77ca50d0fa05b854098f2d75e5d18c587d2612b44f10d68c/mypy-2.4.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "sha256": "0e95ad0bec03ced9a73b42514208abd24c789e67f0e1eba476e276dd7a2dea3a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/3f/f2/827e356fc4f74c60b8da42663336e035b49d948a3c11224b0fc7543086b1/mypy-2.4.1-cp314-cp314t-macosx_11_0_arm64.whl",
+          "sha256": "2875280687e64740e6ddcef43bd4c5852ad45ff34549740f6aea3f0373870b93",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/a2/fa/e58a4fcae1d238189eac758036c0921992a86e3e6209190efd96d61fc5d4/mypy-2.4.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "ea0714d2bccaf6d010c970e1d3ba2c9c2add79d2030aad2ef03167d788948276",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a1/54/a20f881801b88900923f2be1541a4b438ad0f0883e03836641fdc3d7adf4/mypy-2.4.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "63c6ff0e7ea546943001a91639c9f0c64b60d239268fa5d29e4a6c87f82c2373",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/de/1c/ff84a6133a6e89c390bff6b25d9bad6598e7891b205f4b30b496906d636d/mypy-2.4.1-cp314-cp314t-musllinux_1_2_x86_64.whl",
+          "sha256": "a5b5da107dc2c93fb0a22f7a45dbaea5dc131afc7056b5468d78e819f9a138e6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/15/4a/effa47d39b8fadf679c08e7c78559e523f9769a42a75662d2d15b2b9cdd6/mypy-2.4.1-cp314-cp314t-win_amd64.whl",
+          "sha256": "c3a4d0c47053cc90035dd3a2c321112b593ad42935d0cbfd747288e1564fa8ca",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/46/9f/b214ececb1a97fbb61ab3dfd48ae3cffd92ae2c148af4c9dc94c6c56772b/mypy-2.4.1-cp314-cp314t-win_arm64.whl",
+          "sha256": "0c5bf267645351887b72903fd2f5fbddcf85234e0e6c4ad94e2fcfb4f0c3f971",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/cc/56/de9d7bad12e3868d5f1f4279aed20b1b568b2c5e166f2d3a05b211dca0b1/mypy-2.4.1-cp314-cp314-win_amd64.whl",
+          "sha256": "51f742d4154824837ca6e92aa81f00eec222700a3c337bd258e5562a3880d75a",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp314-cp314-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/b8/12/4fa9883b9b59e5c96ff62845ad019dc47786031c45d67eaccf452cffffd8/mypy-2.4.1-cp314-cp314-win_arm64.whl",
+          "sha256": "f44dd4c5ab22df21206dd926c98381ebdbf5bfd696df37dd38ded2d23143fcb6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/57/5b/e44a2edb0b25a9f1429de770e1d0238af23302671dd40c77ac5efeb0c559/mypy-2.4.1-cp315-cp315-macosx_11_0_arm64.whl",
+          "sha256": "db599d03e7d60d15f2e0a11665c18bc52a88699fcab990fdf8cecd5be8ac801c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/59/d4/5c99dc3a28e11d2f0fcbb02df63d2d3e574dedc0f9f69d50901df305a7a6/mypy-2.4.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "c6c7210e40dd423af7d65cbe428b5906d11dc60659337bdae4e5fdf02ce32ed7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c3/c9/3108b38f4c30eabd80194f5d9771a87e27196c5e0ddb5bf4b99c6ed1e97e/mypy-2.4.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "a2d4a51db92059eecc2c33b2a5194b28585ebfd917292c015fe87a77dbff6cd2",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/dd/12/84a53eceaf11c46dfd7931fb6b8902d01fb33787d3a991e81c461458150b/mypy-2.4.1-cp315-cp315-musllinux_1_2_x86_64.whl",
+          "sha256": "01b7718552d017f88d1151f3cc9d6556d778a90bd58060a2c3d87d070f9099fb",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-pyemscripten_2026_5_wasm32.whl",
+          "url": "https://files.pythonhosted.org/packages/65/ba/bf017dc2abdf83b2f74e29c43834b7af67dc1f1b20202f02dae60b4781a0/mypy-2.4.1-cp315-cp315-pyemscripten_2026_5_wasm32.whl",
+          "sha256": "3467b1d13000812ab85dc2a3834b9379ec77798ca1bcabe434e23fb21fead692",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/5b/e4/b9b9c8eb09e70927ee65b1456cfed35710b6e4ff0b07f364ceaf2202307c/mypy-2.4.1-cp315-cp315t-macosx_11_0_arm64.whl",
+          "sha256": "9d7dafd56179d296651df9e1844b91c9517c379398f017a2a435d077a28943c1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/26/74/1ceb1ca884add0565e618d013dd24333039100dc0fcc42661561f2e1cae5/mypy-2.4.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "sha256": "d923cec43316f0e6736b8298fd00abeaaf348a091c20e7296b3aebceecb63eca",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/68/27bcf9b4efa22733b6050485ae37845b94c9b8851abe4fc60632d905c32d/mypy-2.4.1-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "d6e081b466e88d4343adffe11aff0f02df34b5b9070b4b700053a0b7294c0be1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/1a/a3/ed5724b317bf585c29f3c8be2792e97d45925d65a9c8af40ceeb267072e6/mypy-2.4.1-cp315-cp315t-musllinux_1_2_x86_64.whl",
+          "sha256": "70196470ac300f444a302a738541101893c2c57804078b33690286a7899149e9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/42/2f/005185e6ab4752fd6cc2d1a6d1421fe21979770afe2490c00c555f34a913/mypy-2.4.1-cp315-cp315t-win_amd64.whl",
+          "sha256": "de95648e0a6d46fa9929b956ed2c87c5dc9933d4d59945e6390e9d753c74e7c1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315t-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/a1/d6/20420cc9c780087139662534d128c2f3274361f8bb7e9cf0d5495a846ed5/mypy-2.4.1-cp315-cp315t-win_arm64.whl",
+          "sha256": "ef8d5be90032261197ac388d945d8ff4f476c95880798a1911760af64ddfe71f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/76/05/0c22b1f0390120a8592d31209cb6b9f932b6a0b426fe643e550de15139e3/mypy-2.4.1-cp315-cp315-win_amd64.whl",
+          "sha256": "080cf64a60b90a73435542feecf4171904cc5710658165b40c6869115d4aa100",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-cp315-cp315-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/73/fb/ac01e173629697ddac2f11e51efd10347d673f9a7311b03f4aba710ebccd/mypy-2.4.1-cp315-cp315-win_arm64.whl",
+          "sha256": "f9118a3f50de264b614861bb11814833a742138ac3c8e2e49a860b6977fb2704",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/21/5c/6e8010f8f2c4ad817364592d4b3883633417269b913fc9d5174fdeb7e565/mypy-2.4.1-py3-none-any.whl",
+          "sha256": "1784648d6ec8c2b5465e3f26241b845a0b3cb4e56c993c64abe16989e7698999",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "mypy-2.4.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/4a/3c/78ecece71ee4b5445389a4ccd11627cfb9c69e4de554d11060171f376305/mypy-2.4.1.tar.gz",
+          "sha256": "63b590965691e540a335fa74dadf31a7069142f6b72e234689bbd244edf55623",
           "kind": "sdist"
         }
       ],
@@ -4122,35 +5456,137 @@
     },
     {
       "name": "uv",
-      "version": "0.13.4",
-      "metadata_sha256": "00b8c59f203e332092ec679c6f58bb07ccb90732d6b464304032afb1f24079e5",
-      "record_sha256": "6ceb8b8e842b7b0254d125aaa667133ff5a97dd3df12818c76290c3bfaaf226a",
+      "version": "0.13.10",
+      "metadata_sha256": "259f224aadba475409cf47e7d1dbf8bb5338fabe2c3435c0c905261bb96a0914",
+      "record_sha256": "e81f768825f9741869034a051750de2b0839df6e85cb4e6fd35b5dc9794e9ecc",
       "declared_license_expression": "MIT OR Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "uv-0.13.4.dist-info/licenses/LICENSE-APACHE",
+          "path": "uv-0.13.10.dist-info/licenses/LICENSE-APACHE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         },
         {
-          "path": "uv-0.13.4.dist-info/licenses/LICENSE-MIT",
+          "path": "uv-0.13.10.dist-info/licenses/LICENSE-MIT",
           "sha256": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/uv/0.13.4/json",
+      "metadata_source": "https://pypi.org/pypi/uv/0.13.10/json",
       "allowed_artifacts": [
         {
-          "filename": "uv-0.13.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/4b/a1/de02c0913726728eca56ee258875cbba9c7b0572c63f494fd9f55c7852e3/uv-0.13.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "05e4332791b4d55b6dde8695b7fa6079b26991519f44760887c5dfbd5ca4fe53",
+          "filename": "uv-0.13.10-py3-none-linux_armv6l.whl",
+          "url": "https://files.pythonhosted.org/packages/e0/c6/831bc1bc38714524af978435d074a039e83b8e3f73b27b463fd41a214574/uv-0.13.10-py3-none-linux_armv6l.whl",
+          "sha256": "c85a2ecb62d09d61904f5405b525fcc51f971d081f8508a881fa2f9bae7543a7",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "uv-0.13.4.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/79/55/609455d21e87430c11fe734abfced50a3bdf177b2f49d41fbb19c199cbc3/uv-0.13.4.tar.gz",
-          "sha256": "b0bff5b9a5061f7a35b1d0c1a94c19af134222c48eb7aadc42f85a038be1b248",
+          "filename": "uv-0.13.10-py3-none-macosx_10_12_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/77/0d/178749e47a7ea76ad7c4a0c736b11615f2b4a1af94a9983c987b724e20c1/uv-0.13.10-py3-none-macosx_10_12_x86_64.whl",
+          "sha256": "19a76fd50a6a2bba38ee088d8336566856569be08196865f98132a08806581fc",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/5b/d6/78204b698ed27b425b9660105af4b388a379b0435ea2e77e783feca3f180/uv-0.13.10-py3-none-macosx_11_0_arm64.whl",
+          "sha256": "2a9ff188b442419c7aadebc445fcc1f287b25f99af50fa6d563b90cc0047b7cf",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/97/4b/12a9e73be39829da3ece358385c3c019ecdea91a5fc704381d584ad9a387/uv-0.13.10-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl",
+          "sha256": "e89dd26ea831dde70639ba0a798fa04a4c7c0226fd2b241da86218bfa370e495",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.musllinux_1_1_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/7c/0d/449c4c2ef493deb456e436cd66ca84992b7e7dfdb4deeccf1cdcab1cc9f7/uv-0.13.10-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.musllinux_1_1_armv7l.whl",
+          "sha256": "5bcf77c50760146ff7b41022ab7aeb1954d42dd47b89fad36b43a1a8a43da994",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/6e/1f/6b060fcb143ed2d2df89ffd363005c22592e664c694cc223f436466d6c63/uv-0.13.10-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+          "sha256": "bf7174b00c88879d4a1019b51256bbdb2dd61c55c7dc896031e16d090e380ce6",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/d6/24/0d49d21fed81aaee1da4af39bb54e72e4034d5414c9ca6f2ce84aa78b7a5/uv-0.13.10-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl",
+          "sha256": "7fa025c4b0f33b9a5357252e1be058d94157e13bfb8ae45d7e27cfce3759c65d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "url": "https://files.pythonhosted.org/packages/6b/ef/17f5c64dcfba9f87d66dd5b2fad8e9c5ade6fd628790e5a7688fbc894f01/uv-0.13.10-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+          "sha256": "50bee2a59ea9422b493aabc0cde9288f58fbcf6e8d688c30c4ecd8309459cac1",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "url": "https://files.pythonhosted.org/packages/b6/ae/5f3e517667c0335d34113317c4b8fdf2eccff4498021fca7987d60d10337/uv-0.13.10-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+          "sha256": "e52a1af7f97b717572f9e2bd69e54eb253b2c88a705500e35811c21106c439d4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/8b/99/fad906311e48fce22e4db71ee4c3df29bdb17b29eb36878f52b8dcd79237/uv-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "7cc9c41b43d583e34c781fd3446405b06e9c5fa2db468ce2a534d353db6429e5",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_28_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/0d/d1/1e65e39e182ee7053bd9c7fdb3661660a28c77e2672073e63334a5ef608e/uv-0.13.10-py3-none-manylinux_2_28_aarch64.whl",
+          "sha256": "ee3bca6523ed93c3ae0d1a90c2733be307f5f7cc5287c746214e93a3bae0da13",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_31_riscv64.musllinux_1_1_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/76/4c/ca6e23bd2e4223712d54af7e08ec7da871995817fa9efe96b52cff389e92/uv-0.13.10-py3-none-manylinux_2_31_riscv64.musllinux_1_1_riscv64.whl",
+          "sha256": "a52ee170c00d4de1d42026c4dbb00c5d7f327edcf2b2bddeecd0cfb169868ac7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-manylinux_2_31_riscv64.whl",
+          "url": "https://files.pythonhosted.org/packages/09/b5/b902c34d8c5627540c9821951f3cd24a24da2dc8c011802c697e3f047903/uv-0.13.10-py3-none-manylinux_2_31_riscv64.whl",
+          "sha256": "a9636b4430a9b8a37ecc4d85111d1fd2560ef616edf5301b84f474073bf89e2f",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-musllinux_1_1_i686.whl",
+          "url": "https://files.pythonhosted.org/packages/ae/14/174bacb5175164226b3b1649323980881f93bc9043cee19a4dcbe1da27f7/uv-0.13.10-py3-none-musllinux_1_1_i686.whl",
+          "sha256": "771a749b34477501092c9fe6d5e52f45cef944d875b0f2e2c989047a2ee647ab",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-musllinux_1_1_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/84/23/e5cef4e193cc203afaa4e034a6537cc1d63c3a4fdceb17986da0704aabb7/uv-0.13.10-py3-none-musllinux_1_1_x86_64.whl",
+          "sha256": "ee403b6bbcfda1bc7db269be5c40c1624df27b3b838d3f8a416648e00e2de5d4",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/31/07/ee90f33e833ce4df2cdad20da4f42a7b522b7647a86ed9a23c6cd5c14fe2/uv-0.13.10-py3-none-win32.whl",
+          "sha256": "3bf1c1b13cac2533a342ca16b1c5f41347cd399404c9477a04ff79c5f7cb4dea",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/cf/e4/d0704c116ada58e8450890e2defaaf2f07e8d264cf94669210e0823fbcb2/uv-0.13.10-py3-none-win_amd64.whl",
+          "sha256": "d87b9cf8165f2b3cc596e856b5bf794da9cfad6d1b110ca9d87eed42a15b3684",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10-py3-none-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/8c/d7/59a108985cfc5f1cb0afea1108ff5a0bc4994b405af0825fb3085f068de8/uv-0.13.10-py3-none-win_arm64.whl",
+          "sha256": "8b0a15613aae9a3e1c134bb5ee706583af0addced7eb1add992f8b1b3e3a92a0",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "uv-0.13.10.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/e2/21/32b8c2f5b9198d8b4db5ea395430b8c9b4839bc34403353a2e7cd5dcd58f/uv-0.13.10.tar.gz",
+          "sha256": "30e75714a9cff3aa56281c7bf533a4e93cb5bdfcc0325d3aae54b9106460bd63",
           "kind": "sdist"
         }
       ],

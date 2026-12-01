@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-10-23T00:56:32.602897+00:00",
+  "observed_utc": "2026-12-01T03:22:20.589630+00:00",
   "actions": [
     {
       "repository": "actions/checkout",
@@ -11,34 +11,34 @@
     },
     {
       "repository": "actions/setup-python",
-      "version": "v7.0.0",
-      "commit": "5fda3b95a4ea91299a34e894583c3862153e4b97",
+      "version": "v7.1.0",
+      "commit": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "license": "MIT",
       "license_blob_sha": "a426ef259d6c5d705e9c1405075c3b318093c65e",
-      "source": "https://github.com/actions/setup-python/tree/5fda3b95a4ea91299a34e894583c3862153e4b97"
+      "source": "https://github.com/actions/setup-python/tree/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
     },
     {
       "repository": "astral-sh/setup-uv",
-      "version": "v10.3.0",
-      "commit": "1c37ad07a6a961277cf70c0d37d6f313000f5884",
+      "version": "v10.4.0",
+      "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "license": "MIT",
       "license_blob_sha": "412aaf1bc1e74259e9a07f02f8fdd06f9adb0136",
-      "source": "https://github.com/astral-sh/setup-uv/tree/1c37ad07a6a961277cf70c0d37d6f313000f5884"
+      "source": "https://github.com/astral-sh/setup-uv/tree/1db35dd8eee11c5894872e0b383ae6c406cf738d"
     },
     {
       "repository": "github/codeql-action",
-      "version": "v4.39.0",
-      "commit": "6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee",
+      "version": "v4.39.5",
+      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
       "license": "MIT",
       "license_blob_sha": "b50625eb63949013cae604b1cadd42cfa1eaf825",
-      "source": "https://github.com/github/codeql-action/tree/6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee"
+      "source": "https://github.com/github/codeql-action/tree/915412ff23e8b7659517e607487dbeae018f2934"
     }
   ],
   "bootstrap_artifact": {
     "name": "uv-x86_64-unknown-linux-gnu.tar.gz",
-    "version": "0.13.4",
-    "source": "https://github.com/astral-sh/uv/releases/download/0.13.4/uv-x86_64-unknown-linux-gnu.tar.gz",
-    "digest": "sha256:2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f"
+    "version": "0.13.10",
+    "source": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz",
+    "digest": "sha256:bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c"
   },
   "codeql_bundle": {
     "version": "2.27.2",
