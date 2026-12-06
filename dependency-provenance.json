@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-01T03:22:26.068158+00:00",
+  "observed_utc": "2026-12-06T19:52:07.903802+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "718d02d2cffe448e4b1fea310f810412c4a0f9169c9cb474676c4936472bd03b",
+  "lock_sha256": "8c38a4b6d4b8d5741fbae320a0618d80162bdbd5aca1a6e62dd777c54187e1a3",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -1860,33 +1860,31 @@
     },
     {
       "name": "filelock",
-      "version": "4.2.4",
-      "metadata_sha256": "d99c0f72a7ab84c924b734018a28a5001505fe0f96280c4462b864313edddb50",
-      "record_sha256": "9ddb91d987696c841aa3f68697dc8f1aefe4c247d12a638e9e6124c13d6bb176",
+      "version": "4.3.0",
+      "metadata_sha256": "2c065c60af9331d77ce8ba03ec443eea00a2b6d93cf69fc92f17fbf587cdbf9f",
+      "record_sha256": "8d48ee35d82c7ceee462b3cdc1115897ac2e35c0bb505f21c722b0cbcad7b7bd",
       "declared_license_expression": "MIT",
       "declared_license": null,
-      "license_classifiers": [
-        "License :: OSI Approved :: MIT License"
-      ],
+      "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "filelock-4.2.4.dist-info/licenses/LICENSE",
+          "path": "filelock-4.3.0.dist-info/licenses/LICENSE",
           "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/filelock/4.2.4/json",
+      "metadata_source": "https://pypi.org/pypi/filelock/4.3.0/json",
       "allowed_artifacts": [
         {
-          "filename": "filelock-4.2.4-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl",
-          "sha256": "301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e",
+          "filename": "filelock-4.3.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl",
+          "sha256": "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "filelock-4.2.4.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/d8/28/3893324bcadf8f89b1616637468d766af3f625008c0735bf704fdfa86617/filelock-4.2.4.tar.gz",
-          "sha256": "c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d",
+          "filename": "filelock-4.3.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz",
+          "sha256": "143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1",
           "kind": "sdist"
         }
       ],
