@@ -1,5 +1,5 @@
 {
-  "title": "SPIKE-FORMAT-BRIDGE",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Format Bridge",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for neuromorphic recording conversion with explicit loss accounting. No domain qualification or release is declared.",
   "creators": [
