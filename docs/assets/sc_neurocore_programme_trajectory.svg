@@ -1,0 +1,428 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Commercial license available -->
+<!-- © Concepts 1996–2026 Miroslav Šotek. All rights reserved. -->
+<!-- © Code 2020–2026 Miroslav Šotek. All rights reserved. -->
+<!-- ORCID: 0009-0009-3560-0851 -->
+<!-- Contact: www.anulum.li | protoscience@anulum.li -->
+<!-- SC-NeuroCore — Programme trajectory diagram -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:x="adobe:ns:meta/" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" width="1600" height="1962" viewBox="0 0 1600 1962" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">SC Neuromorphic Computing Systems — Programme Trajectory of All 62 Repositories</title>
+<desc id="desc">For each of the 62 programme repositories, its delivery tier measured on 2026-12-04 (filled marker) and the tier its responsibility ends at (ring). Today: 2 released, 3 with a runtime or validation tooling in development, 7 hosting versioned contract schemas and 50 scaffolds. Target: 41 released with versioned interfaces and 21 measured on physical hardware, equipment or deployed units. Tiers are delivery, not quality; no dates are announced. SNN Studio appears under SC-NeuroCore as a development preview with Studio 1.0 acceptance as its target.</desc>
+<metadata id="project-metadata"><x:xmpmeta><rdf:RDF><rdf:Description rdf:about=""><dc:title><rdf:Alt><rdf:li xml:lang="x-default">SC Neuromorphic Computing Systems — Programme Trajectory of All 62 Repositories</rdf:li></rdf:Alt></dc:title><dc:description><rdf:Alt><rdf:li xml:lang="x-default">For each of the 62 programme repositories, its delivery tier measured on 2026-12-04 (filled marker) and the tier its responsibility ends at (ring). Today: 2 released, 3 with a runtime or validation tooling in development, 7 hosting versioned contract schemas and 50 scaffolds. Target: 41 released with versioned interfaces and 21 measured on physical hardware, equipment or deployed units. Tiers are delivery, not quality; no dates are announced. SNN Studio appears under SC-NeuroCore as a development preview with Studio 1.0 acceptance as its target.</rdf:li></rdf:Alt></dc:description><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">© Concepts 1996–2026 Miroslav Šotek. All rights reserved. © Code 2020–2026 Miroslav Šotek. All rights reserved.</rdf:li></rdf:Alt></dc:rights><dc:creator><rdf:Seq><rdf:li>Miroslav Šotek</rdf:li></rdf:Seq></dc:creator><dc:publisher><rdf:Bag><rdf:li>ANULUM / Fortis Studio</rdf:li></rdf:Bag></dc:publisher><dc:subject><rdf:Bag><rdf:li>SC-NeuroCore</rdf:li><rdf:li>SC Neuromorphic Computing Systems</rdf:li><rdf:li>Architecture</rdf:li></rdf:Bag></dc:subject><dc:source>https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md</dc:source><dc:relation>https://orcid.org/0009-0009-3560-0851</dc:relation><dc:format>image/svg+xml</dc:format><dc:identifier>https://github.com/anulum/sc-neurocore/blob/main/docs/assets/sc_neurocore_programme_trajectory.svg</dc:identifier><xmpRights:Marked>True</xmpRights:Marked><xmpRights:UsageTerms><rdf:Alt><rdf:li xml:lang="x-default">AGPL-3.0-or-later; commercial licensing available</rdf:li></rdf:Alt></xmpRights:UsageTerms><xmpRights:WebStatement>https://spdx.org/licenses/AGPL-3.0-or-later.html</xmpRights:WebStatement><cc:license rdf:resource="https://spdx.org/licenses/AGPL-3.0-or-later.html" /></rdf:Description></rdf:RDF></x:xmpmeta></metadata>
+<style>
+  text { font-family: DejaVu Sans, Arial, sans-serif; fill: #172c46; }
+  .banner-title { font-size: 30px; font-weight: 700; fill: #ffffff; }
+  .banner-sub { font-size: 18px; font-weight: 400; fill: #d5e4f4; }
+  .banner-badge { font-size: 13.5px; font-weight: 700; fill: #f0f6fd; letter-spacing: 0.4px; }
+  .section-hdr { font-size: 20px; font-weight: 700; fill: #172c46; }
+  .card-title { font-size: 17.5px; font-weight: 700; fill: #172c46; }
+  .card-sub { font-size: 13.5px; font-weight: 700; letter-spacing: 0.4px; }
+  .body { font-size: 14.5px; fill: #172c46; }
+  .muted { font-size: 13.5px; fill: #40566e; }
+  .tiny { font-size: 12.5px; fill: #40566e; }
+  .chip-name { font-size: 12.5px; font-weight: 700; fill: #172c46; }
+  .chip-role { font-size: 11px; fill: #40566e; }
+  .chip-name-s { font-size: 10.9px; font-weight: 700; fill: #172c46; }
+  .row-name { font-size: 13px; font-weight: 700; fill: #172c46; }
+  .col-hdr { font-size: 13px; font-weight: 700; fill: #172c46; letter-spacing: 0.3px; }
+  .grp-hdr { font-size: 14.5px; font-weight: 700; fill: #ffffff; letter-spacing: 0.3px; }
+  .pill-text { font-size: 12.5px; font-weight: 700; }
+  .num-big { font-size: 30px; font-weight: 700; }
+  .built { fill: #e6f4eb; stroke: #126b68; stroke-width: 2; }
+  .spec { fill: #edf2ff; stroke: #365ab1; stroke-width: 2; }
+  .staged { fill: #fff6e6; stroke: #855025; stroke-width: 2; }
+  .planned { fill: #ffffff; stroke: #b5c5d8; stroke-width: 2; stroke-dasharray: 8 5; }
+  .note { fill: #e9eef5; stroke: #b5c5d8; stroke-width: 1.5; }
+  .panel { fill: #ffffff; stroke: #c8d6e5; stroke-width: 1.5; }
+  .chip { fill: #f8fafd; stroke: #c8d6e5; stroke-width: 1.2; }
+  .t-built { fill: #0e5a57; }
+  .t-spec { fill: #294894; }
+  .t-staged { fill: #855025; }
+  .t-planned { fill: #40566e; }
+  .t-navy { fill: #172c46; }
+</style>
+<rect x="0" y="0" width="1600" height="1912" rx="16" fill="#f5f8fc" />
+<rect x="0" y="0" width="1600" height="106" rx="16" fill="#122c45" />
+<rect x="0" y="90" width="1600" height="16" fill="#122c45" />
+<text x="44" y="47" class="banner-title">Programme Trajectory — Today and Target, Per Repository</text>
+<text x="44" y="81" class="banner-sub">Delivery status reviewed on 2026-12-04 · Plan approval and build readiness are tracked separately</text>
+<rect x="1286" y="30" width="270" height="44" rx="22" fill="#1f4468" stroke="#6c96be" stroke-width="1.5" />
+<text x="1421.0" y="57" text-anchor="middle" class="banner-badge">CANONICAL · 2026-12-04</text>
+<rect x="44" y="124" width="1512" height="96" rx="12" class="note" />
+<text x="64" y="152" class="card-sub t-navy">TODAY</text>
+<text x="64" y="205" class="card-sub t-navy">TARGET</text>
+<rect x="150" y="133" width="116.4" height="30" rx="15" class="built" />
+<text x="208.2" y="153" text-anchor="middle" class="pill-text t-built">2 · Released</text>
+<rect x="280.4" y="133" width="231.2" height="30" rx="15" class="spec" />
+<text x="396" y="153" text-anchor="middle" class="pill-text t-spec">3 · Runtime in development</text>
+<rect id="wire-schema-pill" x="525.6" y="133" width="146.6" height="30" rx="15" class="spec" />
+<text id="wire-schema-pill-label" x="598.9" y="153" text-anchor="middle" class="pill-text t-spec">7 · Wire schemas</text>
+<rect x="686.2" y="133" width="124.6" height="30" rx="15" class="planned" />
+<text x="748.5" y="153" text-anchor="middle" class="pill-text t-planned">50 · Scaffold</text>
+<rect x="150" y="186" width="124.6" height="30" rx="15" class="built" />
+<text x="212.3" y="206" text-anchor="middle" class="pill-text t-built">41 · Released</text>
+<rect x="288.6" y="186" width="223" height="30" rx="15" class="built" />
+<text x="400.1" y="206" text-anchor="middle" class="pill-text t-built">21 · Measured on hardware</text>
+<text x="1536" y="153" text-anchor="end" class="tiny">filled marker = today</text>
+<text x="1536" y="206" text-anchor="end" class="tiny">ring = target tier</text>
+<text x="44" y="262" class="col-hdr">Repository</text>
+<text x="578.6" y="262" text-anchor="middle" class="col-hdr">1 · Scaffold</text>
+<text x="795.8" y="262" text-anchor="middle" class="col-hdr">2 · Wire schemas</text>
+<text x="1013" y="262" text-anchor="middle" class="col-hdr">3 · Runtime in development</text>
+<text x="1230.2" y="262" text-anchor="middle" class="col-hdr">4 · Released</text>
+<text x="1447.4" y="262" text-anchor="middle" class="col-hdr">5 · Measured on hardware</text>
+<line x1="470" y1="276" x2="470" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<line x1="687.2" y1="276" x2="687.2" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<line x1="904.4" y1="276" x2="904.4" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<line x1="1121.6" y1="276" x2="1121.6" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<line x1="1338.8" y1="276" x2="1338.8" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<line x1="1556" y1="276" x2="1556" y2="1757" stroke="#dce6f2" stroke-width="1" />
+<rect x="44" y="282" width="1512" height="28" rx="8" fill="#1f4468" />
+<text x="58" y="301" class="grp-hdr">Integrating workbench · 1</text>
+<text x="52" y="327" class="row-name">SC-NEUROCORE</text>
+<text x="344" y="327" class="chip-role">S2</text>
+<text x="380" y="327" class="chip-role">v4.2.0 · beta · board open</text>
+<line x1="1230.2" y1="322.5" x2="1438.4" y2="322.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="322.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1230.2" cy="322.5" r="7" fill="#126b68" stroke="#126b68" stroke-width="2" />
+<g id="snn-studio-trajectory" aria-label="SNN Studio, SC-NeuroCore component. Development preview, with Studio 1.0 acceptance as the target.">
+<text x="52" y="352" class="row-name">SNN STUDIO</text>
+<text x="345" y="352" class="chip-role">Development preview</text>
+<line x1="1013" y1="347.5" x2="1221.2" y2="347.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="347.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1013" cy="347.5" r="7" fill="#126b68" stroke="#126b68" stroke-width="2" />
+<text x="1250" y="352" class="chip-role">Studio 1.0 acceptance</text>
+</g>
+<rect x="44" y="367" width="1512" height="28" rx="8" fill="#1f4468" />
+<text x="58" y="386" class="grp-hdr">Neuromorphic components · 13</text>
+<text x="52" y="412" class="row-name">SC-NC-CORE</text>
+<text x="344" y="412" class="chip-role">S0</text>
+<line x1="578.6" y1="407.5" x2="1221.2" y2="407.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="407.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="407.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="433" class="row-name">SC-NC-CATALOGUE</text>
+<text x="344" y="433" class="chip-role">S0</text>
+<line x1="578.6" y1="428.5" x2="1221.2" y2="428.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="428.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="428.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="454" class="row-name">SC-NC-ENGINE</text>
+<text x="344" y="454" class="chip-role">S0</text>
+<line x1="578.6" y1="449.5" x2="1221.2" y2="449.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="449.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="449.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="475" class="row-name">SC-NC-DATA</text>
+<text x="344" y="475" class="chip-role">S0</text>
+<line x1="578.6" y1="470.5" x2="1221.2" y2="470.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="470.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="470.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="496" class="row-name">SC-NC-ANALYSIS</text>
+<text x="344" y="496" class="chip-role">S0</text>
+<line x1="578.6" y1="491.5" x2="1221.2" y2="491.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="491.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="491.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="517" class="row-name">SC-NC-COMPILER</text>
+<text x="344" y="517" class="chip-role">S0</text>
+<line x1="578.6" y1="512.5" x2="1221.2" y2="512.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="512.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="512.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="538" class="row-name">SC-NC-HARDWARE</text>
+<text x="344" y="538" class="chip-role">S0</text>
+<line x1="578.6" y1="533.5" x2="1438.4" y2="533.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="533.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="533.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="559" class="row-name">SC-NC-LEARN</text>
+<text x="344" y="559" class="chip-role">S0</text>
+<line x1="578.6" y1="554.5" x2="1221.2" y2="554.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="554.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="554.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="580" class="row-name">SC-NC-BRIDGES</text>
+<text x="344" y="580" class="chip-role">S0</text>
+<line x1="578.6" y1="575.5" x2="1221.2" y2="575.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="575.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="575.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="601" class="row-name">SC-NC-VERIFY</text>
+<text x="344" y="601" class="chip-role">S0</text>
+<line x1="578.6" y1="596.5" x2="1221.2" y2="596.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="596.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="596.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="622" class="row-name">SC-NC-BENCH</text>
+<text x="344" y="622" class="chip-role">S0</text>
+<line x1="578.6" y1="617.5" x2="1221.2" y2="617.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="617.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="617.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="643" class="row-name">SC-NC-RESEARCH</text>
+<text x="344" y="643" class="chip-role">S0</text>
+<line x1="578.6" y1="638.5" x2="1221.2" y2="638.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="638.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="638.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="664" class="row-name">SC-NC-STUDIO</text>
+<text x="344" y="664" class="chip-role">S0</text>
+<line x1="578.6" y1="659.5" x2="1221.2" y2="659.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="659.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="659.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<rect x="44" y="680" width="1512" height="28" rx="8" fill="#1f4468" />
+<text x="58" y="699" class="grp-hdr">Measurement and evidence · 26</text>
+<text x="52" y="725" class="row-name">EVIDENCE-MANIFEST-TOOLKIT</text>
+<text x="344" y="725" class="chip-role">S1</text>
+<text x="380" y="725" class="chip-role">0.0.0.dev1</text>
+<line x1="1013" y1="720.5" x2="1221.2" y2="720.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="720.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1013" cy="720.5" r="7" fill="#294894" stroke="#294894" stroke-width="2" />
+<text x="52" y="746" class="row-name">MODEL-PROVENANCE-PACK</text>
+<text x="344" y="746" class="chip-role">S0</text>
+<line x1="578.6" y1="741.5" x2="1221.2" y2="741.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="741.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="741.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="767" class="row-name">EXPERIMENT-LEDGER</text>
+<text x="344" y="767" class="chip-role">S0</text>
+<line x1="578.6" y1="762.5" x2="1221.2" y2="762.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="762.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="762.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="788" class="row-name">SPIKE-LOG</text>
+<text x="344" y="788" class="chip-role">S1</text>
+<text x="380" y="788" class="chip-role">0.0.0.dev0</text>
+<line x1="1013" y1="783.5" x2="1221.2" y2="783.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="783.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1013" cy="783.5" r="7" fill="#294894" stroke="#294894" stroke-width="2" />
+<text x="52" y="809" class="row-name">SPIKE-FORMAT-BRIDGE</text>
+<text x="344" y="809" class="chip-role">S1</text>
+<text x="380" y="809" class="chip-role">1 schema · typed package</text>
+<line x1="795.8" y1="804.5" x2="1221.2" y2="804.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="804.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="804.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="830" class="row-name">SPIKE-CODEC-BENCH</text>
+<text x="344" y="830" class="chip-role">S0</text>
+<line x1="578.6" y1="825.5" x2="1221.2" y2="825.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="825.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="825.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="851" class="row-name">SPIKE-ENCODER-CHARACTERISER</text>
+<text x="344" y="851" class="chip-role">S0</text>
+<line x1="578.6" y1="846.5" x2="1221.2" y2="846.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="846.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="846.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="872" class="row-name">SPIKE-QUALITY-GATE</text>
+<text x="344" y="872" class="chip-role">S0</text>
+<text x="380" y="872" class="chip-role">1 schema</text>
+<line x1="795.8" y1="867.5" x2="1221.2" y2="867.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="867.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="867.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="893" class="row-name">SPIKE-GROUNDTRUTH</text>
+<text x="344" y="893" class="chip-role">S0</text>
+<text x="380" y="893" class="chip-role">1 schema</text>
+<line x1="795.8" y1="888.5" x2="1221.2" y2="888.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="888.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="888.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="914" class="row-name">SNN-DIVERGENCE-HARNESS</text>
+<text x="344" y="914" class="chip-role">S0</text>
+<text x="380" y="914" class="chip-role">2 schemas</text>
+<line x1="795.8" y1="909.5" x2="1221.2" y2="909.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="909.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="909.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="935" class="row-name">SC-STREAM-PROVER</text>
+<text x="344" y="935" class="chip-role">S0</text>
+<line x1="578.6" y1="930.5" x2="1221.2" y2="930.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="930.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="930.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="956" class="row-name">RANDOMNESS-WITNESS</text>
+<text x="344" y="956" class="chip-role">S0</text>
+<line x1="578.6" y1="951.5" x2="1438.4" y2="951.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="951.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="951.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="977" class="row-name">MUTATION-SNN</text>
+<text x="344" y="977" class="chip-role">S0</text>
+<line x1="578.6" y1="972.5" x2="1221.2" y2="972.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="972.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="972.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="998" class="row-name">NIR-CONFORMANCE</text>
+<text x="344" y="998" class="chip-role">S0</text>
+<line x1="578.6" y1="993.5" x2="1221.2" y2="993.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="993.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="993.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1019" class="row-name">NEURO-EVIDENCE-BENCH</text>
+<text x="344" y="1019" class="chip-role">S0</text>
+<text x="380" y="1019" class="chip-role">validation tooling</text>
+<line x1="1013" y1="1014.5" x2="1221.2" y2="1014.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1014.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1013" cy="1014.5" r="7" fill="#294894" stroke="#294894" stroke-width="2" />
+<text x="52" y="1040" class="row-name">SPIKE-CALIBRATOR</text>
+<text x="344" y="1040" class="chip-role">S0</text>
+<line x1="578.6" y1="1035.5" x2="1221.2" y2="1035.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1035.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1035.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1061" class="row-name">LOOP-TIMING-WITNESS</text>
+<text x="344" y="1061" class="chip-role">S1</text>
+<text x="380" y="1061" class="chip-role">0.4.0 · simulation · board open</text>
+<line x1="1230.2" y1="1056.5" x2="1438.4" y2="1056.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1056.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="1230.2" cy="1056.5" r="7" fill="#126b68" stroke="#126b68" stroke-width="2" />
+<text x="52" y="1082" class="row-name">BITSTREAM-EVIDENCE-CI</text>
+<text x="344" y="1082" class="chip-role">S0</text>
+<line x1="578.6" y1="1077.5" x2="1221.2" y2="1077.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1077.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1077.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1103" class="row-name">PLASTICITY-WITNESS</text>
+<text x="344" y="1103" class="chip-role">S0</text>
+<line x1="578.6" y1="1098.5" x2="1438.4" y2="1098.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1098.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1098.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1124" class="row-name">AER-LINK-WITNESS</text>
+<text x="344" y="1124" class="chip-role">S0</text>
+<line x1="578.6" y1="1119.5" x2="1438.4" y2="1119.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1119.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1119.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1145" class="row-name">RELIABILITY-WITNESS</text>
+<text x="344" y="1145" class="chip-role">S0</text>
+<line x1="578.6" y1="1140.5" x2="1438.4" y2="1140.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1140.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1140.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1166" class="row-name">SIM-REAL-WITNESS</text>
+<text x="344" y="1166" class="chip-role">S0</text>
+<line x1="578.6" y1="1161.5" x2="1438.4" y2="1161.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1161.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1161.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1187" class="row-name">DEPLOY-PACK</text>
+<text x="344" y="1187" class="chip-role">S0</text>
+<line x1="578.6" y1="1182.5" x2="1438.4" y2="1182.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1182.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1182.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1208" class="row-name">FIELD-OPS-WITNESS</text>
+<text x="344" y="1208" class="chip-role">S0</text>
+<line x1="578.6" y1="1203.5" x2="1438.4" y2="1203.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1203.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1203.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1229" class="row-name">FLIGHT-RECORDER</text>
+<text x="344" y="1229" class="chip-role">S0</text>
+<line x1="578.6" y1="1224.5" x2="1438.4" y2="1224.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1224.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1224.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1250" class="row-name">NEURO-SAFETY-CASE</text>
+<text x="344" y="1250" class="chip-role">S0</text>
+<line x1="578.6" y1="1245.5" x2="1221.2" y2="1245.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1245.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1245.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<rect x="44" y="1266" width="1512" height="28" rx="8" fill="#1f4468" />
+<text x="58" y="1285" class="grp-hdr">General circuit platform · 22</text>
+<text x="52" y="1311" class="row-name">CIRCUIT-CORE</text>
+<text x="344" y="1311" class="chip-role">S0</text>
+<text x="380" y="1311" class="chip-role">10 schemas</text>
+<line x1="795.8" y1="1306.5" x2="1221.2" y2="1306.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1306.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="1306.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="1332" class="row-name">CIRCUIT-TECHNOLOGY</text>
+<text x="344" y="1332" class="chip-role">S0</text>
+<text x="380" y="1332" class="chip-role">4 schemas</text>
+<line x1="795.8" y1="1327.5" x2="1221.2" y2="1327.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1327.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="1327.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="1353" class="row-name">CIRCUIT-FLOW</text>
+<text x="344" y="1353" class="chip-role">S0</text>
+<text x="380" y="1353" class="chip-role">3 schemas</text>
+<line x1="795.8" y1="1348.5" x2="1221.2" y2="1348.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1348.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="795.8" cy="1348.5" r="7" fill="#4267c2" stroke="#4267c2" stroke-width="2" />
+<text x="52" y="1374" class="row-name">CIRCUIT-DIGITAL</text>
+<text x="344" y="1374" class="chip-role">S0</text>
+<line x1="578.6" y1="1369.5" x2="1221.2" y2="1369.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1369.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1369.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1395" class="row-name">CIRCUIT-ANALOG</text>
+<text x="344" y="1395" class="chip-role">S0</text>
+<line x1="578.6" y1="1390.5" x2="1221.2" y2="1390.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1390.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1390.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1416" class="row-name">CIRCUIT-MIXED-SIGNAL</text>
+<text x="344" y="1416" class="chip-role">S0</text>
+<line x1="578.6" y1="1411.5" x2="1221.2" y2="1411.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1411.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1411.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1437" class="row-name">CIRCUIT-PHYSICAL</text>
+<text x="344" y="1437" class="chip-role">S0</text>
+<line x1="578.6" y1="1432.5" x2="1221.2" y2="1432.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1432.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1432.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1458" class="row-name">CIRCUIT-PROTOTYPING</text>
+<text x="344" y="1458" class="chip-role">S0</text>
+<line x1="578.6" y1="1453.5" x2="1438.4" y2="1453.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1453.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1453.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1479" class="row-name">CIRCUIT-ASSEMBLY</text>
+<text x="344" y="1479" class="chip-role">S0</text>
+<line x1="578.6" y1="1474.5" x2="1438.4" y2="1474.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1474.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1474.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1500" class="row-name">CIRCUIT-FIELDS</text>
+<text x="344" y="1500" class="chip-role">S0</text>
+<line x1="578.6" y1="1495.5" x2="1438.4" y2="1495.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1495.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1495.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1521" class="row-name">CIRCUIT-PHOTONICS</text>
+<text x="344" y="1521" class="chip-role">S0</text>
+<line x1="578.6" y1="1516.5" x2="1438.4" y2="1516.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1516.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1516.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1542" class="row-name">CIRCUIT-DEVICES</text>
+<text x="344" y="1542" class="chip-role">S0</text>
+<line x1="578.6" y1="1537.5" x2="1438.4" y2="1537.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1537.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1537.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1563" class="row-name">CIRCUIT-ACCEPTANCE</text>
+<text x="344" y="1563" class="chip-role">S0</text>
+<line x1="578.6" y1="1558.5" x2="1221.2" y2="1558.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1558.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1558.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1584" class="row-name">CIRCUIT-WORKBENCH</text>
+<text x="344" y="1584" class="chip-role">S0</text>
+<line x1="578.6" y1="1579.5" x2="1221.2" y2="1579.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1579.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1579.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1605" class="row-name">CIRCUIT-LEARNING</text>
+<text x="344" y="1605" class="chip-role">S0</text>
+<line x1="578.6" y1="1600.5" x2="1221.2" y2="1600.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1600.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1600.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1626" class="row-name">CIRCUIT-LAB</text>
+<text x="344" y="1626" class="chip-role">S0</text>
+<line x1="578.6" y1="1621.5" x2="1438.4" y2="1621.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1621.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1621.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1647" class="row-name">CIRCUIT-MANUFACTURING</text>
+<text x="344" y="1647" class="chip-role">S0</text>
+<line x1="578.6" y1="1642.5" x2="1438.4" y2="1642.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1642.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1642.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1668" class="row-name">CIRCUIT-AUTOMATION</text>
+<text x="344" y="1668" class="chip-role">S0</text>
+<line x1="578.6" y1="1663.5" x2="1438.4" y2="1663.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1663.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1663.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1689" class="row-name">CIRCUIT-COMPONENTS</text>
+<text x="344" y="1689" class="chip-role">S0</text>
+<line x1="578.6" y1="1684.5" x2="1221.2" y2="1684.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1684.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1684.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1710" class="row-name">CIRCUIT-SCHEMATICS</text>
+<text x="344" y="1710" class="chip-role">S0</text>
+<line x1="578.6" y1="1705.5" x2="1221.2" y2="1705.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1230.2" cy="1705.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1705.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1731" class="row-name">CIRCUIT-PCB</text>
+<text x="344" y="1731" class="chip-role">S0</text>
+<line x1="578.6" y1="1726.5" x2="1438.4" y2="1726.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1726.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1726.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<text x="52" y="1752" class="row-name">CIRCUIT-POWER-AND-INTERLOCKS</text>
+<text x="344" y="1752" class="chip-role">S0</text>
+<line x1="578.6" y1="1747.5" x2="1438.4" y2="1747.5" stroke="#9fb3c8" stroke-width="2.2" stroke-dasharray="5 4" />
+<circle cx="1447.4" cy="1747.5" r="8" fill="#ffffff" stroke="#172c46" stroke-width="2" />
+<circle cx="578.6" cy="1747.5" r="7" fill="#b5c5d8" stroke="#8094aa" stroke-width="2" />
+<rect x="44" y="1782" width="1512" height="106" rx="12" class="note" />
+<text x="64" y="1810" class="card-sub t-navy">HOW TO READ DELIVERY STATUS</text>
+<text x="64" y="1834" class="muted">Scaffold: repository foundation, documentation and validation tooling. Wire schemas: hosted contracts and the typed package foundation that carries one. Runtime in development: an architecture-stage package</text>
+<text x="64" y="1856" class="muted">or validation tooling. Released: a versioned public release. Measured on hardware: claims settled by original physical observations. S0/S1/S2 is the repository</text>
+<text x="64" y="1878" class="muted">standard stage. A scaffold may have a detailed plan and draft schemas. Scope approval, runtime delivery and hardware qualification each need their own evidence.</text>
+<rect x="0" y="1912" width="1600" height="50" fill="#f5f8fc" />
+<g id="figure-rights" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#40566e" aria-label="Copyright, contact and rights reservation">
+<text style="fill:#40566e" x="44" y="1930">© Concepts 1996–2026 · Code 2020–2026 · Miroslav Šotek / ANULUM · All rights reserved · ORCID 0009-0009-3560-0851 · AGPL-3.0-or-later · Commercial licence available</text>
+<text style="fill:#40566e" x="44" y="1949"><a href="https://www.anulum.li" fill="#40566e">anulum.li</a> · <a href="https://protoscience.eu" fill="#40566e">protoscience.eu</a> · <a href="mailto:protoscience@anulum.li" fill="#40566e">protoscience@anulum.li</a> · <a href="https://github.com/anulum/sc-neurocore/blob/main/NOTICE.md#text-and-data-mining-reservation" fill="#40566e">Text and data mining and AI training reserved. Prior permission required beyond the licence.</a></text>
+</g>
+</svg>

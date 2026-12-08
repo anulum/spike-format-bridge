@@ -16,6 +16,7 @@ from pathlib import Path
 import pytest
 
 from bridge_validation.documentation import (
+    SUPPORT_BADGE_IMAGES,
     build_site,
     inspect_markdown,
     inspect_projection,
@@ -40,7 +41,8 @@ def test_actual_strict_native_documentation_through_cli() -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=60,
+        # A whole-site build; the limit guards against a hang, not build speed.
+        timeout=240,
     )
     assert result.returncode == 0, result.stdout
     assert json.loads(result.stdout)["reasons"] == []
@@ -152,3 +154,26 @@ def test_actual_projection_parser_rejects_missing_private_and_invalid_html(tmp_p
     private.unlink()
     (site / "linked.html").symlink_to(REPOSITORY / "README.md")
     assert inspect_projection(tmp_path)[0].code == "file.link"
+
+
+@pytest.mark.parametrize("image", sorted(SUPPORT_BADGE_IMAGES))
+def test_exactly_the_three_support_badges_are_admitted(tmp_path: Path, image: str) -> None:
+    """Admit the three static support badges the public README carries."""
+    (tmp_path / "index.md").write_text(f"# Index\n\n![badge]({image})\n")
+    assert "docs.external" not in {item.code for item in inspect_markdown(tmp_path, "index.md")}
+
+
+@pytest.mark.parametrize(
+    "image",
+    [
+        "https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors",
+        "https://img.shields.io/badge/License-AGPL_v3-red.svg",
+        "https://img.shields.io/pypi/v/example",
+        "http://img.shields.io/badge/License-AGPL_v3-blue.svg",
+        "https://img.shields.io/badge/License-AGPL_v3-blue.svg?extra=1",
+    ],
+)
+def test_any_other_shields_image_is_refused(tmp_path: Path, image: str) -> None:
+    """Refuse every shields image other than the three exact support badges."""
+    (tmp_path / "index.md").write_text(f"# Index\n\n![badge]({image})\n")
+    assert "docs.external" in {item.code for item in inspect_markdown(tmp_path, "index.md")}

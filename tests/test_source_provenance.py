@@ -166,6 +166,19 @@ def test_original_gnu_text_is_unchanged(root: Path, name: str) -> None:
     check(invoke(root), 2, "original_licence_changed", name)
 
 
+def test_emblem_licence_text_is_unchanged(root: Path) -> None:
+    """Edited owner-supplied emblem licence bytes are refused like the GNU texts.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    """
+    name = "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt"
+    (root / name).write_bytes(b"replaced original")
+    check(invoke(root), 2, "original_licence_changed", name)
+
+
 def test_annotation_policy_is_source_bound(root: Path) -> None:
     """A changed REUSE policy cannot authorise different source ownership.
 

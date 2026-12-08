@@ -18,6 +18,7 @@ theme:
   name: material
 nav:
   - Overview: index.md
+  - Group and project map: ecosystem.md
   - Architecture: ARCHITECTURE.md
   - Validation tooling: validation-tooling.md
   - Trust boundaries: THREAT_MODEL.md

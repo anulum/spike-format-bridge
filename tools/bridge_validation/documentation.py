@@ -18,6 +18,16 @@ from bridge_validation.inputs import read_file
 from bridge_validation.report import Finding, Refusal, Report
 from bridge_validation.structure import maintained_paths
 
+# The public README carries exactly three static support badges with live targets: GitHub Sponsors, Buy Me a
+# Coffee and the AGPL licence. These exact images are admitted; every other shields image stays refused.
+SUPPORT_BADGE_IMAGES = frozenset(
+    {
+        "https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white",
+        "https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black",
+        "https://img.shields.io/badge/License-AGPL_v3-blue.svg",
+    }
+)
+
 
 class References(HTMLParser):
     """Collect actual rendered local references, anchors and visible text."""
@@ -126,8 +136,9 @@ def inspect_markdown(root: Path, relative: str) -> list[Finding]:
             try:
                 parts = urlsplit(reference)
                 if parts.scheme or parts.netloc:
-                    if parts.scheme not in ("https", "http", "mailto") or any(
-                        host in parts.netloc for host in ("shields.io", "doi.org")
+                    if reference not in SUPPORT_BADGE_IMAGES and (
+                        parts.scheme not in ("https", "http", "mailto")
+                        or any(host in parts.netloc for host in ("shields.io", "doi.org"))
                     ):
                         findings.append(
                             Finding(

@@ -17,6 +17,8 @@ from .inputs import CheckFailure, read_bytes, read_object
 from .provenance_policy import (
     ASSETS,
     COPYRIGHT_FIELDS,
+    EMBLEM_LICENCE,
+    EMBLEM_LICENCE_SHA256,
     HEADER_FIELDS,
     LICENCE_SHA256,
     PROJECT_NOTICE,
@@ -132,6 +134,7 @@ def verify(root: Path) -> None:
     required = {
         "LICENSE",
         "LICENSES/AGPL-3.0-or-later.txt",
+        "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt",
         "REUSE.toml",
         "repository-domain.json",
         "schemas/repository-domain.schema.json",
@@ -150,6 +153,9 @@ def verify(root: Path) -> None:
                 raise CheckFailure("reuse_policy_changed", name)
         elif name in ("LICENSE", "LICENSES/AGPL-3.0-or-later.txt"):
             if hashlib.sha256(read_bytes(root, name, 1048576)).hexdigest() != LICENCE_SHA256:
+                raise CheckFailure("original_licence_changed", name)
+        elif name == EMBLEM_LICENCE:
+            if hashlib.sha256(read_bytes(root, name, 1048576)).hexdigest() != EMBLEM_LICENCE_SHA256:
                 raise CheckFailure("original_licence_changed", name)
         elif name in ASSETS:
             size, digest = ASSETS[name]
