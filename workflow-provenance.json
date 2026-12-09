@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-12-01T03:22:20.589630+00:00",
+  "observed_utc": "2026-12-09T10:00:54.512937+00:00",
   "actions": [
     {
       "repository": "actions/checkout",
@@ -19,11 +19,11 @@
     },
     {
       "repository": "astral-sh/setup-uv",
-      "version": "v10.4.0",
-      "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "version": "v10.4.2",
+      "commit": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "license": "MIT",
       "license_blob_sha": "412aaf1bc1e74259e9a07f02f8fdd06f9adb0136",
-      "source": "https://github.com/astral-sh/setup-uv/tree/1db35dd8eee11c5894872e0b383ae6c406cf738d"
+      "source": "https://github.com/astral-sh/setup-uv/tree/36300bab3f61b84e19f32b6bd26b7897f3c7e951"
     },
     {
       "repository": "github/codeql-action",
