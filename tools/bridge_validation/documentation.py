@@ -215,7 +215,7 @@ def build_site(root: Path, configuration: Path) -> list[Finding]:
     root : Path
         Repository owning the actual interpreter and build output.
     configuration : Path
-        Explicit authored renderer configuration, never selected by an artifact.
+        Explicit authored renderer configuration, never selected by an artefact.
 
     Returns
     -------

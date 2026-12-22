@@ -17,7 +17,7 @@ from bridge_validation.inputs import read_file, read_json
 from bridge_validation.report import Finding, Refusal, Report
 from bridge_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "d35a61a97afc3b7d54857e424378cdd8347fc6d6ae76be820ad53098a747aa41"
+POLICY_SHA256 = "cd96866e7a0cf51355247dd26495617f4897583b51a3bbee3056203f1641461d"
 
 
 def _mapping(value: object) -> dict[str, object]:

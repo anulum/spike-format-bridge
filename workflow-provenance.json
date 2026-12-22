@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-12-09T10:00:54.512937+00:00",
+  "observed_utc": "2026-12-22T05:07:57.337380+00:00",
   "actions": [
     {
       "repository": "actions/checkout",
@@ -27,11 +27,11 @@
     },
     {
       "repository": "github/codeql-action",
-      "version": "v4.39.5",
-      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+      "version": "v4.39.7",
+      "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
       "license": "MIT",
       "license_blob_sha": "b50625eb63949013cae604b1cadd42cfa1eaf825",
-      "source": "https://github.com/github/codeql-action/tree/915412ff23e8b7659517e607487dbeae018f2934"
+      "source": "https://github.com/github/codeql-action/tree/536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
     }
   ],
   "bootstrap_artifact": {

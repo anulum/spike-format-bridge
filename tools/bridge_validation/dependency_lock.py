@@ -16,7 +16,7 @@ from bridge_validation.report import Finding, Refusal
 def parse_lock(
     content: bytes, *, location: str = "requirements-dev.txt"
 ) -> dict[str, tuple[str, frozenset[str]]]:
-    """Parse a complete finite lock with exact versions and SHA-256 artifacts.
+    """Parse a complete finite lock with exact versions and SHA-256 artefacts.
 
     Parameters
     ----------

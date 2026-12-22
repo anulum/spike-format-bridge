@@ -261,7 +261,7 @@ def read_json(root: Path, relative: str) -> tuple[dict[str, object], bytes]:
     Returns
     -------
     tuple[dict[str, object], bytes]
-        Parsed object and original bytes, never reserialized for a digest.
+        Parsed object and original bytes, never reserialised for a digest.
 
     Raises
     ------

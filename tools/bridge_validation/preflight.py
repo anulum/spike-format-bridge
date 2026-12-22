@@ -25,7 +25,7 @@ STATUSES = {0: "pass", 2: "refused", 3: "unavailable", 4: "invalid"}
 
 @dataclass(frozen=True)
 class Check:
-    """Declare a fixed authored check, never an artifact-selected executable.
+    """Declare a fixed authored check, never an artefact-selected executable.
 
     Parameters
     ----------
@@ -218,7 +218,7 @@ def run_check(root: Path, check: Check) -> tuple[Outcome, list[Finding]]:
     root : Path
         Actual child working directory.
     check : Check
-        Fixed authored tool declaration; received artifacts never select it.
+        Fixed authored tool declaration; received artefacts never select it.
 
     Returns
     -------

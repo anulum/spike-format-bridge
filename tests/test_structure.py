@@ -19,7 +19,7 @@ from bridge_validation.structure import maintained_paths, validate_structure
 
 
 def init_repository(root: Path) -> None:
-    """Initialize a real bounded standalone test repository.
+    """Initialise a real bounded standalone test repository.
 
     Parameters
     ----------

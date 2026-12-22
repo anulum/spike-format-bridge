@@ -147,7 +147,7 @@ def verify_records(
     lock: dict[str, tuple[str, frozenset[str]]],
     direct: dict[str, str],
 ) -> list[Finding]:
-    """Reconcile every recorded version, role and release artifact with the lock.
+    """Reconcile every recorded version, role and release artefact with the lock.
 
     Parameters
     ----------

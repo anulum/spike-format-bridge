@@ -6,7 +6,7 @@
 # Contact: www.anulum.li | protoscience@anulum.li
 # SPIKE-FORMAT-BRIDGE — preflight invocation and scope
 
-"""Expose fixed profile selection without artifact-controlled commands or skips."""
+"""Expose fixed profile selection without artefact-controlled commands or skips."""
 
 from collections.abc import Sequence
 from pathlib import Path

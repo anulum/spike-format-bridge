@@ -25,7 +25,7 @@ def scaffold_checks(root: Path) -> tuple[Check, ...]:
     -------
     tuple[Check, ...]
         Required real checker, native quality, audit, test and inventory tools.
-        No unavailable tool is omitted and no artifact selects an executable.
+        No unavailable tool is omitted and no artefact selects an executable.
     """
     root = root.absolute()
     python = str(root / ".venv/bin/python")

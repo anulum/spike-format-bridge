@@ -16,7 +16,7 @@ from bridge_validation.report import Finding, Refusal
 
 
 class Artifact(TypedDict):
-    """Describe one allowed exact-version release artifact."""
+    """Describe one allowed exact-version release artefact."""
 
     filename: str
     url: str
