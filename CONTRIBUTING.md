@@ -14,7 +14,7 @@ Development currently concerns repository validation infrastructure. Changes to
 recording codecs will also require original format documentation, explicit
 recording rights and whole-population reference results.
 
-Use Python 3.13.18 (`>=3.13.18,<3.14`) and uv 0.13.4. Create a separate
+Use Python 3.13.18 (`>=3.13.18,<3.14`) and uv 0.14.0. Create a separate
 environment and install the complete hashed development lock (development
 validation tools remain separate from the pinned runtime lock in
 `requirements-runtime.txt`):

@@ -152,7 +152,8 @@ def _case(case_id: str) -> bytes:
 def _base_conversion() -> dict[str, Any]:
     """Return a fresh copy of the baseline valid conversion shape case."""
     selected = next(case for case in CASES if case["case_id"] == "structure-available")
-    return copy.deepcopy(selected["input"])
+    document: dict[str, Any] = copy.deepcopy(selected["input"])
+    return document
 
 
 def _encode(document: dict[str, Any]) -> bytes:
