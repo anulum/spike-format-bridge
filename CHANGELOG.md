@@ -29,6 +29,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 - `COMPLIANCE.md` marks Semantic Versioning as implemented.
 - The dependency chain is up to date: the development lock moves babel to 2.19.0, backrefs to 8.3.3, cachecontrol to 0.15.0, certifi to 2026.11.20, charset-normalizer to 3.5.3, click to 8.5.1, coverage to 7.18.0, cyclonedx-python-lib to 11.14.0, distlib to 0.4.5, filelock to 4.7.0, griffelib to 2.5.0, idna to 3.22, jsonpointer to 3.12, librt to 0.17.0, lxml to 6.2.1, markdown-it-py to 4.4.0, mkdocs-autorefs to 1.4.5, mkdocs-material to 9.8.3, mkdocstrings-python to 2.0.12, msgpack to 1.2.4, mypy to 2.5.0, mypy-extensions to 1.2.0, nodeenv to 1.12.0, pip to 26.3.1, platformdirs to 4.16.0, py-serializable to 2.2.0, pymdown-extensions to 14.0.1, pyparsing to 3.3.4, pytest to 9.2.0, python-dateutil to 4.0.0, python-discovery to 1.9.15, pyyaml to 6.0.5, reuse to 6.3.0, ruff to 0.17.8, stevedore to 5.10.0, tomlkit to 0.15.3, types-jsonschema to 4.26.0.20261220, types-markdown to 3.11.4.20261217, types-pyyaml to 6.0.12.20261220, tzdata to 2026.6, urllib3 to 2.8.1, uv to 0.14.0, virtualenv to 21.19.0 and watchdog to 7.1.1; CI installs uv 0.14.0, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+- The dependency chain is up to date: the development lock moves pygments to 2.21.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Repository hygiene
 
