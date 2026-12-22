@@ -73,8 +73,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"e04761706fcbbb5f0afd5fa74a7e6ea7484ce97f073adb5372ab8ee93230c48e"}),
     ),
     "rpds-py": (
-        "2026.6.3",
-        frozenset({"acac386b453c2516111b50985d60ce46e7fadb5ea71ae7b25f4c946935bf27cf"}),
+        "2026.9.1",
+        frozenset({"7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b"}),
     ),
     "spike-log": (
         "0.1.0",
