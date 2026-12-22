@@ -12,6 +12,13 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-22
+
+The first archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. Recording readers, writers and converters are planned. No package is published to a package index, and no capability is qualified.
+
+- Declare version 0.1.0 instead of the development placeholder 0.0.0.dev0.
+- Require Spike Log 0.1.0, its first source release, instead of its development placeholder. The runtime lock binds the wheel built from `git archive v0.1.0`; `docs/validation-tooling.md` records how to build the same bytes. Evidence Manifest Toolkit stays at the build that Spike Log 0.1.0 requires.
+
 - Add local repository metadata validation and dedicated public-command tests.
 - Add maintained-source notice, JSON-sidecar and original-byte provenance checks.
 - Establish development tool locking and architecture-only repository metadata.

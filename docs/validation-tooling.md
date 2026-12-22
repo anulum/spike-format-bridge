@@ -129,7 +129,12 @@ refuse. Both actual native linters inspect the real workflow files.
 The admitted runtime package namespace lives under `src/spike_format_bridge`
 with `requires-python >=3.13.18,<3.14` and a hash-pinned runtime dependency lock
 (`requirements-runtime.in` and `requirements-runtime.txt`) binding the canonical
-Evidence Manifest Toolkit (`da9e904`) and Spike Log (`508ee7a`) wheel digests.
+Evidence Manifest Toolkit (`da9e904`) and Spike Log (release `v0.1.0`, commit
+`7cd53c4`) wheel digests. The toolkit wheel is the one Spike Log 0.1.0 keeps under
+`vendor/environment-inputs/` and requires. The Spike Log wheel is built from
+`git archive v0.1.0` with `poetry-core` 2.5.0 under CPython 3.13.18 and
+`SOURCE_DATE_EPOCH=1797894809`, the time of that commit; building it again from its
+own source distribution gives the same bytes.
 No recording readers, writers or converters are admitted yet.
 
 ::: spike_format_bridge

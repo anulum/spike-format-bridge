@@ -40,7 +40,7 @@ HOOK_ENTRIES = {
 
 RUNTIME_DIRECT_DEPS: dict[str, str] = {
     "evidence-manifest-toolkit": "0.0.0.dev0",
-    "spike-log": "0.0.0.dev0",
+    "spike-log": "0.1.0",
 }
 
 RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
@@ -77,8 +77,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"acac386b453c2516111b50985d60ce46e7fadb5ea71ae7b25f4c946935bf27cf"}),
     ),
     "spike-log": (
-        "0.0.0.dev0",
-        frozenset({"7676559e5672ddab03e36d3fe47e4647ad2f51784752a3b38d52b0db5c08d98b"}),
+        "0.1.0",
+        frozenset({"293047e4353d1659e035ac69e63bd50bfabe38d07664c5fffc42564077ee0b82"}),
     ),
 }
 
@@ -278,10 +278,10 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
         build_system.get("requires") != ["poetry-core==2.5.0"]
         or build_system.get("build-backend") != "poetry.core.masonry.api"
         or package.get("name") != "spike-format-bridge"
-        or package.get("version") != "0.0.0.dev0"
+        or package.get("version") != "0.1.0"
         or package.get("requires-python") != ">=3.13.18,<3.14"
         or package.get("dependencies")
-        != ["evidence-manifest-toolkit==0.0.0.dev0", "spike-log==0.0.0.dev0"]
+        != ["evidence-manifest-toolkit==0.0.0.dev0", "spike-log==0.1.0"]
         or package.get("license") != "AGPL-3.0-or-later"
         or poetry.get("packages") != [{"include": "spike_format_bridge", "from": "src"}]
         or mypy.get("strict") is not True

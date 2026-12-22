@@ -7,6 +7,6 @@
 # SPIKE-FORMAT-BRIDGE — direct runtime dependency inputs
 
 # Direct runtime dependencies pinned to the canonical Evidence Manifest Toolkit
-# (da9e904) and Spike Log (508ee7a) distributions.
+# (da9e904) and Spike Log (v0.1.0, 7cd53c4) distributions.
 evidence-manifest-toolkit==0.0.0.dev0
-spike-log==0.0.0.dev0
+spike-log==0.1.0

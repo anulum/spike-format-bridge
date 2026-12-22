@@ -34,7 +34,8 @@ Current maturity is **architecture only**. The repository contains local
 repository validation tooling, its tests and the admitted
 `src/spike_format_bridge` runtime package boundary with its pinned upstream
 runtime lock (`requirements-runtime.txt`). Recording readers, writers and
-conversion commands are planned.
+conversion commands are planned. Version 0.1.0 is the first archived source release.
+No package is published to a package index.
 
 The intended flow is a source reader, integer event chunks, explicit transforms,
 a destination writer and independent round-trip verification. Evidence sealing

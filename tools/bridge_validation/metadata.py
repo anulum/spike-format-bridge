@@ -15,7 +15,7 @@ from typing import Final, cast
 from .inputs import CheckFailure, Json, read_bytes, read_object
 from .report import Finding, Report
 
-SCHEMA_SHA256: Final = "218d2a760d801c172d63633b7a1c053f809ebe663021f31a9e1500b90155266b"
+SCHEMA_SHA256: Final = "0ff9049eeaae6256804cbaaa283d5f8bb6b7ddcba7077ec3ea9077c07c06fe58"
 PROFILE: Final[dict[str, Json]] = {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
     "revision": "2026-10-04",
@@ -70,7 +70,7 @@ def verify(root: Path) -> None:
         },
         "domain_runtime_dependencies": [
             "evidence-manifest-toolkit==0.0.0.dev0",
-            "spike-log==0.0.0.dev0",
+            "spike-log==0.1.0",
         ],
     }
     if metadata != expected:

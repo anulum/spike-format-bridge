@@ -18,5 +18,5 @@ not implemented yet; maturity remains ``architecture_only``.
 
 from typing import Final
 
-__version__: Final[str] = "0.0.0.dev0"
+__version__: Final[str] = "0.1.0"
 __all__: Final[tuple[str, ...]] = ("__version__",)
