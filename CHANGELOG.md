@@ -16,6 +16,8 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 - The CodeQL actions move from 4.39.5 to 4.39.7, which fixes GHSA-r4rr-x8p7-qv2x.
   No workflow sets either affected input.
+- The CodeQL analyses use the command-line tool 2.27.7 instead of 2.27.2, which fixes
+  GHSA-xxjw-29hm-5vc9. They download the Python bundle instead of the complete one.
 
 ### Added
 

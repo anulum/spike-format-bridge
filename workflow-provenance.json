@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-12-22T05:07:57.337380+00:00",
+  "observed_utc": "2026-12-22T06:39:22.530663+00:00",
   "actions": [
     {
       "repository": "actions/checkout",
@@ -41,9 +41,9 @@
     "digest": "sha256:bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c"
   },
   "codeql_bundle": {
-    "version": "2.27.2",
-    "source": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.2/codeql-bundle-linux64.tar.gz",
-    "expected_sha256": "f002864be6dd8d5d7bdb123aaf7291ec8e291012bd9f70b6d2362f730db52aeb",
-    "observation": "Primary release metadata verified; no local bundle download, analysis, hosted run or licence/service qualification asserted."
+    "version": "2.27.7",
+    "source": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst",
+    "expected_sha256": "b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8",
+    "observation": "The downloaded file matches the publisher's SHA-256 digest and the tool reports version 2.27.7; no analysis or licence/service qualification asserted."
   }
 }

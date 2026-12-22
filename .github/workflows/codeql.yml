@@ -25,19 +25,19 @@ jobs:
         persist-credentials: 'false'
     - name: Retrieve the exact CodeQL analysis bundle
       env:
-        CODEQL_BUNDLE_URL: https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.2/codeql-bundle-linux64.tar.gz
-        CODEQL_BUNDLE_SHA256: f002864be6dd8d5d7bdb123aaf7291ec8e291012bd9f70b6d2362f730db52aeb
-      run: 'curl --fail --location --silent --show-error --max-time 180 --output "$RUNNER_TEMP/codeql-bundle.tar.gz"
+        CODEQL_BUNDLE_URL: https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst
+        CODEQL_BUNDLE_SHA256: b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8
+      run: 'curl --fail --location --silent --show-error --max-time 180 --output "$RUNNER_TEMP/codeql-bundle.tar.zst"
         "$CODEQL_BUNDLE_URL"
 
-        printf ''%s  %s\n'' "$CODEQL_BUNDLE_SHA256" "$RUNNER_TEMP/codeql-bundle.tar.gz" | sha256sum --check
+        printf ''%s  %s\n'' "$CODEQL_BUNDLE_SHA256" "$RUNNER_TEMP/codeql-bundle.tar.zst" | sha256sum --check
         --status
 
         '
     - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
       with:
         languages: python
-        tools: ${{ runner.temp }}/codeql-bundle.tar.gz
+        tools: ${{ runner.temp }}/codeql-bundle.tar.zst
         build-mode: none
         ram: '2048'
         threads: '1'
