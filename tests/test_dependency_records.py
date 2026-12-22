@@ -13,20 +13,30 @@ from pathlib import Path
 
 import pytest
 
-from bridge_validation.dependency_records import read_provenance
+from bridge_validation.dependency_records import PackageRecord, read_provenance
 from bridge_validation.report import Refusal
 from tests.native_process import run_isolated_program
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 
 
-def test_actual_record_shapes_and_custom_source_bindings() -> None:
-    """Read actual observations, retaining explicit custom licence source identities."""
+def custom_licence(records: list[PackageRecord]) -> PackageRecord:
+    """Give an actual record that retains its licence text a custom licence identity."""
+    row = next(row for row in records if row["license_evidence"])
+    row["license_expression"] = f"LicenseRef-{row['name']}"
+    return row
+
+
+def test_actual_record_shapes_and_custom_source_bindings(tmp_path: Path) -> None:
+    """Read actual observations and accept a custom licence identity that keeps its text."""
     source, records = read_provenance(REPOSITORY)
     assert source["python_version"] == "3.13.18"
     assert {row["name"] for row in records} >= {"ruff", "uv", "mypy", "jsonschema"}
+    changed = custom_licence(records)
+    (tmp_path / "dependency-provenance.json").write_text(json.dumps(source))
+    _, records = read_provenance(tmp_path)
     custom = [row for row in records if row["license_expression"].startswith("LicenseRef-")]
-    assert custom
+    assert changed in custom
     assert all(row["license_evidence"] or row.get("license_source") for row in custom)
 
 
@@ -47,10 +57,9 @@ def test_actual_record_refusals(tmp_path: Path, fault: str) -> None:
         source["packages"][0]["license_expression"] = "MIT AND ???"
         expected = "dependency.licence"
     else:
-        row = next(
-            row for row in source["packages"] if row["license_expression"].startswith("LicenseRef-")
-        )
+        row = custom_licence(source["packages"])
         row["license_evidence"] = []
+        row.pop("license_source", None)
         expected = "dependency.licence_source"
     (tmp_path / "dependency-provenance.json").write_text(json.dumps(source))
     with pytest.raises(Refusal) as caught:
