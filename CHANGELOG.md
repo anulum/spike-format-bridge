@@ -12,6 +12,8 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ## [Unreleased]
 
+- The source release 0.1.0 is archived on Zenodo. The README shows its DOI (10.5281/zenodo.25511755, all versions), `CITATION.cff` carries the version, the release date and both DOIs, and `COMPLIANCE.md` marks Semantic Versioning as implemented. The documentation check admits these two DOI links and still refuses every other.
+
 ## [0.1.0] - 2026-12-22
 
 The first archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. Recording readers, writers and converters are planned. No package is published to a package index, and no capability is qualified.

@@ -20,6 +20,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/spike-format-bridge)](https://api.reuse.software/info/github.com/anulum/spike-format-bridge)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17711/badge)](https://www.bestpractices.dev/projects/17711)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25511755.svg)](https://doi.org/10.5281/zenodo.25511755)
 
 Spike Format Bridge is being built to convert neuromorphic recordings with
 explicit accounting of timestamp changes, omitted streams and other losses.
@@ -34,7 +35,8 @@ Current maturity is **architecture only**. The repository contains local
 repository validation tooling, its tests and the admitted
 `src/spike_format_bridge` runtime package boundary with its pinned upstream
 runtime lock (`requirements-runtime.txt`). Recording readers, writers and
-conversion commands are planned. Version 0.1.0 is the first archived source release.
+conversion commands are planned. Version 0.1.0 is the first source
+release, archived under [10.5281/zenodo.25511756](https://doi.org/10.5281/zenodo.25511756).
 No package is published to a package index.
 
 The intended flow is a source reader, integer event chunks, explicit transforms,

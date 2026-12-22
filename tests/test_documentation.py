@@ -177,3 +177,23 @@ def test_any_other_shields_image_is_refused(tmp_path: Path, image: str) -> None:
     """Refuse every shields image other than the three exact support badges."""
     (tmp_path / "index.md").write_text(f"# Index\n\n![badge]({image})\n")
     assert "docs.external" in {item.code for item in inspect_markdown(tmp_path, "index.md")}
+
+
+@pytest.mark.parametrize(
+    ("link", "admitted"),
+    [
+        ("https://doi.org/10.5281/zenodo.25511755", True),
+        ("https://doi.org/10.5281/zenodo.25511756", True),
+        ("https://doi.org/10.5281/zenodo.255117550", False),
+        ("https://doi.org/10.5281/zenodo.1", False),
+        ("http://doi.org/10.5281/zenodo.25511755", False),
+    ],
+    ids=["all-versions", "this-version", "longer-number", "other-record", "other-scheme"],
+)
+def test_only_the_archived_release_doi_is_admitted(
+    tmp_path: Path, link: str, admitted: bool
+) -> None:
+    """Admit the two DOI links of the archived release and refuse every other one."""
+    (tmp_path / "index.md").write_text(f"# Index\n\n[archive]({link})\n")
+    codes = [item.code for item in inspect_markdown(tmp_path, "index.md")]
+    assert codes == ([] if admitted else ["docs.external"])
