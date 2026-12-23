@@ -53,7 +53,7 @@ or service that could be deployed or sold. Each status below is either `implemen
 - Personal data: the repository tooling processes none. The planned record formats are assessed for personal data when they are implemented.
 - Development: this repository is developed with ANULUM's in-house agentic system,
   AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS, under the accountability of the rights holder, Miroslav Šotek
-  (ANULUM). Controls in place: every change is read by an independent reviewer before it lands, and passes the
+  (ANULUM). Controls in place: the author reviews every change against the written rules before it lands, and it passes the
   repository's executable gates listed in [PRACTICES.md](PRACTICES.md); the maintainers keep the review records.
   Planned: signed completion receipts and reproducible releases.
 

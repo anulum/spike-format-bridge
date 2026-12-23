@@ -39,7 +39,7 @@ are introduced in waves; practices that need runtime code, a package or a releas
 | Reproducibility | Pinned toolchain and locked environments, rebuilt as in CI | implements | `workflow-provenance.json`, `dependency-provenance.json` |
 | Reproducibility | Byte-identical rebuilds of distributions | planned | with the first distribution |
 | Reproducibility | Reproducible development environment (dev container) | planned | repository-level; introduced in the current practice waves |
-| Review and process | Independent review of every change before it lands | implements | review records kept by the maintainers |
+| Review and process | Author's review of every change against the written rules before it lands | implements | records kept by the maintainers |
 | Review and process | Pre-commit hooks | implements | `.pre-commit-config.yaml`; the hooks job of the Repository validation workflow |
 | Review and process | Licence and copyright on every file (REUSE) | implements | `reuse lint` in the quality job of the Repository validation workflow |
 | Documentation | Documentation site built with link and content checks | implements | `make docs` (`tools/check_documentation.py`) |
