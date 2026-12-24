@@ -8,18 +8,7 @@
 
 """Fixed project notices and unchanged original legal and branding sources."""
 
-HEADER_FIELDS = (
-    "SPDX-" + "License-Identifier: AGPL-3.0-or-later",
-    "Commercial license available",
-    "© Concepts 1996–2026 Miroslav Šotek. All rights reserved.",
-    "© Code 2020–2026 Miroslav Šotek. All rights reserved.",
-    "ORCID: 0009-0009-3560-0851",
-    "Contact: www.anulum.li | protoscience@anulum.li",
-)
-COPYRIGHT_FIELDS = (
-    "SPDX-" + "FileCopyrightText: 1996-2026 Miroslav Šotek <protoscience@anulum.li> (concepts)",
-    "SPDX-" + "FileCopyrightText: 2020-2026 Miroslav Šotek <protoscience@anulum.li> (code)",
-)
+FIRST_END_YEAR = 2026
 PROJECT_NOTICE = "SPIKE-FORMAT-BRIDGE — "
 LICENCE_SHA256 = "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee"
 EMBLEM_LICENCE = "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt"
@@ -159,3 +148,46 @@ ASSETS = {
         "c37fe4e0309384a4a71b7193a86aab6aa93592a84f1eeb813ce0560e379f0889",
     ),
 }
+
+
+def header_fields(year: int) -> tuple[str, ...]:
+    """Return the first six fields of a project notice.
+
+    Parameters
+    ----------
+    year : int
+        End year of both lines.
+
+    Returns
+    -------
+    tuple[str, ...]
+        Licence, copyright and contact fields without a comment prefix.
+    """
+    return (
+        "SPDX-" + "License-Identifier: AGPL-3.0-or-later",
+        "Commercial license available",
+        f"© Concepts 1996–{year} Miroslav Šotek. All rights reserved.",
+        f"© Code 2020–{year} Miroslav Šotek. All rights reserved.",
+        "ORCID: 0009-0009-3560-0851",
+        "Contact: www.anulum.li | protoscience@anulum.li",
+    )
+
+
+def copyright_fields(year: int) -> tuple[str, ...]:
+    """Return the two copyright records below the notice of a sidecar.
+
+    Parameters
+    ----------
+    year : int
+        End year of both lines.
+
+    Returns
+    -------
+    tuple[str, ...]
+        One record for the concepts and one for the code.
+    """
+    return (
+        "SPDX-"
+        + f"FileCopyrightText: 1996-{year} Miroslav Šotek <protoscience@anulum.li> (concepts)",
+        "SPDX-" + f"FileCopyrightText: 2020-{year} Miroslav Šotek <protoscience@anulum.li> (code)",
+    )

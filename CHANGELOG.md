@@ -34,6 +34,8 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - The dependency chain is up to date: the development lock moves pygments to 2.21.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The runtime lock moves rpds-py from 2026.6.3 to 2026.9.1. The other packages keep the exact
   versions that Spike Log 0.1.0 and its toolkit require.
+- The source check accepts a notice whose end year is any year from 2026 to the
+  current one, in UTC.
 
 ### Repository hygiene
 

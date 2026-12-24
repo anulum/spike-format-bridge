@@ -10,13 +10,22 @@
 
 import json
 import os
+import re
 import shutil
 import subprocess
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
 
+from bridge_validation.inputs import CheckFailure
+from bridge_validation.provenance import verify
+
 from .provenance_support import check, invoke, prepare
+
+LAST_OF_2026 = datetime(2026, 12, 31, 23, 59, 59, tzinfo=UTC)
+FIRST_OF_2027 = datetime(2027, 1, 1, tzinfo=UTC)
+NOTICES = ("README.md", "tools/check_repository_metadata.py", "repository-domain.json.license")
 
 
 @pytest.fixture
@@ -464,3 +473,115 @@ def test_public_human_help_and_argument_contracts(root: Path) -> None:
     assert data["gate"] == "source_provenance" and data["status"] == "invalid"
     assert data["reasons"][0]["code"] == "cli.invalid"
     assert "unknown-received-value" not in bad.stdout
+
+
+def _write_end_year(path: Path, concepts: int, code: int) -> None:
+    """Give both parts of an actual notice, and of its copyright records, the named end years."""
+    text = path.read_text()
+    for start, year in (("1996", concepts), ("2020", code)):
+        text, count = re.subn(rf"\b{start}([–-])20\d\d\b", rf"{start}\g<1>{year}", text)
+        assert count
+    path.write_text(text)
+
+
+@pytest.mark.parametrize("name", NOTICES)
+@pytest.mark.parametrize(
+    ("now", "year", "accepted"),
+    [
+        (LAST_OF_2026, 2026, True),
+        (LAST_OF_2026, 2027, False),
+        (FIRST_OF_2027, 2025, False),
+        (FIRST_OF_2027, 2026, True),
+        (FIRST_OF_2027, 2027, True),
+        (FIRST_OF_2027, 2028, False),
+    ],
+)
+def test_end_year_runs_from_2026_to_the_current_utc_year(
+    root: Path, name: str, now: datetime, year: int, accepted: bool
+) -> None:
+    """Accept an unchanged 2026 notice and one of the running year on both sides of a new year.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    name : str
+        Maintained file whose notice is changed.
+    now : datetime
+        Instant given to the check.
+    year : int
+        End year written into the notice.
+    accepted : bool
+        Whether the check admits that year.
+    """
+    _write_end_year(root / name, year, year)
+    if accepted:
+        verify(root, now=now)
+        return
+    with pytest.raises(CheckFailure) as refusal:
+        verify(root, now=now)
+    assert refusal.value.exit_code == 2
+    assert refusal.value.location in (name, name.removesuffix(".license"))
+
+
+@pytest.mark.parametrize("name", NOTICES)
+def test_both_parts_of_a_notice_carry_the_same_end_year(root: Path, name: str) -> None:
+    """Refuse a notice of which only one line was brought to the new year.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    name : str
+        Maintained file whose notice is changed.
+    """
+    _write_end_year(root / name, 2027, 2026)
+    with pytest.raises(CheckFailure) as refusal:
+        verify(root, now=FIRST_OF_2027)
+    assert refusal.value.location in (name, name.removesuffix(".license"))
+
+
+def test_copyright_records_carry_the_end_year_of_their_notice(root: Path) -> None:
+    """Refuse a sidecar whose records stayed behind the notice above them.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    """
+    path = root / "repository-domain.json.license"
+    records = path.read_text().splitlines(keepends=True)[7:]
+    _write_end_year(path, 2027, 2027)
+    path.write_text("".join(path.read_text().splitlines(keepends=True)[:7] + records))
+    with pytest.raises(CheckFailure, match="sidecar_invalid"):
+        verify(root, now=FIRST_OF_2027)
+
+
+def test_end_year_is_counted_in_utc(root: Path) -> None:
+    """Refuse the new year while it has begun in one zone only.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    """
+    _write_end_year(root / "README.md", 2027, 2027)
+    early = datetime(2027, 1, 1, 0, 30, tzinfo=timezone(timedelta(hours=1)))
+    with pytest.raises(CheckFailure, match="source_notice_mismatch"):
+        verify(root, now=early)
+    verify(root, now=early + timedelta(hours=1))
+
+
+def test_the_clock_is_read_when_no_time_is_given(root: Path) -> None:
+    """Accept the running year from the public command and refuse the year after it.
+
+    Parameters
+    ----------
+    root : Path
+        Complete actual-source fixture.
+    """
+    year = datetime.now(UTC).year
+    _write_end_year(root / "README.md", year, year)
+    assert invoke(root).returncode == 0
+    _write_end_year(root / "README.md", year + 1, year + 1)
+    assert invoke(root).returncode == 2

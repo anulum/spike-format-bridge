@@ -54,6 +54,8 @@ through the actual Git-maintained cohort:
 
 It includes nonignored untracked files and retains unavailable deleted tracked
 paths. An ignored sidecar cannot qualify JSON in the maintained source cohort.
+The end year of a notice is any year from 2026 to the current one in UTC, the
+same in both of its lines and in both records of a sidecar.
 Its declaration, source, unavailable-input and argument exits are scoped to
 source provenance; they do not qualify recording formats or installed tools.
 
