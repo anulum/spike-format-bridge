@@ -41,6 +41,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 - The section for 0.1.0 lists its changes as categorised points.
 - The prose of the tools and tests uses British spelling.
+- `repository-domain.json` and its schema no longer have the field `validation_profile`. It named a document that is not published, so no reader could check it. A descriptor that still carries the field is refused.
 
 ## [0.1.0] - 2026-12-22
 

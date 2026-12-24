@@ -59,6 +59,14 @@ def test_bootstrap_is_read_only_and_requires_no_inventory(root: Path) -> None:
     assert report(run(root), 0)["findings"] == []
 
 
+def test_descriptor_and_schema_name_no_unpublished_document() -> None:
+    """Refuse a return of the field that named a document no reader can obtain."""
+    schema = json.loads((SOURCE / "schemas/repository-domain.schema.json").read_bytes())
+    assert "validation_profile" not in json.loads((SOURCE / "repository-domain.json").read_bytes())
+    assert "validation_profile" not in schema["properties"]
+    assert "validation_profile" not in schema["required"]
+
+
 @pytest.mark.parametrize(
     ("field", "value"),
     [
@@ -75,10 +83,7 @@ def test_bootstrap_is_read_only_and_requires_no_inventory(root: Path) -> None:
         (("domain_runtime_dependencies",), ["numpy"]),
         (("domain_runtime_dependencies",), []),
         (("unexpected",), True),
-        (("validation_profile", "id"), "other"),
-        (("validation_profile", "revision"), "2026-08-30"),
-        (("validation_profile", "standard_sha256"), "0" * 64),
-        (("validation_profile", "profile_sha256"), "0" * 64),
+        (("validation_profile",), {"id": "another-profile"}),
         (("tooling_python", "design_baseline"), "3.14"),
         (("tooling_python", "actual_version"), "3.13.16"),
         (("tooling_python", "supported_range"), ">=3"),
