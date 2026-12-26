@@ -37,6 +37,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
   them pycryptodome from 3.24.0 to 4.8.0 and rpds-py from 2026.6.3 to 2026.12.2.
 - The source check accepts a notice whose end year is any year from 2026 to the
   current one, in UTC.
+- The dependency chain is up to date: the development lock moves chardet to 7.8.0, jsonpointer to 3.13, markdown to 3.11.5, python-discovery to 1.9.16, rpds-py to 2026.12.2, types-jsonschema to 4.26.0.20261224, types-markdown to 3.11.4.20261223 and types-pyyaml to 6.0.12.20261226. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Repository hygiene
 

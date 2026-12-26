@@ -14,7 +14,7 @@
     "design_baseline": "3.13",
     "actual_version": "3.13.18",
     "supported_range": ">=3.13.18,<3.14",
-    "development_lock_sha256": "6229496807858601e7f89796f1fe9b47851ad645dfa5e0d9c47ab526a688f1a7"
+    "development_lock_sha256": "2ff9ed1ed412af8eb3ffbd298f31187cd7fb4cd3d0bab5593f2cf1ff1406c0f9"
   },
   "domain_runtime_dependencies": [
     "evidence-manifest-toolkit==0.1.0",

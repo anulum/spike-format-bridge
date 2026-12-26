@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-22T15:58:10.330281+00:00",
+  "observed_utc": "2026-12-26T11:09:37.904750+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "6229496807858601e7f89796f1fe9b47851ad645dfa5e0d9c47ab526a688f1a7",
+  "lock_sha256": "2ff9ed1ed412af8eb3ffbd298f31187cd7fb4cd3d0bab5593f2cf1ff1406c0f9",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -408,79 +408,79 @@
     },
     {
       "name": "chardet",
-      "version": "7.7.0",
-      "metadata_sha256": "1989d603002276a861d8c4f996bbd83dcad728458cafe0c9252abae1c467891c",
-      "record_sha256": "0d3c9be1d5abb7b7bf0d16e45c361587b375cd4582634a9ba9933165b1c155d3",
+      "version": "7.8.0",
+      "metadata_sha256": "76caa9f99f8128fe20b871f7382b9223b4853447c4397d5a795db87abbab407f",
+      "record_sha256": "ef12906e1e813bba24834f0911e7eae3acf388a4a4c912f5f7cbcec21df13e89",
       "declared_license_expression": "0BSD",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "chardet-7.7.0.dist-info/licenses/LICENSE",
+          "path": "chardet-7.8.0.dist-info/licenses/LICENSE",
           "sha256": "0d4cf67e7a26e9957b8948e7dfc0e380e61b427a94b061e618889aba89bb9616"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/chardet/7.7.0/json",
+      "metadata_source": "https://pypi.org/pypi/chardet/7.8.0/json",
       "allowed_artifacts": [
         {
-          "filename": "chardet-7.7.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/6b/86/dab3e18fed8b07a5a4640f7e3fc8bf20594b6d4f4852b9661213a3940d15/chardet-7.7.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "2a990ca38150936cc8f63d66f360ba8c50310632f159ef482008f033185fb004",
+          "filename": "chardet-7.8.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/31/31/4ac050700d4774f9166f220ba3c632268844e6104f9e52174ab92c8c749f/chardet-7.8.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "3d242ffa143185dbe786bd67b9416afc8edae01311ef6cecb736c9f6548e3b0d",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/e2/75/df325fbfe77140e1c8dfc4915b23425bc47a55e3132bd004c4064cf132e9/chardet-7.7.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "7f13de78af5da07ddd813ff5a564c3aa8a113f05cba202be649e061c431a0e9a",
+          "filename": "chardet-7.8.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/5a/92/768e3be2b66926fe2bdd773b8cd67c1dee2c08819b9f9a364bdb4bb8f676/chardet-7.8.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "855a1c409313588c3340eacee03778e8a9c19cc4915f3c96b0aaef6a9929b8ee",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/28/af/8cf3a99fe518abbc314f873cc5aeaa412b4817c927b643cbe3fcf8b30122/chardet-7.7.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "feb66c96264e3e6a9ff0c7318ce0028800b6c18ad07c8000d2404a108d1ef767",
+          "filename": "chardet-7.8.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b3/b9/d3ffb1e7ed1932b8367b2d3e00ca4b2f5b01c07ff905cdd9c04d88d9d79a/chardet-7.8.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "3966fc59d8407d8a6174ea0b0bf947d41ac4703122f2aa486306a81dd85efe76",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/ca/04/0b5fd38375ae182cec6446dd3121aaff5ae18fd12b98b10161a58b720db9/chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "c519c10c315a675bcfd4b55c0e0de1859ca5a39881d8f69750500102c2fc5d2f",
+          "filename": "chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/40/a6/89eddba04049953d9b74fc4cbcee6b9abd247e9e57905703637cdb9fa21c/chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "c0dd665e0c3143aa9679587913d44acd3836d372342a2d966e1dd549ee304421",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/04/f7/09296ca1d4621c9c2766d074822035eee6aebb79eff80c0af3bd96283d05/chardet-7.7.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "79eec5af9d7715334695254234c8d7c29165841526c11083951d9b9f6458e372",
+          "filename": "chardet-7.8.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/8b/76/5aa3c4898a51815a4f089c32238ac09b62a44f680715a60597fa1ee93a02/chardet-7.8.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "7ad0725ab97cf9dd1acdc65f7d0442ad138250dcfc4e6c0394e954ec09107bae",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/08/81/02f98389fa72345f40d23d69c2d857511d11a0911779a7cf8ed1cecb5037/chardet-7.7.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "d227d2aa329fcf848f4640ed9a4d99e1753840c1cfa19f7ca5a48f30c03982ad",
+          "filename": "chardet-7.8.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/d8/3e/329ab51c0edcff62cc52b4329d6aa6c5111811d45a337ebaf7bcf1af1533/chardet-7.8.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "b016e1eb2407f33784c8f15658cb648dda7a34cc8a6b6f7a2bb73c06d01da36a",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/f9/12/2b3a006ae31a7ab4ccac11a00abb27af23b4a5d57ddb00e937375e747a2a/chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "42c4d8a2dc8abcc067417adc13c2f64f48482e48ce48e3af769b5a44214e5a5c",
+          "filename": "chardet-7.8.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/e8/0e/b358d116459c25556d33ed8435749ccc19cd5a98c5a6a1446eae3da13af5/chardet-7.8.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "c46043536843bfc9693a3e0e3f648235c5ab1ff0a3c9c3f870aa6c5627e6712c",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/1b/3e/bd5c25f525ff2466e6365cbfb098f928761357331b884eebc92ac50f8878/chardet-7.7.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "091f50d3567b1a066f797835ee5367dbcf3cb77c5e56993b3f61b28264b8e6f8",
+          "filename": "chardet-7.8.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/97/52/b523c0c0351736c893ad2e291d6cdb76879d249e8fc49cc4200f12ea5d24/chardet-7.8.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "5f2b8718c4324f17f1c6668811782d0e56635874bd11d48df7faafedfe9df7c2",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/cc/75/88a3eb36264375ff951bd2f9397c409727ab6aa6a18e1bd933851571d421/chardet-7.7.0-py3-none-any.whl",
-          "sha256": "11cf9b719ea3675a2a7d8a3071bbe4d7ea24b26bfe39a51588d515ddd05cacad",
+          "filename": "chardet-7.8.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/59/19/700d651d8c439d5558b909276bb4c957b5b0da5096b142a0ade252b7dab9/chardet-7.8.0-py3-none-any.whl",
+          "sha256": "e3cb7e2dd1522269dc1ac66be97f7c15275d302d08038e43d1cf605fbc63bd11",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "chardet-7.7.0.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/47/92/3d893ac5d338b9a9af34c5b517d77492dcea8a10254254eead4215a96f3f/chardet-7.7.0.tar.gz",
-          "sha256": "0ba38a05201b0abf7570c12d8af45c30b2af835bd5cc52bfc7105082eda82c1e",
+          "filename": "chardet-7.8.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/56/25/a608572652722e09ece8dcc078b86ecb4a6d21d5b6e8cec99c76ff5c38cf/chardet-7.8.0.tar.gz",
+          "sha256": "6151f924ce02ecd5309740338e8b20968dfdc275ddaa2aa7fc8541ef2c208935",
           "kind": "sdist"
         }
       ],
@@ -1198,35 +1198,35 @@
     },
     {
       "name": "jsonpointer",
-      "version": "3.12",
-      "metadata_sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
-      "record_sha256": "34c3b59e8a90c402027a8d65ed05267c90054b6c2698c217376818dab0309736",
+      "version": "3.13",
+      "metadata_sha256": "a35027f8c44df8ca1c1ebe7ee42a785857cc2ac81f27d51bb698977b4f63c13d",
+      "record_sha256": "f7ceff9bdd2f4dad1580f62ee795b3aa013a7ae06bfa0c252e71b592e31c85b8",
       "declared_license_expression": "BSD-3-Clause",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "jsonpointer-3.12.dist-info/licenses/AUTHORS",
+          "path": "jsonpointer-3.13.dist-info/licenses/AUTHORS",
           "sha256": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f"
         },
         {
-          "path": "jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+          "path": "jsonpointer-3.13.dist-info/licenses/LICENSE.txt",
           "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/jsonpointer/3.12/json",
+      "metadata_source": "https://pypi.org/pypi/jsonpointer/3.13/json",
       "allowed_artifacts": [
         {
-          "filename": "jsonpointer-3.12-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl",
-          "sha256": "89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19",
+          "filename": "jsonpointer-3.13-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/da/ff/e7a00ac6c2b2d9dbbe6726e3fa8ceedb3c06a6a02eb2861f920bf6258651/jsonpointer-3.13-py3-none-any.whl",
+          "sha256": "692647a7b826f64d834c113338178b1f30517ca186f1bc784dbdb69c81d0ad52",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "jsonpointer-3.12.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz",
-          "sha256": "7a3dcc11b64053eaa9c549e85e413f8d40a075215f793a331bed9182a14251ae",
+          "filename": "jsonpointer-3.13.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/db/9c/b1914e246ab90ff7eee219784af6251debfa22afd154178f914943aa698a/jsonpointer-3.13.tar.gz",
+          "sha256": "55582f38c602adab3fb6866643d5aa60c5744c716f1aec98f943f3d5bccebf20",
           "kind": "sdist"
         }
       ],
@@ -1646,31 +1646,31 @@
     },
     {
       "name": "markdown",
-      "version": "3.11.4",
-      "metadata_sha256": "b045e2430151897d6fea4b6eeeac2d804c66b42c29fcfa54e2ee07bde00bd317",
-      "record_sha256": "e095179cf2d5c9f03d1791a337220a918e9b020db2c6398c2f7e9d14be9715b6",
+      "version": "3.11.5",
+      "metadata_sha256": "1a0917c0950d3a2365b347a63ab602138309f3420564e89e3a0880ca6d740c66",
+      "record_sha256": "0eb2a0327af91b88a65d162d632996e3bfab1d173b159392801a083291a9dac5",
       "declared_license_expression": "BSD-3-Clause",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "markdown-3.11.4.dist-info/licenses/LICENSE.md",
+          "path": "markdown-3.11.5.dist-info/licenses/LICENSE.md",
           "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/markdown/3.11.4/json",
+      "metadata_source": "https://pypi.org/pypi/markdown/3.11.5/json",
       "allowed_artifacts": [
         {
-          "filename": "markdown-3.11.4-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/61/54/188fcc228c71a4ae33244008af08c2e7b1945b657390f56d82dfbe4059f0/markdown-3.11.4-py3-none-any.whl",
-          "sha256": "2e30b19cead1968f391206e184ca67dfe6805c2eb8f383fb07b4dc90f8288075",
+          "filename": "markdown-3.11.5-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/90/c6/a60b9c563fac91489ec9c90b325ae2c375716dc84b84702bfad71c35d85a/markdown-3.11.5-py3-none-any.whl",
+          "sha256": "4bf779938bcae68e41a4dafe94d1162e15ceb29ef2812d2507642c82bc608151",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "markdown-3.11.4.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/1c/ff/8644daa33bfdf552c9cfec8d1fc2c690f57a347808f62c406ac6557329c2/markdown-3.11.4.tar.gz",
-          "sha256": "c911a757f33d64a2578bed2d20c57e007b2aedd8a67bceabd593b31143d54ead",
+          "filename": "markdown-3.11.5.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/5e/95/13b149762bf89b86124cb1938b248dcc7419b6bd0fedc4383704d61fac75/markdown-3.11.5.tar.gz",
+          "sha256": "83f67474e06186dd2e60ff10c324dcdb90342479a83d9d16413b39ab3e4899d8",
           "kind": "sdist"
         }
       ],
@@ -3118,31 +3118,31 @@
     },
     {
       "name": "python-discovery",
-      "version": "1.9.15",
-      "metadata_sha256": "2fc84ff45e3766b5069e4d2663768acfec7fd3866e1ef0122e6556d1615a2b06",
-      "record_sha256": "651ec8e18ee803587ba8022797bb5df89253b5b3f88faf4f3344004ab2e7aa42",
+      "version": "1.9.16",
+      "metadata_sha256": "e032fc229566a0be7c1ef56c21f12c378587d62e41faac4a517de61c78730f3c",
+      "record_sha256": "3694c01d4d9ca172bf342f75eb612668f6af7da5a3483f7c1d369edbdc74ceb2",
       "declared_license_expression": "MIT",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "python_discovery-1.9.15.dist-info/licenses/LICENSE",
+          "path": "python_discovery-1.9.16.dist-info/licenses/LICENSE",
           "sha256": "90e25e1faf2a4aaea8d95ee8e7f5738b052a1acc0c9c58068101f931a86bd588"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/python-discovery/1.9.15/json",
+      "metadata_source": "https://pypi.org/pypi/python-discovery/1.9.16/json",
       "allowed_artifacts": [
         {
-          "filename": "python_discovery-1.9.15-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/8c/3e/143a040cc5e561e405a4843c36bfd69a6918eb5467bb901b1a0d7c39788f/python_discovery-1.9.15-py3-none-any.whl",
-          "sha256": "00d778df9a6305af0e7dbbe86a5c383f9e6e7480e847b4d7fa0b7675f4c4a63f",
+          "filename": "python_discovery-1.9.16-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/29/0c/9b71d2541077e8cab9735cd25f9aa47e9e5f3e663d0412335bfc6b29a649/python_discovery-1.9.16-py3-none-any.whl",
+          "sha256": "9223903b3c5170eeeef83a545acdcb3ded286c1e6907a114b1d6d7d60b48156a",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "python_discovery-1.9.15.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/bb/5b/1d6f44ff97f88e99aa3aded23f86bf39b31344f5264624075d9e460a780c/python_discovery-1.9.15.tar.gz",
-          "sha256": "8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12",
+          "filename": "python_discovery-1.9.16.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/f2/a7/fd55dee5ed8ba34c112bb3a166e75ff20a1176781bd32af3d412bd92e7d6/python_discovery-1.9.16.tar.gz",
+          "sha256": "e47994a5ee081f7e59bd697f239a786720db74728989c6c5c42ffa17d145712f",
           "kind": "sdist"
         }
       ],
@@ -3583,79 +3583,67 @@
     },
     {
       "name": "rpds-py",
-      "version": "2026.9.1",
-      "metadata_sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
-      "record_sha256": "fcd7f8c4ae3aa33b4971f6d6df797a1d80af242de369e6767cef27c498572e4e",
+      "version": "2026.12.2",
+      "metadata_sha256": "29ef46dfadedf8778ac2ac9fb52f8034d37d42496be438d737e29dd6d82d18d0",
+      "record_sha256": "cae544ddca670f5d9c49353487a315320561a2b1a7ae0a4300001b32b2b2df67",
       "declared_license_expression": "MIT",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+          "path": "rpds_py-2026.12.2.dist-info/licenses/LICENSE",
           "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/rpds-py/2026.9.1/json",
+      "metadata_source": "https://pypi.org/pypi/rpds-py/2026.12.2/json",
       "allowed_artifacts": [
         {
-          "filename": "rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/2d/5c/aac3b960fd55d37b49f77c0eebbe043eaf36762ebd48e7b46951e59c1c05/rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "136a1c3fe4402b7008bc81cb62ee538481795b61a7e83df88dff3b3f02b726ff",
+          "filename": "rpds_py-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/f4/ff/f2eb26d0940d816323280ec13ed352c5b85421a82250b0145e9e7d83af93/rpds_py-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "766949b55603920e450a9f38025af80cedd35d0af0237162067d929efa82aa9f",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/1d/6d/b26eb1e75395925b3a142ed351cbed2ec8212f5c9d937aee3df32c701baa/rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab",
+          "filename": "rpds_py-2026.12.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/8c/44/b8418e71d6bffe76552139f1f5e82315f9bead4bdd42be4a2b77a1977589/rpds_py-2026.12.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "ab65e50ee17fdc6bffc64aaf4b5c904b1f0b022f9f823fdfe01929f8e6c2752c",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/a0/36/76fab39973ee11e7f9f357c55138197bb01c86f6502cb76487e3b4f42db0/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+          "filename": "rpds_py-2026.12.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/14/fa/0177b6c48fad9d8b067f96697ffb4e50443eefd2d4ddffc3809f36ca0596/rpds_py-2026.12.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "94f02e36e78c3da7d0b2121d5ceb98602c459f3ff73da535482ebf8d1579b60b",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/22/9d/d08a1128ab199b2f0cf25bfeb0639bd05119fff4b7c47bec24ef9a8ec23f/rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "eac2f5dbafd585dfe31f86a23ebf0d3ba480a9d49ebc87947267b5608d4ea0cd",
+          "filename": "rpds_py-2026.12.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/20/4e/2f001c203bb974380d25f4ce55de6d953862475ee102f33b824ee4949888/rpds_py-2026.12.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "759e9f56461ee91237e666a68ecaed19a45da2ae4c9090d63b60d5639942eb60",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/ed/71/0fa7bb77b57af0d710273964180d11b503f62b8a5c358eb2d8c3f62feff6/rpds_py-2026.9.1-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "0da298fb372dc192610a4b9ecbc68a0cd8b675bbbd1fc519d01b41cfd658333e",
+          "filename": "rpds_py-2026.12.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/ac/55/2a1b8de2d971c93acf3b1c5453a9d09bfbf6a45c5f8e079f562b5c3df328/rpds_py-2026.12.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "d733bc4c788eeaec4b7a6b01db794331d929340f5aafc6f3b76a1a036d88b483",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp315-cp315-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/57/ca/e2e9a0a46a74ed51a0498ba1fe10f4ea6b2d9a155f372a2f91e51f18cf10/rpds_py-2026.9.1-cp315-cp315-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "2c16ab111bc27c646ba8aa005d0527754edc538ebb636f0b1bf8e244b48d1945",
+          "filename": "rpds_py-2026.12.2-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/11/da/df06390adbba884ced50f7b89c5f9091921de40b534c9ea5f8e27637d3da/rpds_py-2026.12.2-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "4fa401be79e362a6abcce9150dbfe5d3ca14518dbccfa4100333f50896b357a8",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-cp315-cp315t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/63/f5/c100ff77e1e6366e947c75969c258fdfc4b7bc5bbfe7351e62ffbf2a1228/rpds_py-2026.9.1-cp315-cp315t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "cdeaa99ce822dca76cfb1b993e9120c5ea212f2eb66d48950ad63c349668a018",
+          "filename": "rpds_py-2026.12.2-pp312-pypy312_pp81-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/33/8b/5d716bac36ae9affef61cb1aa102c0afdf73809bf63ff51ca0dd297097c4/rpds_py-2026.12.2-pp312-pypy312_pp81-manylinux_2_28_x86_64.whl",
+          "sha256": "a4cf7ad0bfc3a08da02671ac42611b54146c7c7b3112f3b1e874e7f811a1de7d",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "rpds_py-2026.9.1-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/f0/76/2e915d4115ee453c33e6af17bc1df7e22ddc52974e178eeeb92a78c09983/rpds_py-2026.9.1-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "270bdcdaac5d5b6f73c5e22e7e135c7f2a50e789f71d9e241d5be8d90026e19a",
-          "kind": "bdist_wheel"
-        },
-        {
-          "filename": "rpds_py-2026.9.1-pp312-pypy312_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/32/c3/bb59ba16a6b4a57995d15b8c04c00f28df3b938c4dcdde48fbe0f73edb0c/rpds_py-2026.9.1-pp312-pypy312_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-          "sha256": "d1028417bb44037eb3069c1009bd7b7277212876cda22fbe565b0bca9fab6d2c",
-          "kind": "bdist_wheel"
-        },
-        {
-          "filename": "rpds_py-2026.9.1.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/42/68/3bd46b8a5e01d3c2ebdf9c5e9497912e3fe0cde02bac21a7130ca866e403/rpds_py-2026.9.1.tar.gz",
-          "sha256": "4793ef7f78268b124b73fa933440f01d258bbae01de9fa53e9080c9ab0425a12",
+          "filename": "rpds_py-2026.12.2.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/df/04/a77c9b884034402146cfca306ee4d350f2d42551f21a4b8a31a51755f740/rpds_py-2026.12.2.tar.gz",
+          "sha256": "25ef24f80492d603a231817ccbbb31c89807cc871b4cc092f326eb16d2682f81",
           "kind": "sdist"
         }
       ],
@@ -3955,31 +3943,31 @@
     },
     {
       "name": "types-jsonschema",
-      "version": "4.26.0.20261220",
-      "metadata_sha256": "131f2ca58313908d7c0761b57cceecbf007ee0e662c909d358c935bd014b8ff2",
-      "record_sha256": "d66bb483a7c0f4579c1ce2204c2ef4f9e4244bcd739bdd713f1c2fdfa093af56",
+      "version": "4.26.0.20261224",
+      "metadata_sha256": "ec788682aee4f6590cebcea037af6d7bb7fa0d10e2d1f56ebe5178a32d349389",
+      "record_sha256": "40a37fda3822166a676df0e4c16d1ea3e7480bd17a13bde38cdf25d713bef30b",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_jsonschema-4.26.0.20261220.dist-info/licenses/LICENSE",
+          "path": "types_jsonschema-4.26.0.20261224.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-jsonschema/4.26.0.20261220/json",
+      "metadata_source": "https://pypi.org/pypi/types-jsonschema/4.26.0.20261224/json",
       "allowed_artifacts": [
         {
-          "filename": "types_jsonschema-4.26.0.20261220-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/3a/c3/692d33668b7479ed5d78b3d563df8ea6c9fb48f087fe6c53df33c19363dc/types_jsonschema-4.26.0.20261220-py3-none-any.whl",
-          "sha256": "00cf3bb9c38d969e0c467a8679d7f85cc1dd0a1054b6e15ed98aad461ec1cf3e",
+          "filename": "types_jsonschema-4.26.0.20261224-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/1e/c5/01fcbd00777c3c1dd215c246c029346d1e6857ac9832aee43349520a5002/types_jsonschema-4.26.0.20261224-py3-none-any.whl",
+          "sha256": "faaa88682c9d07540199c5b20f1ebeab11e826e3aa4448c8963c3b386929947a",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_jsonschema-4.26.0.20261220.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/60/e4/8de259f2ead845da9296625bc0fc0f735fb6f1a77db6d63451650ff5d86d/types_jsonschema-4.26.0.20261220.tar.gz",
-          "sha256": "3fd93d54ea2883f3a059b658f5c7e1a4e6d8fd837fbc8e8dd08215061b85390b",
+          "filename": "types_jsonschema-4.26.0.20261224.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/45/fe/a0ab19f7235ffc9ccc2b80bfe10f100462e15ca4fbc66c823a78b5cf2015/types_jsonschema-4.26.0.20261224.tar.gz",
+          "sha256": "321740e318035b9321dd2eeff88e4314c1c8ccedcc7f339f6012394eefe5462f",
           "kind": "sdist"
         }
       ],
@@ -3989,31 +3977,31 @@
     },
     {
       "name": "types-markdown",
-      "version": "3.11.4.20261217",
-      "metadata_sha256": "a037e57f15df8fb865630d3c0209a821ebfc32ce39710bbf7cf02f7e09ee68de",
-      "record_sha256": "a956d39aee6b0098679387958273b31bc03823c7ee85c90376ab35bf60009ef1",
+      "version": "3.11.4.20261223",
+      "metadata_sha256": "3de95393a34dc4f29f102af877f590dd86392a2434cf3b803a5b82181be7ce73",
+      "record_sha256": "18ce12158d1393980ccfb1d1a2add487752397215b273f4ed2450bb85846808b",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_markdown-3.11.4.20261217.dist-info/licenses/LICENSE",
+          "path": "types_markdown-3.11.4.20261223.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-markdown/3.11.4.20261217/json",
+      "metadata_source": "https://pypi.org/pypi/types-markdown/3.11.4.20261223/json",
       "allowed_artifacts": [
         {
-          "filename": "types_markdown-3.11.4.20261217-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/7b/14/07c6d90aa856be585f84ed650f74d08266d685163bc3bbe41be0a14ae999/types_markdown-3.11.4.20261217-py3-none-any.whl",
-          "sha256": "83e15b373a7cd43455451aca26963b6bb140996d1d0e8cbfb8f4e52363e7f7d4",
+          "filename": "types_markdown-3.11.4.20261223-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/73/57/2441c583863016f3d818607396b52d57bbbaa58c055875ccbb25e400d9c3/types_markdown-3.11.4.20261223-py3-none-any.whl",
+          "sha256": "40a0091fbe21e5c8b5348bafa840943dbbaa3d2277efd8b188f035b8f5134d43",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_markdown-3.11.4.20261217.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/cc/85/e45707a3b8c13bc617670f50a2d37d79e2bd1e530629d3862dcc805ac6e2/types_markdown-3.11.4.20261217.tar.gz",
-          "sha256": "949c0dd3393f645314a75af2ab7d069616b77d8ba7db2540f066185f02920c06",
+          "filename": "types_markdown-3.11.4.20261223.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/cf/ea/2f3f80fc086d818aba963518cb9e349ed595b3c4751e9f787ed9567aece3/types_markdown-3.11.4.20261223.tar.gz",
+          "sha256": "5c1e604a97baf903d0fb0978eb5c4a4c87a14fc933c422d7dbd2b72795a8653a",
           "kind": "sdist"
         }
       ],
@@ -4023,31 +4011,31 @@
     },
     {
       "name": "types-pyyaml",
-      "version": "6.0.12.20261220",
-      "metadata_sha256": "0a9f56b395ce978c8514886683483d38cc7450c2bc2731ca47d98751dfc49c52",
-      "record_sha256": "48320f8dfd0dc7a055960d0a4f563bb68e146cd4dc4b46eda103e83c167eec45",
+      "version": "6.0.12.20261226",
+      "metadata_sha256": "229263d1324976e2b066603d4bfafda730c5f90dfdc35db78976e2e001506df3",
+      "record_sha256": "df1d2ad912b41e168452202e22e5aa6ddbafbe745660afed216e16482aff9c78",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_pyyaml-6.0.12.20261220.dist-info/licenses/LICENSE",
+          "path": "types_pyyaml-6.0.12.20261226.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261220/json",
+      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261226/json",
       "allowed_artifacts": [
         {
-          "filename": "types_pyyaml-6.0.12.20261220-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/36/78/3c3a46c49bddee9391e86f327088e5a052f188d47f92b5e1b91a7f82ab3f/types_pyyaml-6.0.12.20261220-py3-none-any.whl",
-          "sha256": "d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee",
+          "filename": "types_pyyaml-6.0.12.20261226-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e2/8c/26e67abaa05f50c0c69504cbc78450a9d0ac9421959c62bd2c2fcf206f5f/types_pyyaml-6.0.12.20261226-py3-none-any.whl",
+          "sha256": "2d7464f60c2ebd63502e8498f3d5dd04c5eb36b22bf2610855ca9a73ed5809c3",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_pyyaml-6.0.12.20261220.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/a8/15/2448ba21f33c8a1b1eef7fdc2626dee3064bf46c0d285def28b110db4b8e/types_pyyaml-6.0.12.20261220.tar.gz",
-          "sha256": "3b04312cb013424b07765f8ab386cd26b5e2b7f22026afe2ea74e3992726067e",
+          "filename": "types_pyyaml-6.0.12.20261226.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/ce/c7/6e1cda39a53d77b01199ff9d452847e16fe97783fa7ed6ab123803e482ff/types_pyyaml-6.0.12.20261226.tar.gz",
+          "sha256": "bc72ae110960900c6538e9c1e734d8a79f322479984ed85a1dbd4e0198da20b1",
           "kind": "sdist"
         }
       ],
