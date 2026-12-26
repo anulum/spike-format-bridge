@@ -17,7 +17,7 @@
     "development_lock_sha256": "6229496807858601e7f89796f1fe9b47851ad645dfa5e0d9c47ab526a688f1a7"
   },
   "domain_runtime_dependencies": [
-    "evidence-manifest-toolkit==0.0.0.dev0",
-    "spike-log==0.1.0"
+    "evidence-manifest-toolkit==0.1.0",
+    "spike-log==0.1.1"
   ]
 }

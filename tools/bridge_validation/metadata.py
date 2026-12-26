@@ -15,7 +15,7 @@ from typing import Final, cast
 from .inputs import CheckFailure, Json, read_bytes, read_object
 from .report import Finding, Report
 
-SCHEMA_SHA256: Final = "8979dbefe0d7b59285554ec3159ea472df024950ae1460c5a083984bf2b42569"
+SCHEMA_SHA256: Final = "f4754ec3d919459ac155ec2fadfcd56243b25dde0df8ef5d79ed03d86566cdb2"
 
 
 def verify(root: Path) -> None:
@@ -62,8 +62,8 @@ def verify(root: Path) -> None:
             "development_lock_sha256": hashlib.sha256(lock).hexdigest(),
         },
         "domain_runtime_dependencies": [
-            "evidence-manifest-toolkit==0.0.0.dev0",
-            "spike-log==0.1.0",
+            "evidence-manifest-toolkit==0.1.0",
+            "spike-log==0.1.1",
         ],
     }
     if metadata != expected:

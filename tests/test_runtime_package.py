@@ -46,8 +46,8 @@ def test_pyproject_python_floor_and_upstream_dependencies() -> None:
     assert "3.13.18" in spec
     assert "3.14.0" not in spec
     assert project["dependencies"] == [
-        "evidence-manifest-toolkit==0.0.0.dev0",
-        "spike-log==0.1.0",
+        "evidence-manifest-toolkit==0.1.0",
+        "spike-log==0.1.1",
     ]
     assert config["build-system"] == {
         "requires": ["poetry-core==2.5.0"],
@@ -79,7 +79,7 @@ def test_runtime_lock_refuses_drift_and_malformed_entries(tmp_path: Path) -> Non
         (tmp_path / name).write_bytes((REPOSITORY / name).read_bytes())
     assert verify_runtime_lock(tmp_path) == []
 
-    (tmp_path / "requirements-runtime.in").write_text("spike-log==0.1.0\n", encoding="utf-8")
+    (tmp_path / "requirements-runtime.in").write_text("spike-log==0.1.1\n", encoding="utf-8")
     assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.direct"]
     (tmp_path / "requirements-runtime.in").write_bytes(
         (REPOSITORY / "requirements-runtime.in").read_bytes()
@@ -89,14 +89,14 @@ def test_runtime_lock_refuses_drift_and_malformed_entries(tmp_path: Path) -> Non
         (REPOSITORY / "requirements-runtime.txt")
         .read_text(encoding="utf-8")
         .replace(
-            "293047e4353d1659e035ac69e63bd50bfabe38d07664c5fffc42564077ee0b82",
+            "44cb299e8d0f1603e70815c47e660032a6ba22cef36cd547c5dd748a91ed2c50",
             "0" * 64,
         )
     )
     (tmp_path / "requirements-runtime.txt").write_text(tampered, encoding="utf-8")
     assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.lock"]
 
-    (tmp_path / "requirements-runtime.txt").write_text("spike-log>=0.1.0\n", encoding="utf-8")
+    (tmp_path / "requirements-runtime.txt").write_text("spike-log>=0.1.1\n", encoding="utf-8")
     with pytest.raises(Refusal) as caught:
         verify_runtime_lock(tmp_path)
     assert caught.value.finding.code == "dependency.lock"

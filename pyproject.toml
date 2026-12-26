@@ -17,8 +17,8 @@ description = "Explicit neuromorphic spike recording conversion bridge"
 readme = "README.md"
 requires-python = ">=3.13.18,<3.14"
 dependencies = [
-    "evidence-manifest-toolkit==0.0.0.dev0",
-    "spike-log==0.1.0",
+    "evidence-manifest-toolkit==0.1.0",
+    "spike-log==0.1.1",
 ]
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE", "LICENSES/*.txt", "NOTICE.md"]

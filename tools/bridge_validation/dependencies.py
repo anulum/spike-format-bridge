@@ -39,8 +39,8 @@ HOOK_ENTRIES = {
 }
 
 RUNTIME_DIRECT_DEPS: dict[str, str] = {
-    "evidence-manifest-toolkit": "0.0.0.dev0",
-    "spike-log": "0.1.0",
+    "evidence-manifest-toolkit": "0.1.0",
+    "spike-log": "0.1.1",
 }
 
 RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
@@ -49,8 +49,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"}),
     ),
     "evidence-manifest-toolkit": (
-        "0.0.0.dev0",
-        frozenset({"4aaeeaaa866d71b0f8aa9bd5e6d4deba075eba4641906e78a5af9b1b50d0d27b"}),
+        "0.1.0",
+        frozenset({"b3af6f043791c6217dd9cb1fd068280daa6f755dd9c3e8d8defdc4027ce8052b"}),
     ),
     "jsonschema": (
         "4.26.0",
@@ -61,8 +61,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"}),
     ),
     "pycryptodome": (
-        "3.24.0",
-        frozenset({"cf975cc3a0822a662ec2cdae85b38ad6f67654f9b48fbe02c5baae5999a6c18d"}),
+        "4.8.0",
+        frozenset({"5e9e11bd78cd597c1b1c77097f5538c769de9fe3197619a83d089042359ba7d4"}),
     ),
     "referencing": (
         "0.37.0",
@@ -73,12 +73,12 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"e04761706fcbbb5f0afd5fa74a7e6ea7484ce97f073adb5372ab8ee93230c48e"}),
     ),
     "rpds-py": (
-        "2026.9.1",
-        frozenset({"7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b"}),
+        "2026.12.2",
+        frozenset({"ab65e50ee17fdc6bffc64aaf4b5c904b1f0b022f9f823fdfe01929f8e6c2752c"}),
     ),
     "spike-log": (
-        "0.1.0",
-        frozenset({"293047e4353d1659e035ac69e63bd50bfabe38d07664c5fffc42564077ee0b82"}),
+        "0.1.1",
+        frozenset({"44cb299e8d0f1603e70815c47e660032a6ba22cef36cd547c5dd748a91ed2c50"}),
     ),
 }
 
@@ -280,8 +280,7 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
         or package.get("name") != "spike-format-bridge"
         or package.get("version") != "0.1.0"
         or package.get("requires-python") != ">=3.13.18,<3.14"
-        or package.get("dependencies")
-        != ["evidence-manifest-toolkit==0.0.0.dev0", "spike-log==0.1.0"]
+        or package.get("dependencies") != ["evidence-manifest-toolkit==0.1.0", "spike-log==0.1.1"]
         or package.get("license") != "AGPL-3.0-or-later"
         or poetry.get("packages") != [{"include": "spike_format_bridge", "from": "src"}]
         or mypy.get("strict") is not True
