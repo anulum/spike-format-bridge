@@ -15,7 +15,13 @@ from typing import Final, cast
 from .inputs import CheckFailure, Json, read_bytes, read_object
 from .report import Finding, Report
 
-SCHEMA_SHA256: Final = "f4754ec3d919459ac155ec2fadfcd56243b25dde0df8ef5d79ed03d86566cdb2"
+SCHEMA_SHA256: Final = "837023c6b20f800a98e9756df7393f678ed283817369714de08077f20873b1b0"
+
+RUNTIME_DIRECT_DEPS: Final = {
+    "evidence-manifest-toolkit": "git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
+    "spike-log": "git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b",
+}
+"""Commits of the two releases; PyPI does not know the names, so a bare one is refused."""
 
 
 def verify(root: Path) -> None:
@@ -62,8 +68,7 @@ def verify(root: Path) -> None:
             "development_lock_sha256": hashlib.sha256(lock).hexdigest(),
         },
         "domain_runtime_dependencies": [
-            "evidence-manifest-toolkit==0.1.0",
-            "spike-log==0.1.1",
+            f"{name} @ {source}" for name, source in RUNTIME_DIRECT_DEPS.items()
         ],
     }
     if metadata != expected:

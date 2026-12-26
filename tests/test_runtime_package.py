@@ -8,19 +8,20 @@
 
 """Verify the admitted runtime package namespace, Python floor and runtime lock."""
 
+import json
+import re
 import tomllib
 from pathlib import Path
 
 import pytest
+from packaging.requirements import Requirement
 from packaging.specifiers import SpecifierSet
+from packaging.utils import canonicalize_name
 
 import spike_format_bridge
-from bridge_validation.dependencies import (
-    RUNTIME_DIRECT_DEPS,
-    RUNTIME_LOCK_EXPECTED,
-    verify_runtime_lock,
-)
+from bridge_validation.dependencies import RUNTIME_LOCK_EXPECTED, verify_runtime_lock
 from bridge_validation.dependency_lock import parse_direct, parse_lock
+from bridge_validation.metadata import RUNTIME_DIRECT_DEPS
 from bridge_validation.report import Refusal
 
 REPOSITORY = Path(__file__).resolve().parents[1]
@@ -46,8 +47,8 @@ def test_pyproject_python_floor_and_upstream_dependencies() -> None:
     assert "3.13.18" in spec
     assert "3.14.0" not in spec
     assert project["dependencies"] == [
-        "evidence-manifest-toolkit==0.1.0",
-        "spike-log==0.1.1",
+        "evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
+        "spike-log @ git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b",
     ]
     assert config["build-system"] == {
         "requires": ["poetry-core==2.5.0"],
@@ -56,6 +57,47 @@ def test_pyproject_python_floor_and_upstream_dependencies() -> None:
     assert config["tool"]["poetry"]["packages"] == [
         {"include": "spike_format_bridge", "from": "src"}
     ]
+
+
+def test_every_declared_package_states_a_source_that_no_stranger_can_take() -> None:
+    """Hold each declared package to its registry record or to a commit of its own repository.
+
+    PyPI gives an unused name to whoever asks for it first. A package that the registry does
+    not know therefore has to name its repository and commit in every declaration.
+    """
+    records = json.loads((REPOSITORY / "dependency-provenance.json").read_bytes())["packages"]
+    registry = {
+        canonicalize_name(record["name"])
+        for record in records
+        if record["allowed_artifacts"]
+        and all(
+            item["url"].startswith("https://files.pythonhosted.org/packages/")
+            for item in record["allowed_artifacts"]
+        )
+    } | {"poetry-core"}  # The build back end is on PyPI but not in the development lock.
+    config = tomllib.loads((REPOSITORY / "pyproject.toml").read_text(encoding="utf-8"))
+    declared = [
+        ("pyproject.toml", Requirement(line))
+        for line in config["build-system"]["requires"] + config["project"]["dependencies"]
+    ]
+    for name in ("requirements-dev.in", "requirements-runtime.in"):
+        lines = (REPOSITORY / name).read_text(encoding="utf-8").splitlines()
+        stated = [line.split("#", 1)[0].strip() for line in lines]
+        declared += [(name, Requirement(line)) for line in stated if line]
+    without_source = [
+        (location, str(package))
+        for location, package in declared
+        if not (
+            canonicalize_name(package.name) in registry
+            if package.url is None
+            else re.fullmatch(
+                rf"git\+https://github\.com/anulum/{canonicalize_name(package.name)}@[0-9a-f]{{40}}",
+                package.url,
+            )
+        )
+    ]
+    assert len(declared) > 20 and len(registry) > 90
+    assert without_source == []
 
 
 def test_runtime_lock_matches_canonical_upstream_wheel_digests() -> None:
@@ -79,8 +121,12 @@ def test_runtime_lock_refuses_drift_and_malformed_entries(tmp_path: Path) -> Non
         (tmp_path / name).write_bytes((REPOSITORY / name).read_bytes())
     assert verify_runtime_lock(tmp_path) == []
 
-    (tmp_path / "requirements-runtime.in").write_text("spike-log==0.1.1\n", encoding="utf-8")
-    assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.direct"]
+    for drift in (
+        f"spike-log @ {RUNTIME_DIRECT_DEPS['spike-log']}\n",
+        "evidence-manifest-toolkit==0.1.0\nspike-log==0.1.1\n",
+    ):
+        (tmp_path / "requirements-runtime.in").write_text(drift, encoding="utf-8")
+        assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.direct"]
     (tmp_path / "requirements-runtime.in").write_bytes(
         (REPOSITORY / "requirements-runtime.in").read_bytes()
     )

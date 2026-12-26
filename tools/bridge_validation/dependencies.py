@@ -20,7 +20,7 @@ from bridge_validation.ci_dependencies import verify_ci_dependencies
 from bridge_validation.dependency_lock import parse_direct, parse_lock
 from bridge_validation.dependency_records import PackageRecord, read_provenance
 from bridge_validation.inputs import read_file
-from bridge_validation.metadata import validate_metadata
+from bridge_validation.metadata import RUNTIME_DIRECT_DEPS, validate_metadata
 from bridge_validation.native_tools import verify_native_tools
 from bridge_validation.report import Finding, Refusal, Report
 from bridge_validation.yaml_input import read_yaml
@@ -36,11 +36,6 @@ HOOK_ENTRIES = {
     "documentation": ".venv/bin/python tools/check_documentation.py --root . --json",
     "repository-inventory": ".venv/bin/python tools/check_repository_inventory.py --root . --json",
     "reuse": ".venv/bin/python -m reuse lint",
-}
-
-RUNTIME_DIRECT_DEPS: dict[str, str] = {
-    "evidence-manifest-toolkit": "0.1.0",
-    "spike-log": "0.1.1",
 }
 
 RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
@@ -280,7 +275,8 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
         or package.get("name") != "spike-format-bridge"
         or package.get("version") != "0.1.0"
         or package.get("requires-python") != ">=3.13.18,<3.14"
-        or package.get("dependencies") != ["evidence-manifest-toolkit==0.1.0", "spike-log==0.1.1"]
+        or package.get("dependencies")
+        != [f"{name} @ {source}" for name, source in RUNTIME_DIRECT_DEPS.items()]
         or package.get("license") != "AGPL-3.0-or-later"
         or poetry.get("packages") != [{"include": "spike_format_bridge", "from": "src"}]
         or mypy.get("strict") is not True

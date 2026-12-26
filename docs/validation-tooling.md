@@ -133,7 +133,9 @@ The admitted runtime package namespace lives under `src/spike_format_bridge` wit
 (`requirements-runtime.in` and `requirements-runtime.txt`) binding the canonical
 Evidence Manifest Toolkit (release `v0.1.0`, commit `c1dfccd`) and Spike Log
 (release `v0.1.1`, commit `25d2d7f`) wheel digests. The toolkit wheel is the one
-Spike Log 0.1.1 keeps under `vendor/environment-inputs/` and requires. The Spike Log
+Spike Log 0.1.1 keeps under `vendor/environment-inputs/` and requires. PyPI does not
+know either package, so every declaration names the repository and the commit; the
+checks refuse a bare name there and in an installation command of a page. The Spike Log
 wheel is built from `git archive v0.1.1` with `poetry-core` 2.5.0 under CPython
 3.13.18 and `SOURCE_DATE_EPOCH=1798198444`, the time of that commit; building it
 again from its own source distribution gives the same bytes.

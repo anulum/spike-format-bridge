@@ -80,6 +80,10 @@ def test_actual_rendered_links_and_invisible_notice(tmp_path: Path) -> None:
         ("[bad](/absolute.md)", "docs.path"),
         ("[bad](nul%00name.md)", "docs.path"),
         ("[bad](http://[invalid)", "docs.link"),
+        ("```sh\npip install spike-log\n```", "docs.install"),
+        ("```sh\npip install --upgrade 'evidence-manifest-toolkit==0.1.0'\n```", "docs.install"),
+        ("Run `pipx install spike_format_bridge`.", "docs.install"),
+        ("Run `uv add spike-log`.", "docs.install"),
     ],
 )
 def test_document_content_and_reference_refusals(tmp_path: Path, body: str, code: str) -> None:
@@ -87,6 +91,15 @@ def test_document_content_and_reference_refusals(tmp_path: Path, body: str, code
     (tmp_path / "index.md").write_text("# Index\n\n" + body)
     (tmp_path / "LICENSE").write_bytes((REPOSITORY / "LICENSE").read_bytes())
     assert code in {item.code for item in inspect_markdown(tmp_path, "index.md")}
+
+
+def test_page_may_install_a_package_from_a_commit_of_its_repository(tmp_path: Path) -> None:
+    """Accept the installation that names the repository and the commit."""
+    source = "git+https://github.com/anulum/spike-log@" + "0" * 40
+    (tmp_path / "index.md").write_text(
+        f"# Index\n\n```sh\npip install 'spike-log @ {source}'\npip install {source}\n```\n"
+    )
+    assert inspect_markdown(tmp_path, "index.md") == []
 
 
 def test_missing_and_invalid_source_text(tmp_path: Path) -> None:

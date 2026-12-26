@@ -14,6 +14,13 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ### Security
 
+- Every declaration of `evidence-manifest-toolkit` and `spike-log` names the repository and commit
+  of the package. PyPI does not know these names, so an installation without the hashed lock could
+  have taken the packages of whoever registers them. Release 0.1.0 declares the bare names; do not
+  install it without a lock.
+- The dependency check accepts, besides an exact version, only the full commit of the package's own
+  repository. The documentation check refuses a command that installs `spike-format-bridge`,
+  `spike-log` or `evidence-manifest-toolkit` by the bare name.
 - The CodeQL actions move from 4.39.5 to 4.39.7, which fixes GHSA-r4rr-x8p7-qv2x.
   No workflow sets either affected input.
 - The CodeQL analyses use the command-line tool 2.27.7 instead of 2.27.2, which fixes

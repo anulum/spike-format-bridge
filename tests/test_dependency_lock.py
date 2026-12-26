@@ -50,6 +50,13 @@ def test_lock_refuses_mutable_unhashed_duplicate_and_invalid_entries(content: by
     assert caught.value.finding.exit_code == 4
 
 
+def test_direct_requirement_may_name_a_commit_of_the_owners_repository() -> None:
+    """Accept the exact commit of a package that no registry knows, beside exact versions."""
+    source = "git+https://github.com/anulum/spike-log@" + "0123456789" * 4
+    content = f"package==1.0\nSpike_Log @ {source}\n".encode()
+    assert parse_direct(content) == {"package": "1.0", "spike-log": source}
+
+
 @pytest.mark.parametrize(
     "content",
     [
@@ -60,6 +67,15 @@ def test_lock_refuses_mutable_unhashed_duplicate_and_invalid_entries(content: by
         b"package[extra]==1.0",
         b"package==1.0; python_version>'3'",
         b"package @ https://example.invalid/package.whl",
+        b"package @ git+https://github.com/anulum/package",
+        b"package @ git+https://github.com/anulum/package@main",
+        b"package @ git+https://github.com/anulum/package@0123456",
+        b"package @ git+https://github.com/anulum/other@" + b"0" * 40,
+        b"package @ git+https://github.com/stranger/package@" + b"0" * 40,
+        b"package @ git+http://github.com/anulum/package@" + b"0" * 40,
+        b"package @ git+https://github.com/anulum/package@" + b"0" * 40 + b"/more",
+        b"package[extra] @ git+https://github.com/anulum/package@" + b"0" * 40,
+        b"package @ git+https://github.com/anulum/package@" + b"0" * 40 + b" ; python_version>'3'",
         b"package==1.0\npackage==1.0",
         b"!!!",
         b"\xff",

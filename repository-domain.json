@@ -17,7 +17,7 @@
     "development_lock_sha256": "2ff9ed1ed412af8eb3ffbd298f31187cd7fb4cd3d0bab5593f2cf1ff1406c0f9"
   },
   "domain_runtime_dependencies": [
-    "evidence-manifest-toolkit==0.1.0",
-    "spike-log==0.1.1"
+    "evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
+    "spike-log @ git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b"
   ]
 }

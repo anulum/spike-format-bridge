@@ -9,6 +9,7 @@
 """Validate rendered Markdown, local references and the real strict native build."""
 
 import posixpath
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -33,6 +34,12 @@ ARCHIVE_DOI_LINKS = frozenset(
         "https://doi.org/10.5281/zenodo.25511755",
         "https://doi.org/10.5281/zenodo.25511756",
     }
+)
+# PyPI does not know the names of these packages; it would give them to whoever registers them first.
+BARE_INSTALLATION = re.compile(
+    r"(?:pip install|pipx install|uv add|uvx)\s+(?:-\S+\s+)*[\"']?"
+    r"(?:spike.format.bridge|spike.log|evidence.manifest.toolkit)\b(?!\s*@)",
+    re.IGNORECASE,
 )
 
 
@@ -137,6 +144,14 @@ def inspect_markdown(root: Path, relative: str) -> list[Finding]:
                     "docs.projection",
                     relative,
                     "Rendered documentation exposes private or visible provenance text.",
+                )
+            )
+        if BARE_INSTALLATION.search(visible):
+            findings.append(
+                Finding(
+                    "docs.install",
+                    relative,
+                    "Installation names a package that PyPI does not know without its repository.",
                 )
             )
         for reference in parsed.links:

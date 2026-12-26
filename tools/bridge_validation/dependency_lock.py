@@ -12,6 +12,9 @@ import re
 
 from bridge_validation.report import Finding, Refusal
 
+OWNED_SOURCE = re.compile(r"git\+https://github\.com/anulum/([a-z0-9-]+)@[0-9a-f]{40}")
+"""Full commit of a repository of this owner, the only source that may replace a version."""
+
 
 def parse_lock(
     content: bytes, *, location: str = "requirements-dev.txt"
@@ -77,7 +80,7 @@ def parse_lock(
 
 
 def parse_direct(content: bytes, *, location: str = "requirements-dev.in") -> dict[str, str]:
-    """Parse justified exact direct requirements without hidden sources.
+    """Parse justified exact direct requirements without foreign sources.
 
     Parameters
     ----------
@@ -89,7 +92,8 @@ def parse_direct(content: bytes, *, location: str = "requirements-dev.in") -> di
     Returns
     -------
     dict[str, str]
-        Unique canonical direct requirement names and exact versions.
+        Unique canonical direct requirement names with their exact version, or with
+        the commit of the package's own repository when no registry knows the name.
 
     Raises
     ------
@@ -109,16 +113,16 @@ def parse_direct(content: bytes, *, location: str = "requirements-dev.in") -> di
                 continue
             requirement = Requirement(literal)
             name = canonicalize_name(requirement.name)
+            if name in result or requirement.extras or requirement.marker:
+                raise ValueError("lane")
+            if requirement.url is not None:
+                source = OWNED_SOURCE.fullmatch(requirement.url)
+                if source is None or source[1] != name:
+                    raise ValueError("source")
+                result[name] = requirement.url
+                continue
             pins = list(requirement.specifier)
-            if (
-                name in result
-                or requirement.url
-                or requirement.extras
-                or requirement.marker
-                or len(pins) != 1
-                or pins[0].operator != "=="
-                or "*" in pins[0].version
-            ):
+            if len(pins) != 1 or pins[0].operator != "==" or "*" in pins[0].version:
                 raise ValueError("pin")
             result[name] = pins[0].version
         if not result:
@@ -128,7 +132,7 @@ def parse_direct(content: bytes, *, location: str = "requirements-dev.in") -> di
             Finding(
                 "dependency.direct",
                 location,
-                "Direct tools need unique exact versions without alternate sources or implicit lanes.",
+                "Direct inputs need a unique exact version or a commit of the package's own repository.",
                 4,
             )
         ) from exc
