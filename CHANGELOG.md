@@ -46,6 +46,11 @@ SPIKE-FORMAT-BRIDGE — repository foundation
   current one, in UTC.
 - The dependency chain is up to date: the development lock moves chardet to 7.8.0, jsonpointer to 3.13, markdown to 3.11.5, python-discovery to 1.9.16, rpds-py to 2026.12.2, types-jsonschema to 4.26.0.20261224, types-markdown to 3.11.4.20261223 and types-pyyaml to 6.0.12.20261226. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
+### Fixed
+
+- The tests give each child process 120 seconds before they count it as hung. The former limits of 5
+  to 90 seconds were shorter than a build of the documentation on a busy machine.
+
 ### Repository hygiene
 
 - The section for 0.1.0 lists its changes as categorised points.

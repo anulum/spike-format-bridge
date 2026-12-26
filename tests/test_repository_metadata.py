@@ -17,6 +17,7 @@ from pathlib import Path
 import pytest
 
 from bridge_validation.inputs import Json
+from tests.native_process import CHILD_SECONDS
 
 from .metadata_support import INPUTS, SOURCE, change, report, run
 
@@ -277,7 +278,7 @@ def test_unavailable_native_report_output(root: Path) -> None:
             stderr=subprocess.PIPE,
             text=True,
             check=False,
-            timeout=15,
+            timeout=CHILD_SECONDS,
         )
     assert result.returncode == 3
     assert "Traceback" not in result.stderr

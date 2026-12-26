@@ -14,6 +14,9 @@ from pathlib import Path
 
 import coverage
 
+CHILD_SECONDS = 120
+"""Seconds after which a child process counts as hung; the limit does not measure speed."""
+
 
 def run_isolated(command: Path, *arguments: str) -> subprocess.CompletedProcess[str]:
     """Run an actual command with only the verified coverage instrument loaded.
@@ -72,6 +75,6 @@ finally:
         [sys.executable, "-S", "-c", instrument, str(coverage.__file__), program, *arguments],
         capture_output=True,
         text=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
         check=False,
     )

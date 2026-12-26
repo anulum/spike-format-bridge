@@ -25,6 +25,7 @@ from bridge_validation.preflight import (
 )
 from bridge_validation.report import Refusal
 from bridge_validation.validation_profile import scaffold_checks
+from tests.native_process import CHILD_SECONDS
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 
@@ -46,7 +47,7 @@ def test_real_scoped_preflight_through_cli() -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=20,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 0, result.stdout
     report = json.loads(result.stdout)
@@ -71,7 +72,7 @@ def test_invalid_preflight_selection_is_safe(arguments: list[str]) -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 4
     assert json.loads(result.stdout)["checks"] == []
@@ -225,7 +226,7 @@ def test_full_profile_missing_environment_never_passes(tmp_path: Path) -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=20,
+        timeout=CHILD_SECONDS,
     )
     report = json.loads(result.stdout)
     assert report["gate"] == "preflight"
@@ -249,7 +250,9 @@ def test_actual_maintained_source_payload_and_real_secret_scanner() -> None:
 
 def test_empty_and_excessive_actual_source_cohorts(tmp_path: Path) -> None:
     """Refuse empty source and finite real files exceeding the total scan budget."""
-    subprocess.run(["git", "init", "-q", "-b", "main", str(tmp_path)], check=True, timeout=5)
+    subprocess.run(
+        ["git", "init", "-q", "-b", "main", str(tmp_path)], check=True, timeout=CHILD_SECONDS
+    )
     with pytest.raises(Refusal) as caught:
         source_payload(tmp_path)
     assert caught.value.finding.code == "source.empty"

@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import cast
 
 from bridge_validation.inputs import Json
+from tests.native_process import CHILD_SECONDS
 
 SOURCE = Path(__file__).resolve().parents[1]
 
@@ -38,7 +39,7 @@ def prepare(root: Path) -> Path:
         ["git", "-C", str(SOURCE), "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
         capture_output=True,
         check=True,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     for name in result.stdout.decode("utf-8").split("\0")[:-1]:
         target = root / name
@@ -48,7 +49,7 @@ def prepare(root: Path) -> Path:
         ["git", "init", "--initial-branch=main", str(root)],
         capture_output=True,
         check=True,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     return root
 
@@ -98,7 +99,9 @@ def invoke(
     env["COVERAGE_FILE"] = os.environ.get(
         "COVERAGE_FILE", str(SOURCE / ".tool-cache/coverage/data")
     )
-    return subprocess.run(args, cwd=SOURCE, env=env, capture_output=True, text=True, timeout=15)
+    return subprocess.run(
+        args, cwd=SOURCE, env=env, capture_output=True, text=True, timeout=CHILD_SECONDS
+    )
 
 
 def check(

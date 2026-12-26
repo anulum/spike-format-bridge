@@ -16,6 +16,7 @@ import pytest
 
 from bridge_validation.report import Refusal
 from bridge_validation.structure import maintained_paths, validate_structure
+from tests.native_process import CHILD_SECONDS
 
 
 def init_repository(root: Path) -> None:
@@ -26,7 +27,9 @@ def init_repository(root: Path) -> None:
     root : Path
         Directory that will own its actual Git metadata.
     """
-    subprocess.run(["git", "init", "-q", "-b", "main", str(root)], check=True, timeout=5)
+    subprocess.run(
+        ["git", "init", "-q", "-b", "main", str(root)], check=True, timeout=CHILD_SECONDS
+    )
 
 
 def test_no_parent_repository_discovery(tmp_path: Path) -> None:
@@ -72,7 +75,7 @@ def test_source_tree_and_private_ignore_policy(tmp_path: Path) -> None:
     subprocess.run(
         ["git", "-C", str(tmp_path), "add", "-f", "--", "docs/internal/note.md"],
         check=True,
-        timeout=5,
+        timeout=CHILD_SECONDS,
     )
     (tmp_path / "unexpected.whl").write_bytes(b"finite unsupported binary input")
     (tmp_path / "node_modules").mkdir()

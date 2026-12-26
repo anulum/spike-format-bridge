@@ -26,6 +26,7 @@ from bridge_validation.dependency_lock import parse_direct, parse_lock
 from bridge_validation.dependency_records import read_provenance
 from bridge_validation.report import Refusal
 from bridge_validation.yaml_input import read_yaml
+from tests.native_process import CHILD_SECONDS
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 
@@ -62,7 +63,7 @@ def test_actual_complete_alignment_through_cli() -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=90,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 0, result.stdout
     assert json.loads(result.stdout)["reasons"] == []
@@ -103,7 +104,7 @@ def test_real_clean_environment_observation_and_refusal(tmp_path: Path) -> None:
         capture_output=True,
         text=True,
         check=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
     subprocess.run(
         [
@@ -126,7 +127,7 @@ def test_real_clean_environment_observation_and_refusal(tmp_path: Path) -> None:
         capture_output=True,
         text=True,
         check=True,
-        timeout=60,
+        timeout=CHILD_SECONDS,
     )
     arguments = [
         str(python),
@@ -135,17 +136,23 @@ def test_real_clean_environment_observation_and_refusal(tmp_path: Path) -> None:
         str(tmp_path),
         "--json",
     ]
-    baseline = subprocess.run(arguments, capture_output=True, text=True, check=False, timeout=15)
+    baseline = subprocess.run(
+        arguments, capture_output=True, text=True, check=False, timeout=CHILD_SECONDS
+    )
     assert baseline.returncode == 0, baseline.stdout
     observation = tmp_path / "dependency-provenance.json"
     data = json.loads(observation.read_text())
     data["lock_sha256"] = "0" * 64
     observation.write_text(json.dumps(data))
-    mismatched = subprocess.run(arguments, capture_output=True, text=True, check=False, timeout=15)
+    mismatched = subprocess.run(
+        arguments, capture_output=True, text=True, check=False, timeout=CHILD_SECONDS
+    )
     assert mismatched.returncode == 2
     assert json.loads(mismatched.stdout)["reasons"][0]["code"] == "dependency.observation"
     observation.write_text("{}")
-    malformed = subprocess.run(arguments, capture_output=True, text=True, check=False, timeout=15)
+    malformed = subprocess.run(
+        arguments, capture_output=True, text=True, check=False, timeout=CHILD_SECONDS
+    )
     assert malformed.returncode == 2
     assert json.loads(malformed.stdout)["reasons"][0]["code"] == "dependency.records"
 

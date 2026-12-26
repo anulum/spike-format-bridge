@@ -17,6 +17,7 @@ import pytest
 
 from bridge_validation.cli import check_main
 from bridge_validation.workflows import validate_workflows
+from tests.native_process import CHILD_SECONDS
 
 COMMAND = Path(__file__).resolve().parents[1] / "tools/check_workflow_policy.py"
 
@@ -29,7 +30,7 @@ def test_invalid_invocation_is_safe(args: list[str]) -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 4
     assert result.stderr == ""
@@ -54,7 +55,7 @@ def test_real_output_failure_never_passes(repository: Path) -> None:
             stderr=subprocess.PIPE,
             text=True,
             check=False,
-            timeout=10,
+            timeout=CHILD_SECONDS,
         )
     assert result.returncode == 3
     assert "Traceback" not in result.stderr

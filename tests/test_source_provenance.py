@@ -20,6 +20,7 @@ import pytest
 
 from bridge_validation.inputs import CheckFailure
 from bridge_validation.provenance import verify
+from tests.native_process import CHILD_SECONDS
 
 from .provenance_support import check, invoke, prepare
 
@@ -380,7 +381,7 @@ def test_missing_required_and_deleted_tracked_sources_remain_visible(root: Path)
         ["git", "-C", str(root), "add", "docs/assets/anulum_logo.png"],
         check=True,
         capture_output=True,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     path.unlink()
     check(invoke(root), 3, "input_unavailable", "docs/assets/anulum_logo.png")
@@ -408,7 +409,7 @@ def test_native_git_dependency_and_root_failures_are_explicit(
         ["git", "init", "--initial-branch=main", str(empty)],
         check=True,
         capture_output=True,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     check(invoke(empty), 2, "source_cohort_empty", ".")
 

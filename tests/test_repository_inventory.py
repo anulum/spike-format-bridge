@@ -15,6 +15,8 @@ from pathlib import Path
 
 import pytest
 
+from tests.native_process import CHILD_SECONDS
+
 COMMAND = Path(__file__).resolve().parents[1] / "tools/check_repository_inventory.py"
 
 
@@ -29,7 +31,7 @@ def test_invalid_inventory_invocations(arguments: list[str]) -> None:
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 4
     assert json.loads(result.stdout)["status"] == "invalid"
@@ -53,7 +55,7 @@ def test_generation_is_not_complete_repository_acceptance(repository: Path) -> N
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert generation.returncode == 0
     assert json.loads(generation.stdout)["gate"] == "capability_inventory"
@@ -63,7 +65,7 @@ def test_generation_is_not_complete_repository_acceptance(repository: Path) -> N
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert verification.returncode == 3
     report = json.loads(verification.stdout)

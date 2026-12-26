@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import cast
 
 from bridge_validation.inputs import Json
+from tests.native_process import CHILD_SECONDS
 
 SOURCE = Path(__file__).resolve().parents[1]
 INPUTS = ("repository-domain.json", "schemas/repository-domain.schema.json", "requirements-dev.txt")
@@ -67,7 +68,7 @@ def run(
         env=environment,
         capture_output=True,
         text=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
 
 

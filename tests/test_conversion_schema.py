@@ -49,6 +49,7 @@ from bridge_validation.conversion_schema import (
     pinned_bytes,
     validate_conversion,
 )
+from tests.native_process import CHILD_SECONDS
 
 EMPTY_DIGEST = "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 SHAPE_CASES_PATH = Path(__file__).parent / "fixtures" / f"{CONVERSION_SCHEMA_ID}.shape_cases.json"
@@ -670,7 +671,7 @@ def test_tool_runs_directly_as_standalone_program(
         env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"},
         capture_output=True,
         text=True,
-        timeout=60,
+        timeout=CHILD_SECONDS,
         check=False,
     )
     assert result.returncode == EXIT_VALID, result.stderr

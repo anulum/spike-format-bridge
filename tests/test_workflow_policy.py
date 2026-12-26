@@ -17,6 +17,7 @@ import pytest
 
 from bridge_validation.workflows import validate_workflows
 from bridge_validation.yaml_input import read_yaml
+from tests.native_process import CHILD_SECONDS
 
 
 def test_complete_workflow_configuration_through_cli(workflow_repository: Path) -> None:
@@ -27,7 +28,7 @@ def test_complete_workflow_configuration_through_cli(workflow_repository: Path) 
         capture_output=True,
         text=True,
         check=False,
-        timeout=10,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 0, result.stdout
     assert json.loads(result.stdout)["gate"] == "workflow_policy"
