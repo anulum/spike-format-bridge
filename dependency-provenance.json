@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-26T11:09:37.904750+00:00",
+  "observed_utc": "2026-12-27T04:26:46.225074+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "2ff9ed1ed412af8eb3ffbd298f31187cd7fb4cd3d0bab5593f2cf1ff1406c0f9",
+  "lock_sha256": "074d1bb4fe88f3ebda18362403a35ff390affcd225224e933cf93020fd7f0255",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -654,77 +654,77 @@
     },
     {
       "name": "coverage",
-      "version": "7.18.0",
-      "metadata_sha256": "ee7dccda8ab02eabee8d67716de3043a8845083d12c5cd89d7d83315a2c4d23e",
-      "record_sha256": "a4add04f46311b23934864e3020b9288871588538c08cec3c3170872e5beaceb",
+      "version": "7.18.1",
+      "metadata_sha256": "bd6c50e7099a64c0dae6544d623f9614e7cdb3a192bff649bdf7f25542c550f6",
+      "record_sha256": "633d5d620ae8edb0eff5d8fa288747f110630e2e5669a28a86efd81aad4bdbe2",
       "declared_license_expression": null,
       "declared_license": "Apache-2.0",
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "coverage-7.18.0.dist-info/licenses/LICENSE.txt",
+          "path": "coverage-7.18.1.dist-info/licenses/LICENSE.txt",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         },
         {
-          "path": "coverage-7.18.0.dist-info/licenses/NOTICE.txt",
+          "path": "coverage-7.18.1.dist-info/licenses/NOTICE.txt",
           "sha256": "80e177ab397d5f332954693a52abc1b34b06c5792dd57297608b6d68a2f6af11"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/coverage/7.18.0/json",
+      "metadata_source": "https://pypi.org/pypi/coverage/7.18.1/json",
       "allowed_artifacts": [
         {
-          "filename": "coverage-7.18.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/f2/79/3031e691cf6ff86afbcd35d5973b4d548c69f46355dea6a482e042556eab/coverage-7.18.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "14574d625824113d0447912fe0b67ac98f89c2fbd53e4216d00f832b76b05bd6",
+          "filename": "coverage-7.18.1-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/3d/0a/06c0f07a4d1b01ed22871ab9f4ef8acf3b7c8a2ad6227f53fec81b47a294/coverage-7.18.1-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "10c60b92f842e30261052c2d44e33d36f894cd392cf36dfb25f6dbaf1ff26392",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/38/06/14603f50a8424cbb276163059b1de82159e50843f487ce322fc65b2ceed9/coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "d1a1a25e4b1090df14e09d75f6d9d72540533861ddc1c42e496aa00a92a49155",
+          "filename": "coverage-7.18.1-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/5e/c3/7e3d7d7fed276cf523ea096e863db8cda7b7ad11d041621cb7258ea69e6d/coverage-7.18.1-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "a7932ac79214a137152d1512cf39c428d84be0c9310bbef7a1f9e52a4a05d049",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/42/ad/e6ec4102a4cf0848facdffed400b11e5e283008860d76116da16ee304eae/coverage-7.18.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "c81ae6c62807cca4aa5df15912f77c2c35584ed5f2b0273953f99789a98d6247",
+          "filename": "coverage-7.18.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/2b/9e/3a9ca115461fdad123d1a0673eb79b2dd50dcd6503938fe71bcd9e483184/coverage-7.18.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "bc797797d9b49b89fe0bfa9dc6bf4b4cfdcb4744c65745d8dfdd3a22c139c367",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/78/16/07c10091a730c23358d837452f64766c7927dce346efe6460fbc3c219235/coverage-7.18.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "425f0b8fa746ecaf110ed3f831295feaf67d6ee539b9887d17c07504d0d464e8",
+          "filename": "coverage-7.18.1-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/c9/e6/f12b59d8abef97a75b9c142a2f0ec1d76965e84a98ff74cb9eff6f1e2315/coverage-7.18.1-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "163e0836e1f2539060f78aea4053597990cefb2a86ce98eb800704de3f7be80a",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/2e/29/8a28f26a5ecb370be81bac3a1c8a60f5efc515523a1a0a89af1e95249253/coverage-7.18.0-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "cb93ebd8505845ff3dccfc8f4224e92494bd66e4cb6630c49c29a0c4753d1a65",
+          "filename": "coverage-7.18.1-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/00/fb/e01d03a5f7788e66baa85cc1bd04d80968cf635f6caa57bed42153007718/coverage-7.18.1-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "9a02e792f88dfc5146f7ca7c11ef1176a9c1da3f44d2d9f98aa98ea07f4998ef",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/4e/1e/7442997c30816465b4062bcb537b28841952fedb0c745079d0dc6f00bba1/coverage-7.18.0-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "5e1b10461c0e9029b3c4d53abfc0794deda32500607f2238d798a0255be14444",
+          "filename": "coverage-7.18.1-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/57/fa2df48d9000f3cad419adba3472f6c80d447ac5037479ffb8738b739cdc/coverage-7.18.1-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "d2d431b12fbada4033ab3140c420a9716299a0efab05d640bdbef02a3a06c366",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/ec/2c/e5dfc31828ab46814a537bf22a9735adbeb1f789ce33e6c483d2be983465/coverage-7.18.0-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
-          "sha256": "2f35c2418de025bad5c2a1fdc9481198115bd10582e82f9ce2115e99291fb5a2",
+          "filename": "coverage-7.18.1-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/df/e4/489e41a2657279af0480cdfc9ffac4da9ea4c3e433b47322e2e7f4e04091/coverage-7.18.1-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "9b620b66051db6eb6a7e54259280102b192ab638445372f1e00c9e090ce2c0cc",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/17/f6/f3064179ce394e3013e95d0c04b9c479893b0ae59cba2a3da35e82618065/coverage-7.18.0-py3-none-any.whl",
-          "sha256": "b4f867fe47373534b6caed43cbe3882a0f14766aa272e448a1cfc78595538185",
+          "filename": "coverage-7.18.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e4/2d/27ee839feb643c61e1c836a1f259e7e8189368a27dfdd10729c4c1d8296e/coverage-7.18.1-py3-none-any.whl",
+          "sha256": "486a562b751ef2c6126841d18bfdea0b74ad499ddebf2ed9b0ed229102f85610",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "coverage-7.18.0.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/50/6e/25ddd31de302ac7d4a19d10e1750ac13bbf0ca2a040298b9bb26ca0b2fba/coverage-7.18.0.tar.gz",
-          "sha256": "dd7258fab7dbc3bedcc94d6e9d4431408e390f080687b3463dbee3147715867f",
+          "filename": "coverage-7.18.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/06/78/3912927ad93c35b2ac2f990c9becbc4957b5ad00bd7d81c2b19672af7757/coverage-7.18.1.tar.gz",
+          "sha256": "27d352937b4b1de611490c8f40576798ca006c8838a7e322d6dd3c03519f6139",
           "kind": "sdist"
         }
       ],

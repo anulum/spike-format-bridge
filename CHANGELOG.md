@@ -49,6 +49,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - Downloads of the native tools and of the CodeQL bundle are repeated when a server does not
   answer or is unavailable for a moment.
 - The licence badge of the README leads to the SPDX page of the licence.
+- The dependency chain is up to date: the development lock moves coverage to 7.18.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Fixed
 
