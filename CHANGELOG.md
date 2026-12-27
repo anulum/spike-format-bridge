@@ -45,12 +45,15 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - The source check accepts a notice whose end year is any year from 2026 to the
   current one, in UTC.
 - The dependency chain is up to date: the development lock moves chardet to 7.8.0, jsonpointer to 3.13, markdown to 3.11.5, python-discovery to 1.9.16, rpds-py to 2026.12.2, types-jsonschema to 4.26.0.20261224, types-markdown to 3.11.4.20261223 and types-pyyaml to 6.0.12.20261226. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- A check whose tool is stopped at its time limit closes the pipes of that tool.
+- Downloads of the native tools and of the CodeQL bundle are repeated when a server does not
+  answer or is unavailable for a moment.
+- The licence badge of the README leads to the SPDX page of the licence.
 
 ### Fixed
 
 - The tests give each child process 120 seconds before they count it as hung. The former limits of 5
   to 90 seconds were shorter than a build of the documentation on a busy machine.
-- A check whose tool is stopped at its time limit closes the pipes of that tool.
 
 ### Repository hygiene
 
