@@ -13,8 +13,12 @@ from collections.abc import Sequence
 from contextlib import suppress
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Final
 
 from bridge_validation.report import Finding, Refusal
+
+READ_AHEAD: Final = 65_536
+"""Bytes that each pipe reader holds before it pauses the child; the default of asyncio."""
 
 
 @dataclass(frozen=True)
@@ -51,13 +55,16 @@ async def _execute(
     observation: _Observation,
 ) -> ToolResult:
     """Await actual child completion and perform unconditional owned-child cleanup."""
-    child = await asyncio.create_subprocess_exec(
+    loop = asyncio.get_running_loop()
+    transport, protocol = await loop.subprocess_exec(
+        lambda: asyncio.subprocess.SubprocessStreamProtocol(limit=READ_AHEAD, loop=loop),
         *arguments,
         cwd=root,
         stdin=asyncio.subprocess.PIPE if payload is not None else asyncio.subprocess.DEVNULL,
         stdout=asyncio.subprocess.PIPE,
         stderr=asyncio.subprocess.PIPE,
     )
+    child = asyncio.subprocess.Process(transport, protocol, loop)
     try:
         stdout, stderr = await asyncio.wait_for(child.communicate(payload), timeout=timeout)
     finally:
@@ -67,6 +74,8 @@ async def _execute(
             child.kill()
         returncode = await child.wait()
         observation.returncode = returncode
+        # At the deadline a pipe may not be read to its end, so it does not close by itself.
+        transport.close()
     return ToolResult(returncode, stdout, stderr)
 
 

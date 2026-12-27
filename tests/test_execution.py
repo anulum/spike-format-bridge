@@ -9,7 +9,10 @@
 """Exercise actual child completion, input, output and configuration boundaries."""
 
 import asyncio
+import gc
+import os
 import sys
+import time
 from pathlib import Path
 
 import pytest
@@ -91,3 +94,33 @@ def test_existing_event_loop_requires_separate_context(tmp_path: Path) -> None:
         assert caught.value.finding.code == "tool.context"
 
     asyncio.run(invoke())
+
+
+def test_a_child_stopped_at_its_deadline_leaves_no_pipe_open(tmp_path: Path) -> None:
+    """Close both pipes of a child that still writes when its time ends.
+
+    A pipe that nobody reads to its end would stay open until the garbage collector finds it.
+    The child writes only in the last tenth of a second, because the runner holds all it writes.
+    """
+    started = tmp_path / "started"
+    program = (
+        "import pathlib, sys, time\n"
+        "pathlib.Path(sys.argv[1]).touch()\n"
+        "time.sleep(max(0, float(sys.argv[2]) - 0.1 - time.monotonic()))\n"
+        "while True:\n"
+        "    sys.stdout.write('x' * 65_536)\n"
+        "    sys.stderr.write('x' * 65_536)\n"
+    )
+    command = [sys.executable, "-I", "-c", program, str(started)]
+    before = os.listdir("/proc/self/fd")
+    gc.disable()
+    try:
+        for _ in range(3):
+            with pytest.raises(Refusal) as caught:
+                run_tool([*command, str(time.monotonic() + 2)], root=tmp_path, timeout=2)
+            assert caught.value.finding.code == "tool.unavailable"
+        after = os.listdir("/proc/self/fd")
+    finally:
+        gc.enable()
+    assert started.exists()
+    assert after == before

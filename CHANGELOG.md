@@ -50,6 +50,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 - The tests give each child process 120 seconds before they count it as hung. The former limits of 5
   to 90 seconds were shorter than a build of the documentation on a busy machine.
+- A check whose tool is stopped at its time limit closes the pipes of that tool.
 
 ### Repository hygiene
 
