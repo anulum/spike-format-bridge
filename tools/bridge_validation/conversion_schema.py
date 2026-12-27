@@ -36,7 +36,7 @@ import sys
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Final, NoReturn, TextIO, cast
+from typing import Any, Final, NoReturn, TextIO, cast
 
 from jsonschema import Draft202012Validator, ValidationError
 from referencing import Registry
@@ -361,6 +361,28 @@ def _schema_issue(error: ValidationError) -> SchemaIssue:
     return SchemaIssue(pointer, keyword, f"does not meet {keyword} at schema {location or '/'}")
 
 
+def _exact_pattern(node: dict[str, Any]) -> dict[str, Any]:
+    r"""Let the pattern of one decoded schema object end where the text ends.
+
+    The schemas take their patterns from ECMA-262, where a last ``$`` is the end of the
+    text. In Python it also matches before a final line feed; ``\Z`` does not.
+
+    Parameters
+    ----------
+    node : dict[str, Any]
+        One decoded object of a pinned schema.
+
+    Returns
+    -------
+    dict[str, Any]
+        The same object, its own pattern ending with the text.
+    """
+    pattern = node.get("pattern")
+    if isinstance(pattern, str) and pattern.endswith("$"):
+        node["pattern"] = pattern[:-1] + r"\Z"
+    return node
+
+
 def _validator(root: Path) -> Draft202012Validator:
     """Construct the offline Draft 2020-12 validator from the two pinned schemas.
 
@@ -375,9 +397,13 @@ def _validator(root: Path) -> Draft202012Validator:
         Offline validator bound solely to the conversion and vendored manifest pins.
     """
     conversion = json.loads(
-        pinned_bytes(root / CONVERSION_SCHEMA_RELATIVE, CONVERSION_SCHEMA_SHA256)
+        pinned_bytes(root / CONVERSION_SCHEMA_RELATIVE, CONVERSION_SCHEMA_SHA256),
+        object_hook=_exact_pattern,
     )
-    manifest = json.loads(pinned_bytes(root / MANIFEST_SCHEMA_RELATIVE, MANIFEST_SCHEMA_SHA256))
+    manifest = json.loads(
+        pinned_bytes(root / MANIFEST_SCHEMA_RELATIVE, MANIFEST_SCHEMA_SHA256),
+        object_hook=_exact_pattern,
+    )
     registry: Registry[Schema] = Registry().with_resources(
         [
             (CONVERSION_SCHEMA_URI, DRAFT202012.create_resource(conversion)),

@@ -68,6 +68,29 @@ def test_actual_record_refusals(tmp_path: Path, fault: str) -> None:
     assert "CONFIDENTIAL_PAYLOAD" not in caught.value.finding.message
 
 
+@pytest.mark.parametrize("field", ["lock_sha256", "record_sha256", "commit", "git_blob_sha"])
+def test_a_digest_that_ends_with_a_line_feed_is_refused(tmp_path: Path, field: str) -> None:
+    """Read an actual record with a licence source, and refuse a line feed after a digest."""
+    source = json.loads((REPOSITORY / "dependency-provenance.json").read_text())
+    row = source["packages"][0]
+    row["license_source"] = {
+        "url": "https://example.org/LICENSE",
+        "commit": "0" * 40,
+        "git_blob_sha": "0" * 40,
+        "sha256": "0" * 64,
+        "detected_spdx": "MIT",
+    }
+    declaration = tmp_path / "dependency-provenance.json"
+    declaration.write_text(json.dumps(source))
+    read_provenance(tmp_path)
+    holder = next(node for node in (source, row, row["license_source"]) if field in node)
+    holder[field] += "\n"
+    declaration.write_text(json.dumps(source))
+    with pytest.raises(Refusal) as caught:
+        read_provenance(tmp_path)
+    assert caught.value.finding.code == "dependency.records"
+
+
 def test_real_missing_provenance_libraries() -> None:
     """Invoke the public reader in an actual interpreter without site packages."""
     program = """

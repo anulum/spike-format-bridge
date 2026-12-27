@@ -61,7 +61,7 @@ class PackageRecord(TypedDict):
     license_source: NotRequired[LicenseSource]
 
 
-SHA = {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+SHA = {"type": "string", "pattern": r"^[0-9a-f]{64}\Z"}
 TEXT = {"type": "string", "minLength": 1}
 NULLABLE_TEXT = {"type": ["string", "null"]}
 PACKAGE_PROPERTIES: dict[str, object] = {
@@ -112,8 +112,8 @@ PACKAGE_PROPERTIES: dict[str, object] = {
         "required": ["url", "commit", "git_blob_sha", "sha256", "detected_spdx"],
         "properties": {
             "url": TEXT,
-            "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
-            "git_blob_sha": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+            "commit": {"type": "string", "pattern": r"^[0-9a-f]{40}\Z"},
+            "git_blob_sha": {"type": "string", "pattern": r"^[0-9a-f]{40}\Z"},
             "sha256": SHA,
             "detected_spdx": TEXT,
         },

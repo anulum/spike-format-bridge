@@ -229,6 +229,47 @@ def test_each_shape_case_yields_exact_expected_issues(case: dict[str, Any]) -> N
     assert (issues == ()) is (case["expected_schema"] == "accept")
 
 
+@pytest.mark.parametrize(
+    "pointer",
+    [
+        "/source_ref/digest",
+        "/source_ref/byte_length",
+        "/timebase/ticks_per_second",
+        "/claims/0/scope/subject_digest",
+    ],
+)
+def test_a_text_that_ends_with_a_line_feed_is_refused(pointer: str) -> None:
+    """A line feed after the end that a pattern states is refused in both pinned schemas."""
+    document = _base_conversion()
+    *path, last = pointer[1:].split("/")
+    node: Any = document
+    for token in path:
+        node = node[int(token) if isinstance(node, list) else token]
+    node[last] += "\n"
+    issues = validate_conversion(_encode(document))
+    assert [(issue.pointer, issue.keyword) for issue in issues] == [(pointer, "pattern")]
+
+
+def test_every_pinned_pattern_states_one_end_as_its_last_character() -> None:
+    """The validator reads a last ``$`` as the end of the text; no pattern has one elsewhere."""
+    patterns: list[str] = []
+    pending: list[object] = [
+        json.loads(pinned_bytes(CONVERSION_SCHEMA_PATH, CONVERSION_SCHEMA_SHA256)),
+        json.loads(pinned_bytes(MANIFEST_SCHEMA_PATH, MANIFEST_SCHEMA_SHA256)),
+    ]
+    while pending:
+        node = pending.pop()
+        if isinstance(node, dict):
+            if isinstance(node.get("pattern"), str):
+                patterns.append(node["pattern"])
+            assert "patternProperties" not in node
+            pending.extend(node.values())
+        elif isinstance(node, list):
+            pending.extend(node)
+    assert patterns
+    assert all(pattern.find("$") == len(pattern) - 1 for pattern in patterns)
+
+
 def test_valid_loss_quantified_infeasible_and_measured_variants_accept() -> None:
     """All valid structural branches of the conversion and pinned manifest schemas pass."""
     quantified = _base_conversion()

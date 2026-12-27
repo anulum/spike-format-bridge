@@ -52,6 +52,9 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ### Fixed
 
+- The check of a conversion report refuses a number or a digest that ends with a line feed, and so
+  does the check of the dependency receipt for its digests. The schemas allow none, but both checks
+  read the end of a pattern as the end of the last line.
 - The tests give each child process 120 seconds before they count it as hung. The former limits of 5
   to 90 seconds were shorter than a build of the documentation on a busy machine.
 
