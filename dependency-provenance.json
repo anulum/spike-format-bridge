@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-27T04:26:46.225074+00:00",
+  "observed_utc": "2026-12-28T15:13:40.111736+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "074d1bb4fe88f3ebda18362403a35ff390affcd225224e933cf93020fd7f0255",
+  "lock_sha256": "d28f79939a66a1a0d46a4ac9a91cca13bd0f39b631df10f30567b7eccd088d61",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -4311,9 +4311,9 @@
     },
     {
       "name": "webcolors",
-      "version": "25.10.0",
-      "metadata_sha256": "53b0da874b2e90dd8f1ccaa9c75c41e8db9107eb2568fc7a4e605b71c955d099",
-      "record_sha256": "705fde2617424e75ba088962d7b1adb89c5860fb58745bd1f163a1102e561ad9",
+      "version": "26.12.1",
+      "metadata_sha256": "5516cd67c57d5f266d5e34449dc601c7c3ef6eb0f88957a058880e0a6ed0368b",
+      "record_sha256": "23f3ef21c33bd9d452c242698b0f3e0b4353d5827a77a77d88291e2c198abdeb",
       "declared_license_expression": null,
       "declared_license": "BSD-3-Clause",
       "license_classifiers": [
@@ -4321,23 +4321,23 @@
       ],
       "license_evidence": [
         {
-          "path": "webcolors-25.10.0.dist-info/licenses/LICENSE",
+          "path": "webcolors-26.12.1.dist-info/licenses/LICENSE",
           "sha256": "224bb9063d1204f687477a680fab945debff8cf717c629510c1d7083d9a7969a"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/webcolors/25.10.0/json",
+      "metadata_source": "https://pypi.org/pypi/webcolors/26.12.1/json",
       "allowed_artifacts": [
         {
-          "filename": "webcolors-25.10.0-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/e2/cc/e097523dd85c9cf5d354f78310927f1656c422bd7b2613b2db3e3f9a0f2c/webcolors-25.10.0-py3-none-any.whl",
-          "sha256": "032c727334856fc0b968f63daa252a1ac93d33db2f5267756623c210e57a4f1d",
+          "filename": "webcolors-26.12.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/f7/23/5f3e4e80575f156b7a286e4309e9de0d2a70421e994d62a647856336368b/webcolors-26.12.1-py3-none-any.whl",
+          "sha256": "ebe6cfbd9bf586f2f5c5a8e6708655955292c71f55adbaaa22a200522fa0eab4",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "webcolors-25.10.0.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/1d/7a/eb316761ec35664ea5174709a68bbd3389de60d4a1ebab8808bfc264ed67/webcolors-25.10.0.tar.gz",
-          "sha256": "62abae86504f66d0f6364c2a8520de4a0c47b80c03fc3a5f1815fedbef7c19bf",
+          "filename": "webcolors-26.12.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/14/00/7ab2e8ce4be93808f9ab630de742f6375885f28c9f344f4548d455e509f2/webcolors-26.12.1.tar.gz",
+          "sha256": "e4a3403af39480235f5ff5f8419f45c1d6979ceb928b54fbf49d08796df868d3",
           "kind": "sdist"
         }
       ],
