@@ -13,6 +13,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    # Both packages are pinned to a commit of their own repository. Dependabot cannot resolve
+    # them, and the whole update failed; the maintainer moves these two pins by hand.
+    ignore:
+      - dependency-name: evidence-manifest-toolkit
+      - dependency-name: spike-log
   - package-ecosystem: github-actions
     directory: /
     schedule:

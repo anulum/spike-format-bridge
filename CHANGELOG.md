@@ -53,6 +53,9 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ### Fixed
 
+- The weekly update of the Python packages no longer fails. Dependabot cannot resolve
+  `evidence-manifest-toolkit` and `spike-log`, which are pinned to a commit, and now leaves both to
+  the maintainer.
 - The check of a conversion report refuses a number or a digest that ends with a line feed, and so
   does the check of the dependency receipt for its digests. The schemas allow none, but both checks
   read the end of a pattern as the end of the last line.
