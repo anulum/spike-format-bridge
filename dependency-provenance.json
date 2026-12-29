@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-29T05:56:48.569962+00:00",
+  "observed_utc": "2026-12-29T09:56:03.559079+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "619940a07d27bdd58ff70e8b293462f1e903f54b4078467972b699b73004b747",
+  "lock_sha256": "b6f4f13e74ae1f09bf2af4f8c0935bc597dd30b5563dbd8dfb93363e349819a5",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -3977,31 +3977,31 @@
     },
     {
       "name": "types-markdown",
-      "version": "3.11.4.20261223",
-      "metadata_sha256": "3de95393a34dc4f29f102af877f590dd86392a2434cf3b803a5b82181be7ce73",
-      "record_sha256": "18ce12158d1393980ccfb1d1a2add487752397215b273f4ed2450bb85846808b",
+      "version": "3.11.5.20261229",
+      "metadata_sha256": "20358e445f052b34e0b8f475060aef24b8139cdd54b3fc16a4f15c37fb4c7a1c",
+      "record_sha256": "25d76209b047068489e093d3cd9a04aa1444e97a2bda5d24712b2a8531580e7b",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_markdown-3.11.4.20261223.dist-info/licenses/LICENSE",
+          "path": "types_markdown-3.11.5.20261229.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-markdown/3.11.4.20261223/json",
+      "metadata_source": "https://pypi.org/pypi/types-markdown/3.11.5.20261229/json",
       "allowed_artifacts": [
         {
-          "filename": "types_markdown-3.11.4.20261223-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/73/57/2441c583863016f3d818607396b52d57bbbaa58c055875ccbb25e400d9c3/types_markdown-3.11.4.20261223-py3-none-any.whl",
-          "sha256": "40a0091fbe21e5c8b5348bafa840943dbbaa3d2277efd8b188f035b8f5134d43",
+          "filename": "types_markdown-3.11.5.20261229-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/29/38/627552f510323fc5034210ccbde18259af53898282f2852f69b85b521509/types_markdown-3.11.5.20261229-py3-none-any.whl",
+          "sha256": "acf4a3fea137aa8d0b13a9dd4cc571508facf8386137795aee2f006bcaa0927c",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_markdown-3.11.4.20261223.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/cf/ea/2f3f80fc086d818aba963518cb9e349ed595b3c4751e9f787ed9567aece3/types_markdown-3.11.4.20261223.tar.gz",
-          "sha256": "5c1e604a97baf903d0fb0978eb5c4a4c87a14fc933c422d7dbd2b72795a8653a",
+          "filename": "types_markdown-3.11.5.20261229.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/0f/46/e932f610be61456defa6cb0414ecad31690ac55f7cedcea3f74088ac0452/types_markdown-3.11.5.20261229.tar.gz",
+          "sha256": "5ae0a2f507435218011cff61d6ca18145ecd635bee8890eef6c2c1ed52dbdfc9",
           "kind": "sdist"
         }
       ],
@@ -4011,31 +4011,31 @@
     },
     {
       "name": "types-pyyaml",
-      "version": "6.0.12.20261226",
-      "metadata_sha256": "229263d1324976e2b066603d4bfafda730c5f90dfdc35db78976e2e001506df3",
-      "record_sha256": "df1d2ad912b41e168452202e22e5aa6ddbafbe745660afed216e16482aff9c78",
+      "version": "6.0.12.20261229",
+      "metadata_sha256": "502305c26cd8ed5ed49e999bb21547e17a13bf7b11ed4f3fefdbc8f209a665b9",
+      "record_sha256": "0c050846d5a732852808ceb47c8b18b14ad28b049de05dbd81248d7838edde28",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_pyyaml-6.0.12.20261226.dist-info/licenses/LICENSE",
+          "path": "types_pyyaml-6.0.12.20261229.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261226/json",
+      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261229/json",
       "allowed_artifacts": [
         {
-          "filename": "types_pyyaml-6.0.12.20261226-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/e2/8c/26e67abaa05f50c0c69504cbc78450a9d0ac9421959c62bd2c2fcf206f5f/types_pyyaml-6.0.12.20261226-py3-none-any.whl",
-          "sha256": "2d7464f60c2ebd63502e8498f3d5dd04c5eb36b22bf2610855ca9a73ed5809c3",
+          "filename": "types_pyyaml-6.0.12.20261229-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/6a/cd/a01a1b9e5fa0224127155b005f926c0742e4eb46b240fa1a38f0f831800c/types_pyyaml-6.0.12.20261229-py3-none-any.whl",
+          "sha256": "2e12e227d5c8715aaa9347c150ea0605b04fbb86d136167cdd54341acc690a6f",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_pyyaml-6.0.12.20261226.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/ce/c7/6e1cda39a53d77b01199ff9d452847e16fe97783fa7ed6ab123803e482ff/types_pyyaml-6.0.12.20261226.tar.gz",
-          "sha256": "bc72ae110960900c6538e9c1e734d8a79f322479984ed85a1dbd4e0198da20b1",
+          "filename": "types_pyyaml-6.0.12.20261229.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/8d/fa/8fc5e1e62199766c0f8adb36989f709061564b1b882ba3fe7153d46ac3ec/types_pyyaml-6.0.12.20261229.tar.gz",
+          "sha256": "2b66296b12c4d482ef45177a6a3011bc6e2fb75b44cca14e772ceb39a669ffb4",
           "kind": "sdist"
         }
       ],
