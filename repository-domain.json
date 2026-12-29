@@ -14,7 +14,7 @@
     "design_baseline": "3.13",
     "actual_version": "3.13.18",
     "supported_range": ">=3.13.18,<3.14",
-    "development_lock_sha256": "d28f79939a66a1a0d46a4ac9a91cca13bd0f39b631df10f30567b7eccd088d61"
+    "development_lock_sha256": "619940a07d27bdd58ff70e8b293462f1e903f54b4078467972b699b73004b747"
   },
   "domain_runtime_dependencies": [
     "evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
