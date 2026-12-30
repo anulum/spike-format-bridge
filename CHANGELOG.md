@@ -56,6 +56,7 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - The dependency chain is up to date: the development lock moves webcolors to 26.12.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves pymdown-extensions to 14.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves types-markdown to 3.11.5.20261229 and types-pyyaml to 6.0.12.20261229. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- `REUSE.toml` says why a path has another licence than the repository, and cites the recorded decision of the rights holder for the marks, the emblem and the logos.
 
 ### Fixed
 

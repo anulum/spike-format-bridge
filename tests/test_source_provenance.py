@@ -8,11 +8,13 @@
 
 """Exercise source notices, original-byte identities and native Git cohort boundaries."""
 
+import itertools
 import json
 import os
 import re
 import shutil
 import subprocess
+import tomllib
 from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -22,7 +24,7 @@ from bridge_validation.inputs import CheckFailure
 from bridge_validation.provenance import verify
 from tests.native_process import CHILD_SECONDS
 
-from .provenance_support import check, invoke, prepare
+from .provenance_support import SOURCE, check, invoke, prepare
 
 LAST_OF_2026 = datetime(2026, 12, 31, 23, 59, 59, tzinfo=UTC)
 FIRST_OF_2027 = datetime(2027, 1, 1, tzinfo=UTC)
@@ -586,3 +588,41 @@ def test_the_clock_is_read_when_no_time_is_given(root: Path) -> None:
     assert invoke(root).returncode == 0
     _write_end_year(root / "README.md", year + 1, year + 1)
     assert invoke(root).returncode == 2
+
+
+def uncited_licences(text: str) -> list[str]:
+    """Return the first path of each entry whose other licence lacks its reason or its decision.
+
+    Parameters
+    ----------
+    text : str
+        Content of ``REUSE.toml``.
+
+    Returns
+    -------
+    list[str]
+        Paths of the entries that a reader cannot trace to a reason.
+    """
+    found = []
+    pieces = text.split("[[annotations]]\n")
+    for before, entry in itertools.pairwise(pieces):
+        table = tomllib.loads(entry)
+        if table["SPDX-License-Identifier"] == "AGPL-3.0-or-later":
+            continue
+        reason = before.rpartition("\n\n")[2]
+        own = "Miroslav Šotek" in table["SPDX-FileCopyrightText"]
+        cited = re.search(r"^# Decision record: sha256:[0-9a-f]{64}$", reason, re.M)
+        if not reason.startswith("# ") or (own and not cited):
+            found.append(table["path"][0])
+    return found
+
+
+def test_every_other_licence_gives_its_reason_and_the_decision_of_the_owner() -> None:
+    """An entry of the owner cites a recorded decision, one of somebody else only says why."""
+    text = (SOURCE / "REUSE.toml").read_text(encoding="utf-8")
+    assert uncited_licences(text) == []
+    without = re.sub(r"^# Decision record: .*\n", "", text, flags=re.M)
+    owned = uncited_licences(without)
+    assert "docs/assets/brand/**" in owned
+    bare = uncited_licences(re.sub(r"^#.*\n", "", text, flags=re.M))
+    assert bare == owned
