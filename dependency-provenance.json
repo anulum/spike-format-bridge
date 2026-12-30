@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-29T09:56:03.559079+00:00",
+  "observed_utc": "2026-12-30T10:42:19.464250+00:00",
   "scope": "development tooling only; runtime package dependencies are pinned separately in requirements-runtime.txt",
   "python_version": "3.13.18",
-  "lock_sha256": "b6f4f13e74ae1f09bf2af4f8c0935bc597dd30b5563dbd8dfb93363e349819a5",
+  "lock_sha256": "2944b2b8ffffacb124fc586c426d94756d360387796aa6d44f726366b1c2c296",
   "artifact_semantics": "Exact primary PyPI source/compatible-platform artifact hashes admitted by the own full lock; observed own installed metadata and RECORD are distinct installation identities, not a claim that a built cache wheel is a publisher artifact.",
   "artifact_platform": "linux-x86_64",
   "packages": [
@@ -3089,26 +3089,26 @@
     },
     {
       "name": "python-debian",
-      "version": "1.1.1",
-      "metadata_sha256": "8a3a10b888a7b64b0afe3997d56ac9d018d1c210e938d973db4152700ed32fab",
-      "record_sha256": "9ced75fec66260595ea80d5325a8e9edaeb1dc22cc1561a517698dbf1d815c9f",
+      "version": "1.2.0",
+      "metadata_sha256": "208a743d558c540b944d78db4f90b9e668588eaa91bf1bb5e43af23489a65665",
+      "record_sha256": "0bfb80303e2bd1c3f8a2798ee7f258c9e340ce9573945dcc7fd9ba82370dcc1a",
       "declared_license_expression": "GPL-2.0-or-later",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/python-debian/1.1.1/json",
+      "metadata_source": "https://pypi.org/pypi/python-debian/1.2.0/json",
       "allowed_artifacts": [
         {
-          "filename": "python_debian-1.1.1-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/6e/47/e184f0004e63dbc49c4bad5e811218f66bece1b519f80b06a619b42e6ec3/python_debian-1.1.1-py3-none-any.whl",
-          "sha256": "f98ae013e8e5310e49041cc3860a7105df73af73d4ff1d8afb474770d328a6ad",
+          "filename": "python_debian-1.2.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/8c/fd/39f5bd46562872af0f7582935718de9ee4f033b60af38abaff068c6709fe/python_debian-1.2.0-py3-none-any.whl",
+          "sha256": "a7809520700b49a30952aa32d67171f50f9485d3dd56162e32a0fe1c7ecb2260",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "python_debian-1.1.1.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/75/36/f90e7d006dd9311a6185f1c34b403dd6d76ff583e7962c56e9374c462a48/python_debian-1.1.1.tar.gz",
-          "sha256": "fe4fc3dc798dbf1f0ef5865e2b1b4f7cc0352b6a511b25ab7594906c64a73629",
+          "filename": "python_debian-1.2.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/80/1c/4d113f3021926c79232611f7ba60a17cfa0276c2c0485b21e2340f5b0fe5/python_debian-1.2.0.tar.gz",
+          "sha256": "5cacfc671585af51d210fa639eb70c566dcfd9b6a54e10b1b0d7f9a9f7334705",
           "kind": "sdist"
         }
       ],
@@ -3943,31 +3943,31 @@
     },
     {
       "name": "types-jsonschema",
-      "version": "4.26.0.20261224",
-      "metadata_sha256": "ec788682aee4f6590cebcea037af6d7bb7fa0d10e2d1f56ebe5178a32d349389",
-      "record_sha256": "40a37fda3822166a676df0e4c16d1ea3e7480bd17a13bde38cdf25d713bef30b",
+      "version": "4.26.0.20261230",
+      "metadata_sha256": "3e9e65b29270188e9879ff4261cc19bb6e1e875f2887895a42a4337b1415516d",
+      "record_sha256": "bc40680bc6048c4ac8dfcbde71e016c4d9e09fb9d271d2ad17eacbe0c124fb12",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_jsonschema-4.26.0.20261224.dist-info/licenses/LICENSE",
+          "path": "types_jsonschema-4.26.0.20261230.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-jsonschema/4.26.0.20261224/json",
+      "metadata_source": "https://pypi.org/pypi/types-jsonschema/4.26.0.20261230/json",
       "allowed_artifacts": [
         {
-          "filename": "types_jsonschema-4.26.0.20261224-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/1e/c5/01fcbd00777c3c1dd215c246c029346d1e6857ac9832aee43349520a5002/types_jsonschema-4.26.0.20261224-py3-none-any.whl",
-          "sha256": "faaa88682c9d07540199c5b20f1ebeab11e826e3aa4448c8963c3b386929947a",
+          "filename": "types_jsonschema-4.26.0.20261230-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/48/c9/c672329ba87b42100e0ae8c5c5a3883f3df462558c9907bc824c079ce20a/types_jsonschema-4.26.0.20261230-py3-none-any.whl",
+          "sha256": "d0ad70345499692a1a427645e64616dd83af1c44ea4a7b51ba92f71b35ca1ae8",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_jsonschema-4.26.0.20261224.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/45/fe/a0ab19f7235ffc9ccc2b80bfe10f100462e15ca4fbc66c823a78b5cf2015/types_jsonschema-4.26.0.20261224.tar.gz",
-          "sha256": "321740e318035b9321dd2eeff88e4314c1c8ccedcc7f339f6012394eefe5462f",
+          "filename": "types_jsonschema-4.26.0.20261230.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/e6/74/4b088b75b4e7104085686da5605ca4d5adc637a485e2e04a30f7c6af5ff5/types_jsonschema-4.26.0.20261230.tar.gz",
+          "sha256": "7e2ba816c3fea7a131ba818d7768c75c6bd347969a1acba9e4d9d81ac15d6eb1",
           "kind": "sdist"
         }
       ],
@@ -4011,31 +4011,31 @@
     },
     {
       "name": "types-pyyaml",
-      "version": "6.0.12.20261229",
-      "metadata_sha256": "502305c26cd8ed5ed49e999bb21547e17a13bf7b11ed4f3fefdbc8f209a665b9",
-      "record_sha256": "0c050846d5a732852808ceb47c8b18b14ad28b049de05dbd81248d7838edde28",
+      "version": "6.0.12.20261230",
+      "metadata_sha256": "2aebac5eea1fdc67bc7c633802dc1a09a68e1245e071605ba4a5bc2ff9613f72",
+      "record_sha256": "ad4a21ab3af0e3e1f1688bf93cd532559a2f5881b7c61873a5faf21f09b57e79",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_pyyaml-6.0.12.20261229.dist-info/licenses/LICENSE",
+          "path": "types_pyyaml-6.0.12.20261230.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261229/json",
+      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261230/json",
       "allowed_artifacts": [
         {
-          "filename": "types_pyyaml-6.0.12.20261229-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/6a/cd/a01a1b9e5fa0224127155b005f926c0742e4eb46b240fa1a38f0f831800c/types_pyyaml-6.0.12.20261229-py3-none-any.whl",
-          "sha256": "2e12e227d5c8715aaa9347c150ea0605b04fbb86d136167cdd54341acc690a6f",
+          "filename": "types_pyyaml-6.0.12.20261230-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/f3/9c/5a8404733994eae264c8dc64e00bc57c4b58ba4e643d9a02a7c176d7e8a5/types_pyyaml-6.0.12.20261230-py3-none-any.whl",
+          "sha256": "a9947e0a80fdae5b4baa06f742d9d1d3d5642f8a731a5c70906e093fa5351206",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_pyyaml-6.0.12.20261229.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/8d/fa/8fc5e1e62199766c0f8adb36989f709061564b1b882ba3fe7153d46ac3ec/types_pyyaml-6.0.12.20261229.tar.gz",
-          "sha256": "2b66296b12c4d482ef45177a6a3011bc6e2fb75b44cca14e772ceb39a669ffb4",
+          "filename": "types_pyyaml-6.0.12.20261230.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/b8/e7/e15810d3b3934c3a971f2a3c567a4a72219ce0f64343444b0815d52d6764/types_pyyaml-6.0.12.20261230.tar.gz",
+          "sha256": "690937b910b5bf94abf430304c6143fd45d1e8e0a0464b9a3c83f51c8a502dae",
           "kind": "sdist"
         }
       ],
@@ -4347,31 +4347,31 @@
     },
     {
       "name": "zizmor",
-      "version": "1.33.1",
-      "metadata_sha256": "9349bbb12cafbe40cf642e56d21eb1dee420f817be9e165d952653c0aefea31a",
-      "record_sha256": "b5fa77e5450fd3491ed96e683ab630beeb339a486399994b0bb0aef63c1c56af",
+      "version": "1.34.0",
+      "metadata_sha256": "353759c76749f264690f2c2906fe1e807b9c45d004f78c0f76abda7915e49117",
+      "record_sha256": "030c0da0906d0aa33f0df8d5c61eac1ec51b053bd20b4944aa8be6cfdf794ec7",
       "declared_license_expression": null,
       "declared_license": "MIT",
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "zizmor-1.33.1.dist-info/licenses/LICENSE",
+          "path": "zizmor-1.34.0.dist-info/licenses/LICENSE",
           "sha256": "a6fd1bd18da7cec8284639d5b0d351b90934317be1b9f9ea94a077621c6f35af"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/zizmor/1.33.1/json",
+      "metadata_source": "https://pypi.org/pypi/zizmor/1.34.0/json",
       "allowed_artifacts": [
         {
-          "filename": "zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/49/bf/89961bcb9034e7c25af39f6e9d65d37eff9314b49034c2e2bb70ae42d818/zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl",
-          "sha256": "49eb92a95347e7da58c3123e4d5b297dbb6fe8ecc328e9db68df14c08e25e151",
+          "filename": "zizmor-1.34.0-py3-none-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/01/b6/cdf187f43f86d11135f0b6e18a3033cb8212d957ff0ba70293f7cc92412c/zizmor-1.34.0-py3-none-manylinux_2_28_x86_64.whl",
+          "sha256": "e571bfa5d8d97da8c5979bd03a8748a3abb9a3aab029bb9e7411572e49537e10",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "zizmor-1.33.1.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/3d/70/a269633902781427600109dbf311a30d789d22a2f63d7a1731bfe87d2b22/zizmor-1.33.1.tar.gz",
-          "sha256": "d4ec8974b3cbd6e997ceac7cd788b0d49392d1683bb509cd4a897fcccf79c71a",
+          "filename": "zizmor-1.34.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/ae/18/75adf0d0cdac0a5da34913372ab72f74054694205a93cc9bf21ff76db59e/zizmor-1.34.0.tar.gz",
+          "sha256": "cd9d69cc089fc552b48ac10fc3a9d699cb7ddca908bb801137fc063ff8557b4b",
           "kind": "sdist"
         }
       ],
