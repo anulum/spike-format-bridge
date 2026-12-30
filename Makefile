@@ -7,8 +7,8 @@
 # SPIKE-FORMAT-BRIDGE — repository validation tooling
 
 PYTHON := .venv/bin/python
-# A download is repeated when the server does not answer or is unavailable for a moment.
-DOWNLOAD := curl --fail --location --silent --show-error --retry 4 --retry-max-time 120 --max-time 60
+# A download is repeated when the server does not answer, refuses the connection or is unavailable for a moment.
+DOWNLOAD := curl --fail --location --silent --show-error --retry 4 --retry-connrefused --retry-max-time 120 --max-time 60
 .DEFAULT_GOAL := metadata
 .PHONY: metadata inventory source workflows dependencies docs lint types preflight
 metadata:
