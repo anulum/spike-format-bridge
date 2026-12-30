@@ -139,6 +139,20 @@ def scaffold_checks(root: Path) -> tuple[Check, ...]:
                 180,
             ),
             Check(
+                "runtime-dependency-audit",
+                (
+                    str(root / ".venv/bin/pip-audit"),
+                    "-r",
+                    "requirements-runtime.txt",
+                    "--disable-pip",
+                    "--no-deps",
+                    "--cache-dir",
+                    str(root / ".tool-cache/pip-audit"),
+                ),
+                "requirements-runtime.txt",
+                180,
+            ),
+            Check(
                 "secret-scan",
                 (
                     str(root / ".tool-cache/native/gitleaks/gitleaks"),

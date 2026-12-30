@@ -237,6 +237,29 @@ def test_full_profile_missing_environment_never_passes(tmp_path: Path) -> None:
     )
 
 
+def test_every_committed_lock_is_audited_here_and_in_both_hosted_workflows() -> None:
+    """Name each lock in one audit command, without a filter and without a tolerated failure."""
+    locks = sorted(path.name for path in REPOSITORY.glob("requirements*.txt"))
+    cache = ".tool-cache/pip-audit"
+    commands = [
+        f".venv/bin/pip-audit -r {name} --disable-pip --no-deps --cache-dir {cache}"
+        for name in locks
+    ]
+    audits = [
+        " ".join(check.arguments).replace(f"{REPOSITORY}/", "")
+        for check in scaffold_checks(REPOSITORY)
+        if check.arguments[0].endswith("/pip-audit")
+    ]
+    assert audits == commands
+    for workflow in ("ci.yml", "security-audit.yml"):
+        text = (REPOSITORY / ".github/workflows" / workflow).read_text(encoding="utf-8")
+        assert [line for line in text.splitlines() if "pip-audit" in line] == [
+            f"      run: '{commands[0]}",
+            *(f"        {command}" for command in commands[1:]),
+        ]
+        assert "continue-on-error" not in text
+
+
 def test_actual_maintained_source_payload_and_real_secret_scanner() -> None:
     """Scan the actual maintained text with the exact installed native producer."""
     payload = source_payload(REPOSITORY)

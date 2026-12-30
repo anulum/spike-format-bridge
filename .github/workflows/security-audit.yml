@@ -51,6 +51,8 @@ jobs:
     - name: Blocking complete dependency audit
       run: '.venv/bin/pip-audit -r requirements-dev.txt --disable-pip --no-deps --cache-dir .tool-cache/pip-audit
 
+        .venv/bin/pip-audit -r requirements-runtime.txt --disable-pip --no-deps --cache-dir .tool-cache/pip-audit
+
         .venv/bin/bandit --ini /dev/null --ignore-nosec --severity-level all --confidence-level all -r
         src tools
 

@@ -29,7 +29,7 @@ are introduced in waves; practices that need runtime code, a package or a releas
 | Security | Code scanning: CodeQL on every push | implements | the analysis job of the Repository validation workflow |
 | Security | Static security analysis: Bandit | implements | the audit job of the Repository validation workflow |
 | Security | Secret scanning: Gitleaks | implements | the audit job of the Repository validation workflow (check `secret-scan`) |
-| Security | Dependency advisories: pip-audit over the development lock; Dependabot | implements | the audit job of the Repository validation workflow, `.github/dependabot.yml` |
+| Security | Dependency advisories: pip-audit over both locks; Dependabot | implements | the audit job of the Repository validation workflow, `.github/dependabot.yml` |
 | Security | Hash-pinned dependency locks | implements | `requirements-dev.txt` installed with `--require-hashes`; `requirements-runtime.txt` hash-pinned |
 | Security | Software bill of materials (CycloneDX) | implements | the sbom job of the Repository validation workflow |
 | Security | Signed releases and build provenance | planned | with the first release |

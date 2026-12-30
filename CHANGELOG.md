@@ -21,6 +21,9 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 - The dependency check accepts, besides an exact version, only the full commit of the package's own
   repository. The documentation check refuses a command that installs `spike-format-bridge`,
   `spike-log` or `evidence-manifest-toolkit` by the bare name.
+- The advisory check covers the runtime lock too, and with it `pycryptodome`. Before, it covered the
+  development lock alone. The three packages that no public index carries remain unknown to the
+  database: `evidence-manifest-toolkit`, `spike-log` and the maintained build of `rfc8785`.
 - The CodeQL actions move from 4.39.5 to 4.39.7, which fixes GHSA-r4rr-x8p7-qv2x.
   No workflow sets either affected input.
 - The CodeQL analyses use the command-line tool 2.27.7 instead of 2.27.2, which fixes
