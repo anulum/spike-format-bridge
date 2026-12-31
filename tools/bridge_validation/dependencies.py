@@ -44,8 +44,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"}),
     ),
     "evidence-manifest-toolkit": (
-        "0.1.0",
-        frozenset({"b3af6f043791c6217dd9cb1fd068280daa6f755dd9c3e8d8defdc4027ce8052b"}),
+        "0.2.0",
+        frozenset({"4869672faeb7c6c8c13f488a24641704b05abd21446badfb0ffbcf56a7ea7c2e"}),
     ),
     "jsonschema": (
         "4.26.0",
@@ -56,8 +56,8 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
         frozenset({"98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"}),
     ),
     "pycryptodome": (
-        "4.8.0",
-        frozenset({"5e9e11bd78cd597c1b1c77097f5538c769de9fe3197619a83d089042359ba7d4"}),
+        "4.8.1",
+        frozenset({"f71ef802f0a9bc3eecd5c0518b4794beb2e547aa5e4f674ba3c1bbb82c36d869"}),
     ),
     "referencing": (
         "0.37.0",
@@ -69,11 +69,17 @@ RUNTIME_LOCK_EXPECTED: dict[str, tuple[str, frozenset[str]]] = {
     ),
     "rpds-py": (
         "2026.12.2",
-        frozenset({"ab65e50ee17fdc6bffc64aaf4b5c904b1f0b022f9f823fdfe01929f8e6c2752c"}),
+        frozenset(
+            {
+                "ab65e50ee17fdc6bffc64aaf4b5c904b1f0b022f9f823fdfe01929f8e6c2752c",
+                "94f02e36e78c3da7d0b2121d5ceb98602c459f3ff73da535482ebf8d1579b60b",
+                "d733bc4c788eeaec4b7a6b01db794331d929340f5aafc6f3b76a1a036d88b483",
+            }
+        ),
     ),
     "spike-log": (
-        "0.1.1",
-        frozenset({"44cb299e8d0f1603e70815c47e660032a6ba22cef36cd547c5dd748a91ed2c50"}),
+        "0.2.0",
+        frozenset({"06ca83d1faeaf1f6693b26248d8cb621fb3475f971a4c824900b71c58a0090b3"}),
     ),
 }
 
@@ -274,7 +280,7 @@ def verify_configuration(root: Path, direct: dict[str, str]) -> list[Finding]:
         or build_system.get("build-backend") != "poetry.core.masonry.api"
         or package.get("name") != "spike-format-bridge"
         or package.get("version") != "0.1.0"
-        or package.get("requires-python") != ">=3.13.18,<3.14"
+        or package.get("requires-python") != ">=3.13.18,<3.16"
         or package.get("dependencies")
         != [f"{name} @ {source}" for name, source in RUNTIME_DIRECT_DEPS.items()]
         or package.get("license") != "AGPL-3.0-or-later"

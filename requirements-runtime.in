@@ -7,7 +7,7 @@
 # SPIKE-FORMAT-BRIDGE — direct runtime dependency inputs
 
 # Direct runtime dependencies, pinned to the commits of Evidence Manifest Toolkit
-# v0.1.0 and Spike Log v0.1.1. PyPI does not know these two names, so a bare name
+# v0.2.0 and Spike Log v0.2.0. PyPI does not know these two names, so a bare name
 # could install the package of whoever registers it.
-evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258
-spike-log @ git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b
+evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@8a8d8ace8765b0c092cd11349526819d72dbb837
+spike-log @ git+https://github.com/anulum/spike-log@0fee934e09931fbf0bf6ea298a33d382d0f0ee93

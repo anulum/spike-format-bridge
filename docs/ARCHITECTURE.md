@@ -30,7 +30,7 @@ Required unrepresentable payloads make conversion infeasible.
 
 Evidence Manifest Toolkit remains the shared sealing owner. Spike Log remains
 the native-container owner. The admitted runtime package under
-`src/spike_format_bridge` declares Python `>=3.13.18,<3.14` and pins their
+`src/spike_format_bridge` declares Python `>=3.13.18,<3.16` and pins their
 canonical wheel digests in `requirements-runtime.txt` so conversion modules can
 consume their qualified public interfaces instead of duplicating them. Recording
 readers, writers and conversion commands are not implemented yet.

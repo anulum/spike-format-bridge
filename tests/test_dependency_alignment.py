@@ -219,7 +219,7 @@ def test_invalid_native_configuration(configuration: Path, content: str) -> None
 def test_strict_runtime_and_renderer_invariants(configuration: Path) -> None:
     """Refuse weakened runtime floor metadata and weakened strict renderer settings."""
     project = configuration / "pyproject.toml"
-    project.write_text(project.read_text().replace(">=3.13.18,<3.14", ">=3.13.16,<3.14"))
+    project.write_text(project.read_text().replace(">=3.13.18,<3.16", ">=3.13.16,<3.16"))
     docs = read_yaml(configuration, "mkdocs.yml")
     docs["strict"] = "false"
     (configuration / "mkdocs.yml").write_text(json.dumps(docs))

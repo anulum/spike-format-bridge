@@ -31,6 +31,9 @@ SPIKE-FORMAT-BRIDGE — repository foundation
 
 ### Added
 
+- `make declared-interpreters` builds the wheel of the pinned Spike Log again, holds it to its digest,
+  and installs the runtime lock and this package on Python 3.13.18, 3.14.11 and 3.15.3. The hosted
+  tests run it.
 - The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25511755
   for all versions. `CITATION.cff` carries the version, the release date and both
   DOIs, and the documentation check accepts only these two.
@@ -42,9 +45,11 @@ SPIKE-FORMAT-BRIDGE — repository foundation
   change; they no longer promise an independent reader.
 - The dependency chain is up to date: the development lock moves babel to 2.19.0, backrefs to 8.3.3, cachecontrol to 0.15.0, certifi to 2026.11.20, charset-normalizer to 3.5.3, click to 8.5.1, coverage to 7.18.0, cyclonedx-python-lib to 11.14.0, distlib to 0.4.5, filelock to 4.7.0, griffelib to 2.5.0, idna to 3.22, jsonpointer to 3.12, librt to 0.17.0, lxml to 6.2.1, markdown-it-py to 4.4.0, mkdocs-autorefs to 1.4.5, mkdocs-material to 9.8.3, mkdocstrings-python to 2.0.12, msgpack to 1.2.4, mypy to 2.5.0, mypy-extensions to 1.2.0, nodeenv to 1.12.0, pip to 26.3.1, platformdirs to 4.16.0, py-serializable to 2.2.0, pymdown-extensions to 14.0.1, pyparsing to 3.3.4, pytest to 9.2.0, python-dateutil to 4.0.0, python-discovery to 1.9.15, pyyaml to 6.0.5, reuse to 6.3.0, ruff to 0.17.8, stevedore to 5.10.0, tomlkit to 0.15.3, types-jsonschema to 4.26.0.20261220, types-markdown to 3.11.4.20261217, types-pyyaml to 6.0.12.20261220, tzdata to 2026.6, urllib3 to 2.8.1, uv to 0.14.0, virtualenv to 21.19.0 and watchdog to 7.1.1; CI installs uv 0.14.0, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves pygments to 2.21.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
-- The package requires the released Evidence Manifest Toolkit 0.1.0 instead of the development
-  version 0.0.0.dev0, and Spike Log 0.1.1 instead of 0.1.0. The runtime lock moves both, and with
-  them pycryptodome from 3.24.0 to 4.8.0 and rpds-py from 2026.6.3 to 2026.12.2.
+- The package declares Python 3.13.18 up to 3.15 instead of Python 3.13 alone. The runtime lock names
+  the file of rpds-py for each version. The development environment stays at 3.13.18.
+- The package requires the released Evidence Manifest Toolkit 0.2.0 instead of the development
+  version 0.0.0.dev0, and Spike Log 0.2.0 instead of 0.1.0. The runtime lock moves both, and with
+  them pycryptodome from 3.24.0 to 4.8.1 and rpds-py from 2026.6.3 to 2026.12.2.
 - The source check accepts a notice whose end year is any year from 2026 to the
   current one, in UTC.
 - The dependency chain is up to date: the development lock moves chardet to 7.8.0, jsonpointer to 3.13, markdown to 3.11.5, python-discovery to 1.9.16, rpds-py to 2026.12.2, types-jsonschema to 4.26.0.20261224, types-markdown to 3.11.4.20261223 and types-pyyaml to 6.0.12.20261226. The dependency receipt records what moved, and every pinned digest follows the changed files.

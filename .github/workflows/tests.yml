@@ -52,3 +52,5 @@ jobs:
       run: '.venv/bin/python -m pytest tests --cov --cov-report=term-missing --cov-report=json:.tool-cache/coverage/report.json
 
         '
+    - name: The package on every declared interpreter
+      run: make declared-interpreters

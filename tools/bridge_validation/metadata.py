@@ -15,11 +15,11 @@ from typing import Final, cast
 from .inputs import CheckFailure, Json, read_bytes, read_object
 from .report import Finding, Report
 
-SCHEMA_SHA256: Final = "837023c6b20f800a98e9756df7393f678ed283817369714de08077f20873b1b0"
+SCHEMA_SHA256: Final = "92d157dbe2dd8a13b4ccc11877c92e64bc9e100286061cbc1a916b7586365b66"
 
 RUNTIME_DIRECT_DEPS: Final = {
-    "evidence-manifest-toolkit": "git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
-    "spike-log": "git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b",
+    "evidence-manifest-toolkit": "git+https://github.com/anulum/evidence-manifest-toolkit@8a8d8ace8765b0c092cd11349526819d72dbb837",
+    "spike-log": "git+https://github.com/anulum/spike-log@0fee934e09931fbf0bf6ea298a33d382d0f0ee93",
 }
 """Commits of the two releases; PyPI does not know the names, so a bare one is refused."""
 

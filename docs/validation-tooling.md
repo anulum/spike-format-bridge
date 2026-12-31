@@ -129,16 +129,20 @@ refuse. Both actual native linters inspect the real workflow files.
 ## Runtime package boundary
 
 The admitted runtime package namespace lives under `src/spike_format_bridge` with
-`requires-python >=3.13.18,<3.14` and a hash-pinned runtime dependency lock
+`requires-python >=3.13.18,<3.16` and a hash-pinned runtime dependency lock
 (`requirements-runtime.in` and `requirements-runtime.txt`) binding the canonical
-Evidence Manifest Toolkit (release `v0.1.0`, commit `c1dfccd`) and Spike Log
-(release `v0.1.1`, commit `25d2d7f`) wheel digests. The toolkit wheel is the one
-Spike Log 0.1.1 keeps under `vendor/environment-inputs/` and requires. PyPI does not
+Evidence Manifest Toolkit (release `v0.2.0`, commit `8a8d8ac`) and Spike Log
+(release `v0.2.0`, commit `0fee934`) wheel digests. The toolkit wheel is the one
+Spike Log 0.2.0 keeps under `vendor/environment-inputs/` and requires. PyPI does not
 know either package, so every declaration names the repository and the commit; the
 checks refuse a bare name there and in an installation command of a page. The Spike Log
-wheel is built from `git archive v0.1.1` with `poetry-core` 2.5.0 under CPython
-3.13.18 and `SOURCE_DATE_EPOCH=1798198444`, the time of that commit; building it
+wheel is built from `git archive v0.2.0` with `poetry-core` 2.5.0 under CPython
+3.13.18 and `SOURCE_DATE_EPOCH=1798721279`, the time of that commit; building it
 again from its own source distribution gives the same bytes.
+`make declared-interpreters` builds that wheel again, holds it to the pinned digest, installs the
+runtime lock and this package on Python 3.13.18, 3.14.11 and 3.15.3, and imports all three packages.
+The lock names the file of `rpds-py` for each of them; the other packages have one file for all.
+The development environment stays at 3.13.18.
 No recording readers, writers or converters are admitted yet.
 
 ::: spike_format_bridge

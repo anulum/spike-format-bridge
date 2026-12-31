@@ -35,20 +35,22 @@ def test_runtime_package_boundary_exports() -> None:
 
 
 def test_pyproject_python_floor_and_upstream_dependencies() -> None:
-    """Enforce the >=3.13.18,<3.14 floor and canonical upstream dependency pins."""
+    """Enforce the >=3.13.18,<3.16 floor and canonical upstream dependency pins."""
     config = tomllib.loads((REPOSITORY / "pyproject.toml").read_text(encoding="utf-8"))
     project = config["project"]
     assert project["name"] == "spike-format-bridge"
     assert project["version"] == "0.1.0"
-    assert project["requires-python"] == ">=3.13.18,<3.14"
+    assert project["requires-python"] == ">=3.13.18,<3.16"
     spec = SpecifierSet(project["requires-python"])
     assert "3.13.16" not in spec
     assert "3.13.17" not in spec
     assert "3.13.18" in spec
-    assert "3.14.0" not in spec
+    assert "3.14.0" in spec
+    assert "3.15.3" in spec
+    assert "3.16.0" not in spec
     assert project["dependencies"] == [
-        "evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@c1dfccd230295001b080e770456ef3399d05f258",
-        "spike-log @ git+https://github.com/anulum/spike-log@25d2d7f09134bde3c0cbab3f5264d645284d584b",
+        "evidence-manifest-toolkit @ git+https://github.com/anulum/evidence-manifest-toolkit@8a8d8ace8765b0c092cd11349526819d72dbb837",
+        "spike-log @ git+https://github.com/anulum/spike-log@0fee934e09931fbf0bf6ea298a33d382d0f0ee93",
     ]
     assert config["build-system"] == {
         "requires": ["poetry-core==2.5.0"],
@@ -123,7 +125,7 @@ def test_runtime_lock_refuses_drift_and_malformed_entries(tmp_path: Path) -> Non
 
     for drift in (
         f"spike-log @ {RUNTIME_DIRECT_DEPS['spike-log']}\n",
-        "evidence-manifest-toolkit==0.1.0\nspike-log==0.1.1\n",
+        "evidence-manifest-toolkit==0.2.0\nspike-log==0.2.0\n",
     ):
         (tmp_path / "requirements-runtime.in").write_text(drift, encoding="utf-8")
         assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.direct"]
@@ -135,14 +137,14 @@ def test_runtime_lock_refuses_drift_and_malformed_entries(tmp_path: Path) -> Non
         (REPOSITORY / "requirements-runtime.txt")
         .read_text(encoding="utf-8")
         .replace(
-            "44cb299e8d0f1603e70815c47e660032a6ba22cef36cd547c5dd748a91ed2c50",
+            "06ca83d1faeaf1f6693b26248d8cb621fb3475f971a4c824900b71c58a0090b3",
             "0" * 64,
         )
     )
     (tmp_path / "requirements-runtime.txt").write_text(tampered, encoding="utf-8")
     assert [item.code for item in verify_runtime_lock(tmp_path)] == ["runtime.lock"]
 
-    (tmp_path / "requirements-runtime.txt").write_text("spike-log>=0.1.1\n", encoding="utf-8")
+    (tmp_path / "requirements-runtime.txt").write_text("spike-log>=0.2.0\n", encoding="utf-8")
     with pytest.raises(Refusal) as caught:
         verify_runtime_lock(tmp_path)
     assert caught.value.finding.code == "dependency.lock"
